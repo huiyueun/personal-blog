@@ -25,14 +25,18 @@ layout: default
         {% assign height = forloop.index0 | modulo: 7 %}
         {% assign width = forloop.index0 | modulo: 4 %}
         <div class="spine-slot"><button class="book-spine palette-{{ color }} height-{{ height }} width-{{ width }}"{% if book.spineColor and book.spineInk and book.spineAccent %} style="--spine:{{ book.spineColor | escape }};--ink:{{ book.spineInk | escape }};--accent:{{ book.spineAccent | escape }}"{% endif %} type="button" aria-expanded="false" aria-controls="book-detail" aria-label="{{ book.title | escape }}{% if book.author %}, {{ book.author | escape }}{% endif %}" data-book="{{ book.id | escape }}" title="{{ book.title | escape }}" data-title="{{ book.title | escape }}" data-author="{{ book.author | escape }}" data-year="{{ shelf.year }}" data-status="{{ book.status | default: 'finished' | escape }}" data-finished="{{ book.finishedOn | escape }}" data-pages-read="{{ book.pagesRead | escape }}" data-pages-total="{{ book.pagesTotal | escape }}" data-note="{{ book.note | escape }}" data-cover="{{ book.cover | escape }}" data-cover-source="{{ book.coverSource | escape }}" data-source="{{ book.source | default: shelf.source | escape }}">
-          <span class="spine-band" aria-hidden="true"></span><span class="spine-title">{{ book.title | escape }}</span><span class="spine-author">{{ book.author | escape }}</span><span class="spine-foot" aria-hidden="true"></span>
+          <span class="front-jacket" aria-hidden="true">
+            <span class="front-fallback"><span>{{ shelf.year }}</span><strong>{{ book.title | escape }}</strong><small>{{ book.author | escape }}</small></span>
+            {% if book.cover %}<img class="cover-preview" src="{{ book.cover | escape }}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">{% endif %}
+          </span>
+          <span class="front-title">{{ book.title | escape }}</span>
         </button></div>
       {% endfor %}
     </div>
   {% else %}
     <div class="shelf-empty"><span class="empty-book" aria-hidden="true">+</span><span>No books yet.</span></div>
   {% endif %}
-  {% if shelf.note_ko or shelf.note_en %}<p class="shelf-note">{% if lang == 'ko' %}{{ shelf.note_ko | escape }}{% else %}{{ shelf.note_en | escape }}{% endif %}</p>{% endif %}
+  {% if shelf.note_ko or shelf.note_en %}<p class="shelf-note">{% if lang == 'ko' %}{{ shelf.note_ko | replace: "책등 하나로", "한 항목으로" | escape }}{% else %}{{ shelf.note_en | replace: "one spine", "one entry" | escape }}{% endif %}</p>{% endif %}
 </section>
 {% endfor %}
 <section id="book-detail" class="book-detail" hidden aria-labelledby="detail-title">
