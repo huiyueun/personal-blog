@@ -1,0 +1,12 @@
+---
+layout: default
+---
+{% assign lang = page.lang | default: 'ko' %}
+{% assign home = '/' %}{% if lang == 'en' %}{% assign home = '/en/' %}{% endif %}
+<article class="article">
+ <a class="back" href="{{ home | relative_url }}#{{ page.collection }}">← {{ page.collection | capitalize }}</a>
+ <p class="eyebrow">{{ page.date | date: "%Y.%m.%d" }}</p>
+ <h1>{{ page.title | escape }}</h1>
+ {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
+ <div class="prose">{{ content }}</div>
+</article>

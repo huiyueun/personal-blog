@@ -1,2 +1,15 @@
-# personal-blog
-huiyu.dev — a bilingual personal gallery and journal
+# huiyu.dev
+
+A bilingual personal gallery and journal. No articles or projects are published in the initial skeleton.
+
+## Content
+- `_projects/`: project introductions and development history, with links or embeds when ready.
+- `_research/`: publicly shareable research notes.
+- `_essays/`: personal essays and reflections.
+- `_layouts/gallery.html`: home layout for Korean and English.
+- `_layouts/article.html`: Markdown article layout.
+- `assets/style.css`: visual styling.
+
+To add an entry, create a Markdown file in the relevant collection, using distinct file names for each language. Set front matter `title`, `lang: ko` or `lang: en`, `date`, and optional `description`, `image`, `image_alt`, `translation` (the other article's relative path). Only publish content explicitly intended for the public. The homepage indexes entries by language, newest first. Keep writing and navigation simple; reserve richer interaction for project pages.
+
+Deployment: GitHub Pages, main branch root. Custom domain: huiyu.dev (configure Pages and registrar separately). Older GitHub Pages sites and Tistory remain independent.

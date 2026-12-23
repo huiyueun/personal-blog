@@ -1,0 +1,34 @@
+title: "Huiyu Eun"
+description: "Exploring the world through technology, creating in my own way."
+markdown: kramdown
+permalink: pretty
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
+  research:
+    output: true
+    permalink: /research/:name/
+  essays:
+    output: true
+    permalink: /essays/:name/
+defaults:
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: article
+  - scope:
+      path: ""
+      type: research
+    values:
+      layout: article
+  - scope:
+      path: ""
+      type: essays
+    values:
+      layout: article
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="{{ page.lang | default: 'ko' }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ site.description | escape }}">
+  <meta name="theme-color" content="#faf9f6">
+  <title>{% if page.title and page.title != 'Home' %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  {% assign lang = page.lang | default: 'ko' %}
+  {% assign home = '/' %}{% if lang == 'en' %}{% assign home = '/en/' %}{% endif %}
+  <a class="skip" href="#main">{% if lang == 'ko' %}본문으로 건너뛰기{% else %}Skip to content{% endif %}</a>
+  <header class="masthead wrap">
+    <a class="brand" href="{{ home | relative_url }}">huiyu<span class="brand-dot">.</span>dev</a>
+    <nav aria-label="{% if lang == 'ko' %}메인 메뉴{% else %}Main navigation{% endif %}">
+      <a href="{{ home | relative_url }}#projects">Projects</a>
+      <a href="{{ home | relative_url }}#research">Research</a>
+      <a href="{{ home | relative_url }}#essays">Essays</a>
+      <a href="{{ home | relative_url }}#about">About</a>
+    </nav>
+    <div class="language" aria-label="Language">
+      {% if lang == 'ko' %}<span aria-current="page">KO</span><a href="{{ page.translation | default: '/en/' | relative_url }}" lang="en">EN</a>{% else %}<a href="{{ page.translation | default: '/' | relative_url }}" lang="ko">KO</a><span aria-current="page">EN</span>{% endif %}
+    </div>
+  </header>
+  <main id="main" class="wrap">{{ content }}</main>
+  <footer class="wrap footer"><span>© <span id="year">2027</span> Huiyu Eun</span><div><a href="https://github.com/huiyueun">GitHub ↗</a><a href="https://huiyu.tistory.com/">Archive ↗</a></div></footer>
+</body>
+</html>
