@@ -1,0 +1,11 @@
+{% assign archive_lang = page.lang | default: 'ko' %}
+<div class="archive-cards">
+  <a class="books-entry" href="{% if archive_lang == 'en' %}{{ '/en/books/' | relative_url }}{% else %}{{ '/books/' | relative_url }}{% endif %}">
+    <div class="books-entry-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div><strong>Books</strong><small>{{ site.data.reading.total }} books</small></div><span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
+  <a class="books-entry" href="{% if archive_lang == 'en' %}{{ '/en/films/' | relative_url }}{% else %}{{ '/films/' | relative_url }}{% endif %}">
+    <span class="film-entry-icon" aria-hidden="true">▣</span>
+    <div><strong>Films</strong><small>{{ site.data.films.movies.size }} films</small></div><span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
+</div>
