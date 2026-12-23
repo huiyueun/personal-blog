@@ -7,6 +7,7 @@
   <meta name="theme-color" content="#faf9f6">
   <title>{% if page.title and page.title != 'Home' %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  {% if page.layout == "books" %}<link rel="stylesheet" href="{{ '/assets/books.css' | relative_url }}">{% endif %}
 </head>
 <body>
   {% assign lang = page.lang | default: 'ko' %}
@@ -18,6 +19,7 @@
       <a href="{{ home | relative_url }}#projects">Projects</a>
       <a href="{{ home | relative_url }}#research">Research</a>
       <a href="{{ home | relative_url }}#essays">Essays</a>
+      <a href="{% if lang == 'en' %}{{ '/en/books/' | relative_url }}{% else %}{{ '/books/' | relative_url }}{% endif %}"{% if page.layout == "books" %} aria-current="page"{% endif %}>Books</a>
       <a href="{{ home | relative_url }}#about">About</a>
     </nav>
     <div class="language" aria-label="Language">
