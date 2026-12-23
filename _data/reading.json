@@ -13,7 +13,10 @@
           "author": "조쉬(이주환)",
           "status": "finished",
           "cover": "https://img.etnews.com/news/article/2025/08/22/news-p.v1.20250822.2ffe7cac46bf447382da0de70c28f03e_P1.png",
-          "coverSource": "https://www.etnews.com/20250822000146"
+          "coverSource": "https://www.etnews.com/20250822000146",
+          "spineColor": "#000000",
+          "spineInk": "#ffffff",
+          "spineAccent": "#61b8d7"
         },
         {
           "id": "2026-02",
@@ -21,7 +24,10 @@
           "author": "유현준",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/61194204/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/61194204"
+          "coverSource": "https://m.yes24.com/goods/detail/61194204",
+          "spineColor": "#fafaf8",
+          "spineInk": "#181a18",
+          "spineAccent": "#0b0814"
         },
         {
           "id": "2026-03",
@@ -29,7 +35,10 @@
           "author": "장강명",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/148032297/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/148032297"
+          "coverSource": "https://m.yes24.com/goods/detail/148032297",
+          "spineColor": "#d9c0a9",
+          "spineInk": "#181a18",
+          "spineAccent": "#59534f"
         },
         {
           "id": "2026-04",
@@ -37,7 +46,10 @@
           "author": "다니엘라 루스",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/147791724/XL",
-          "coverSource": "https://www.yes24.com/product/goods/147791724"
+          "coverSource": "https://www.yes24.com/product/goods/147791724",
+          "spineColor": "#94989b",
+          "spineInk": "#181a18",
+          "spineAccent": "#d2d1a3"
         },
         {
           "id": "2026-05",
@@ -45,7 +57,10 @@
           "author": "최홍섭·원미르",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/176004735/XL",
-          "coverSource": "https://www.yes24.com/product/goods/176004735"
+          "coverSource": "https://www.yes24.com/product/goods/176004735",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#040404"
         },
         {
           "id": "2026-06",
@@ -53,7 +68,10 @@
           "author": "크리스틴 로젠",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/146657579/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/146657579"
+          "coverSource": "https://m.yes24.com/goods/detail/146657579",
+          "spineColor": "#c5e0f4",
+          "spineInk": "#181a18",
+          "spineAccent": "#6c71b4"
         },
         {
           "id": "2026-07",
@@ -61,7 +79,10 @@
           "author": "김초엽",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/38658/22/cover500/e532637248_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=386582246&srsltid=AfmBOoohKB2mhQndl8770XyPy2zpmmxQ5xlbKQLQbq8m57_F7RzuhzPe"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=386582246&srsltid=AfmBOoohKB2mhQndl8770XyPy2zpmmxQ5xlbKQLQbq8m57_F7RzuhzPe",
+          "spineColor": "#e9f6fe",
+          "spineInk": "#181a18",
+          "spineAccent": "#3c8db3"
         },
         {
           "id": "2026-08",
@@ -69,7 +90,10 @@
           "author": "스즈키 유이",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/164510819/XL",
-          "coverSource": "https://www.yes24.com/Product/Goods/164510819"
+          "coverSource": "https://www.yes24.com/Product/Goods/164510819",
+          "spineColor": "#8cb9be",
+          "spineInk": "#181a18",
+          "spineAccent": "#ffffff"
         },
         {
           "id": "2026-09",
@@ -77,7 +101,10 @@
           "author": "요한 하리",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/118579613/XL",
-          "coverSource": "https://www.yes24.com/Product/Goods/118579613"
+          "coverSource": "https://www.yes24.com/Product/Goods/118579613",
+          "spineColor": "#ef7438",
+          "spineInk": "#181a18",
+          "spineAccent": "#1c0f0a"
         },
         {
           "id": "2026-10",
@@ -85,7 +112,10 @@
           "author": "장강명",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/194755366/XL",
-          "coverSource": "https://m.yes24.com/Goods/Detail/194755366"
+          "coverSource": "https://m.yes24.com/Goods/Detail/194755366",
+          "spineColor": "#d8eaf8",
+          "spineInk": "#181a18",
+          "spineAccent": "#21447a"
         },
         {
           "id": "2026-11",
@@ -93,14 +123,20 @@
           "author": "엘레에저·네이트",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/184261820/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/184261820"
+          "coverSource": "https://m.yes24.com/goods/detail/184261820",
+          "spineColor": "#ee4121",
+          "spineInk": "#000000",
+          "spineAccent": "#46140f"
         },
         {
           "id": "2026-12",
           "title": "좋아한다 말하기에 조금 숨이 차지만",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/192494799/XL",
-          "coverSource": "https://www.yes24.com/product/goods/192494799"
+          "coverSource": "https://www.yes24.com/product/goods/192494799",
+          "spineColor": "#c4e2c8",
+          "spineInk": "#181a18",
+          "spineAccent": "#a08988"
         },
         {
           "id": "2026-13",
@@ -108,7 +144,10 @@
           "author": "연유진",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/182624241/XL",
-          "coverSource": "https://www.yes24.com/product/goods/182624241"
+          "coverSource": "https://www.yes24.com/product/goods/182624241",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#d4581f"
         },
         {
           "id": "2026-14",
@@ -116,7 +155,10 @@
           "author": "김기란",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/110244864/XL",
-          "coverSource": "https://www.yes24.com/product/goods/110244864"
+          "coverSource": "https://www.yes24.com/product/goods/110244864",
+          "spineColor": "#9ac3cd",
+          "spineInk": "#181a18",
+          "spineAccent": "#917f81"
         },
         {
           "id": "2026-15",
@@ -124,7 +166,10 @@
           "author": "김혜영",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/193459475/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/193459475"
+          "coverSource": "https://m.yes24.com/goods/detail/193459475",
+          "spineColor": "#958474",
+          "spineInk": "#181a18",
+          "spineAccent": "#040904"
         },
         {
           "id": "2026-16",
@@ -132,7 +177,10 @@
           "author": "박용근",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/151257750/XL",
-          "coverSource": "https://www.yes24.com/product/goods/151257750"
+          "coverSource": "https://www.yes24.com/product/goods/151257750",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#ab824c"
         },
         {
           "id": "2026-17",
@@ -140,14 +188,20 @@
           "author": "신용목",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/129093368/XL",
-          "coverSource": "https://m.yes24.com/Goods/Detail/129093368"
+          "coverSource": "https://m.yes24.com/Goods/Detail/129093368",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#8baad9"
         },
         {
           "id": "2026-18",
           "title": "초보자를 위한 학위논문 작성법",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/104662308/XL",
-          "coverSource": "https://www.yes24.com/product/goods/104662308"
+          "coverSource": "https://www.yes24.com/product/goods/104662308",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#f2b95a"
         }
       ]
     },
@@ -160,7 +214,10 @@
           "author": "히가시노 게이고",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/126536813/XL",
-          "coverSource": "https://www.yes24.com/Product/Goods/126536813"
+          "coverSource": "https://www.yes24.com/Product/Goods/126536813",
+          "spineColor": "#385e82",
+          "spineInk": "#ffffff",
+          "spineAccent": "#043d49"
         },
         {
           "id": "2025-02",
@@ -174,7 +231,10 @@
           "author": "한강",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/13137546/XL",
-          "coverSource": "https://www.yes24.com/Product/Goods/13137546"
+          "coverSource": "https://www.yes24.com/Product/Goods/13137546",
+          "spineColor": "#c1bc95",
+          "spineInk": "#181a18",
+          "spineAccent": "#090503"
         },
         {
           "id": "2025-04",
@@ -182,7 +242,10 @@
           "author": "권은주",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/144097725/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/144097725"
+          "coverSource": "https://m.yes24.com/goods/detail/144097725",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#a55238"
         },
         {
           "id": "2025-05",
@@ -190,7 +253,10 @@
           "author": "김금희",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/145567095/XL",
-          "coverSource": "https://www.yes24.com/product/goods/145567095"
+          "coverSource": "https://www.yes24.com/product/goods/145567095",
+          "spineColor": "#d0dfb1",
+          "spineInk": "#181a18",
+          "spineAccent": "#bf664e"
         },
         {
           "id": "2025-06",
@@ -198,7 +264,10 @@
           "author": "이본 쉬나드",
           "status": "finished",
           "cover": "https://image.auction.co.kr/itemimage/2a/05/db/2a05dbd6c6.jpg",
-          "coverSource": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C757669707"
+          "coverSource": "https://itempage3.auction.co.kr/DetailView.aspx?itemno=C757669707",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#2d305c"
         },
         {
           "id": "2025-07",
@@ -206,7 +275,10 @@
           "author": "필 나이트",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/32526726/XL",
-          "coverSource": "https://www.yes24.com/product/goods/32526726"
+          "coverSource": "https://www.yes24.com/product/goods/32526726",
+          "spineColor": "#010101",
+          "spineInk": "#ffffff",
+          "spineAccent": "#ab8962"
         },
         {
           "id": "2025-08",
@@ -214,7 +286,10 @@
           "author": "김영하",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/125905365/XL",
-          "coverSource": "https://www.yes24.com/product/goods/125905365"
+          "coverSource": "https://www.yes24.com/product/goods/125905365",
+          "spineColor": "#029068",
+          "spineInk": "#000000",
+          "spineAccent": "#f1eadd"
         },
         {
           "id": "2025-09",
@@ -222,7 +297,10 @@
           "author": "송길영",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/37444/64/cover500/e312636946_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=374446469"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=374446469",
+          "spineColor": "#ebeae8",
+          "spineInk": "#181a18",
+          "spineAccent": "#609e78"
         },
         {
           "id": "2025-10",
@@ -230,7 +308,10 @@
           "author": "이선 몰릭",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/142876017/XL",
-          "coverSource": "https://www.yes24.com/product/goods/142876017"
+          "coverSource": "https://www.yes24.com/product/goods/142876017",
+          "spineColor": "#010101",
+          "spineInk": "#ffffff",
+          "spineAccent": "#8b7f65"
         }
       ]
     },
@@ -242,7 +323,10 @@
           "title": "트렌드코리아 2024",
           "status": "finished",
           "cover": "https://img1.daumcdn.net/thumb/R800x0/?fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FDnP4d%2FbtsyIHFBgim%2FklkMdzqTpurIEG1KlRJB8K%2Fimg.jpg&scode=mtistory2",
-          "coverSource": "https://offarchive.tistory.com/entry/%EA%B9%80%EB%82%9C%EB%8F%84%ED%8A%B8%EB%A0%8C%EB%93%9C%EC%BD%94%EB%A6%AC%EC%95%84-2024%EC%B2%AD%EB%A3%A1%EC%9D%84-%ED%83%80%EA%B3%A0-%EB%B9%84%EC%83%81%ED%95%98%EB%8A%94-2024%EB%A5%BC-%EA%B8%B0%EC%9B%90%ED%95%98%EB%A9%B0%EB%AF%B8%EB%9E%98%EC%9D%98%EC%B0%BD2023"
+          "coverSource": "https://offarchive.tistory.com/entry/%EA%B9%80%EB%82%9C%EB%8F%84%ED%8A%B8%EB%A0%8C%EB%93%9C%EC%BD%94%EB%A6%AC%EC%95%84-2024%EC%B2%AD%EB%A3%A1%EC%9D%84-%ED%83%80%EA%B3%A0-%EB%B9%84%EC%83%81%ED%95%98%EB%8A%94-2024%EB%A5%BC-%EA%B8%B0%EC%9B%90%ED%95%98%EB%A9%B0%EB%AF%B8%EB%9E%98%EC%9D%98%EC%B0%BD2023",
+          "spineColor": "#e3e1dd",
+          "spineInk": "#181a18",
+          "spineAccent": "#4e453f"
         },
         {
           "id": "2024-02",
@@ -250,14 +334,20 @@
           "author": "송길영",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/122785620/XL",
-          "coverSource": "https://www.yes24.com/Product/Goods/122785620"
+          "coverSource": "https://www.yes24.com/Product/Goods/122785620",
+          "spineColor": "#e7e2de",
+          "spineInk": "#181a18",
+          "spineAccent": "#b3b0ad"
         },
         {
           "id": "2024-03",
           "title": "다정한 것이 살아남는다",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/102836095/XL",
-          "coverSource": "https://www.yes24.com/product/goods/102836095"
+          "coverSource": "https://www.yes24.com/product/goods/102836095",
+          "spineColor": "#e2dff0",
+          "spineInk": "#181a18",
+          "spineAccent": "#b58b95"
         },
         {
           "id": "2024-04",
@@ -265,14 +355,20 @@
           "author": "양희은",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/99181849/XL",
-          "coverSource": "https://www.yes24.com/product/goods/99181849"
+          "coverSource": "https://www.yes24.com/product/goods/99181849",
+          "spineColor": "#fefbf3",
+          "spineInk": "#181a18",
+          "spineAccent": "#554797"
         },
         {
           "id": "2024-05",
           "title": "미래에서 온 남자 폰 노이만",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/122427060/XL",
-          "coverSource": "https://www.yes24.com/Product/Goods/122427060"
+          "coverSource": "https://www.yes24.com/Product/Goods/122427060",
+          "spineColor": "#2c2e32",
+          "spineInk": "#ffffff",
+          "spineAccent": "#fffffb"
         },
         {
           "id": "2024-06",
@@ -280,7 +376,10 @@
           "author": "소노 아야코",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/32695057/XL",
-          "coverSource": "https://www.yes24.com/product/goods/32695057"
+          "coverSource": "https://www.yes24.com/product/goods/32695057",
+          "spineColor": "#cbe9ca",
+          "spineInk": "#181a18",
+          "spineAccent": "#baaf9e"
         },
         {
           "id": "2024-07",
@@ -288,7 +387,10 @@
           "author": "김혜남",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/117305675/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/117305675"
+          "coverSource": "https://m.yes24.com/goods/detail/117305675",
+          "spineColor": "#afb6ca",
+          "spineInk": "#181a18",
+          "spineAccent": "#6f779d"
         },
         {
           "id": "2024-08",
@@ -296,7 +398,10 @@
           "author": "정희원",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/123318244/XL",
-          "coverSource": "https://www.yes24.com/product/goods/123318244"
+          "coverSource": "https://www.yes24.com/product/goods/123318244",
+          "spineColor": "#f7c87a",
+          "spineInk": "#181a18",
+          "spineAccent": "#42529f"
         },
         {
           "id": "2024-09",
@@ -304,7 +409,10 @@
           "author": "송은호",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/125031957/XL",
-          "coverSource": "https://www.yes24.com/product/goods/125031957"
+          "coverSource": "https://www.yes24.com/product/goods/125031957",
+          "spineColor": "#fffde8",
+          "spineInk": "#181a18",
+          "spineAccent": "#76bcb6"
         },
         {
           "id": "2024-10",
@@ -312,7 +420,10 @@
           "author": "김형경",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/52/90/cover500/8959131644_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=529053"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=529053",
+          "spineColor": "#acc3af",
+          "spineInk": "#181a18",
+          "spineAccent": "#fdfdf8"
         },
         {
           "id": "2024-11",
@@ -320,14 +431,20 @@
           "author": "최진영",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/122544941/XL",
-          "coverSource": "https://www.yes24.com/product/goods/122544941"
+          "coverSource": "https://www.yes24.com/product/goods/122544941",
+          "spineColor": "#f2f1f2",
+          "spineInk": "#181a18",
+          "spineAccent": "#0e3125"
         },
         {
           "id": "2024-12",
           "title": "마흔에 읽는 쇼펜하우어",
           "status": "finished",
           "cover": "https://dimg.donga.com/wps/NEWS/IMAGE/2024/04/12/124455727.1.jpg",
-          "coverSource": "https://www.donga.com/news/Culture/article/all/20240412/124455737/1"
+          "coverSource": "https://www.donga.com/news/Culture/article/all/20240412/124455737/1",
+          "spineColor": "#013c06",
+          "spineInk": "#ffffff",
+          "spineAccent": "#dbd1bb"
         },
         {
           "id": "2024-13",
@@ -335,7 +452,10 @@
           "author": "박완서",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/124531522/XL",
-          "coverSource": "https://www.yes24.com/product/goods/124531522"
+          "coverSource": "https://www.yes24.com/product/goods/124531522",
+          "spineColor": "#f2eee3",
+          "spineInk": "#181a18",
+          "spineAccent": "#6a665d"
         },
         {
           "id": "2024-14",
@@ -343,7 +463,10 @@
           "author": "정현우",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/104986807/XL",
-          "coverSource": "https://www.yes24.com/product/goods/104986807"
+          "coverSource": "https://www.yes24.com/product/goods/104986807",
+          "spineColor": "#529262",
+          "spineInk": "#181a18",
+          "spineAccent": "#fbfbfa"
         },
         {
           "id": "2024-15",
@@ -351,7 +474,10 @@
           "author": "양귀자",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/158/XL",
-          "coverSource": "https://www.yes24.com/product/goods/158"
+          "coverSource": "https://www.yes24.com/product/goods/158",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#202b1d"
         },
         {
           "id": "2024-16",
@@ -359,7 +485,10 @@
           "author": "정은우",
           "status": "finished",
           "cover": "https://dawnsense1zip.com/web/product/big/202409/8d6d770737606b85f6370d466df2f405.jpg",
-          "coverSource": "https://dawnsense1zip.com/product/%EC%86%8C%EC%84%A4%EC%B1%85-%EC%95%88%EB%85%95%ED%95%9C-%EB%82%B4%EC%9D%BC-%EC%A0%95%EC%9D%80%EC%9A%B0/335/"
+          "coverSource": "https://dawnsense1zip.com/product/%EC%86%8C%EC%84%A4%EC%B1%85-%EC%95%88%EB%85%95%ED%95%9C-%EB%82%B4%EC%9D%BC-%EC%A0%95%EC%9D%80%EC%9A%B0/335/",
+          "spineColor": "#f8f4e9",
+          "spineInk": "#181a18",
+          "spineAccent": "#a8a396"
         },
         {
           "id": "2024-17",
@@ -367,7 +496,10 @@
           "author": "이와사키 나쓰미",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/5113518/XL",
-          "coverSource": "https://www.yes24.com/product/goods/5113518"
+          "coverSource": "https://www.yes24.com/product/goods/5113518",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#020101"
         },
         {
           "id": "2024-18",
@@ -375,7 +507,10 @@
           "author": "제인 맥고니걸",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/118319622/XL",
-          "coverSource": "https://www.yes24.com/product/goods/118319622"
+          "coverSource": "https://www.yes24.com/product/goods/118319622",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#2e2a2d"
         },
         {
           "id": "2024-19",
@@ -383,7 +518,10 @@
           "author": "요시노 겐자부로",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/1794/55/cover500/8963720659_2.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=17945530"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=17945530",
+          "spineColor": "#e4f5f8",
+          "spineInk": "#181a18",
+          "spineAccent": "#181a18"
         },
         {
           "id": "2024-20",
@@ -391,7 +529,10 @@
           "author": "베레나 카스트",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/130295507/XL",
-          "coverSource": "https://m.yes24.com/Goods/Detail/130295507"
+          "coverSource": "https://m.yes24.com/Goods/Detail/130295507",
+          "spineColor": "#fbf8f3",
+          "spineInk": "#181a18",
+          "spineAccent": "#cdcbc0"
         },
         {
           "id": "2024-21",
@@ -399,7 +540,10 @@
           "author": "한강",
           "status": "finished",
           "cover": "https://img.ridicdn.net/cover/371000167/xxlarge",
-          "coverSource": "https://ridibooks.com/books/371000167"
+          "coverSource": "https://ridibooks.com/books/371000167",
+          "spineColor": "#938e72",
+          "spineInk": "#181a18",
+          "spineAccent": "#384233"
         }
       ],
       "source": "https://huiyu.tistory.com/category/%EC%9D%BC%EC%83%81/%EB%8F%85%EC%84%9C",
@@ -415,14 +559,20 @@
           "author": "삼토시",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/116014983/XL",
-          "coverSource": "https://www.yes24.com/Product/Goods/116014983"
+          "coverSource": "https://www.yes24.com/Product/Goods/116014983",
+          "spineColor": "#023971",
+          "spineInk": "#ffffff",
+          "spineAccent": "#ece1cf"
         },
         {
           "id": "2023-02",
           "title": "트렌드코리아 2023",
           "status": "finished",
           "cover": "https://image.yes24.com/images/chyes24/froala/0/52187/80517.jpg",
-          "coverSource": "https://ch.yes24.com/Article/Details/52187"
+          "coverSource": "https://ch.yes24.com/Article/Details/52187",
+          "spineColor": "#fffffd",
+          "spineInk": "#181a18",
+          "spineAccent": "#47453e"
         },
         {
           "id": "2023-03",
@@ -430,7 +580,10 @@
           "author": "김초엽",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/103026125/XL",
-          "coverSource": "https://www.yes24.com/product/goods/103026125"
+          "coverSource": "https://www.yes24.com/product/goods/103026125",
+          "spineColor": "#6187ad",
+          "spineInk": "#181a18",
+          "spineAccent": "#113054"
         },
         {
           "id": "2023-04",
@@ -438,7 +591,10 @@
           "author": "김연수",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/76176717/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/76176717"
+          "coverSource": "https://m.yes24.com/goods/detail/76176717",
+          "spineColor": "#a4dd6e",
+          "spineInk": "#181a18",
+          "spineAccent": "#738a8c"
         },
         {
           "id": "2023-05",
@@ -446,7 +602,10 @@
           "author": "김초엽",
           "status": "finished",
           "cover": "https://img1.daumcdn.net/thumb/R1280x0.fpng/?fname=http%3A%2F%2Ft1.daumcdn.net%2Fbrunch%2Fservice%2Fuser%2F6MBC%2Fimage%2F2telH0kHEVmpvtjsUY6XskSo72Q.png",
-          "coverSource": "https://brunch.co.kr/%40roadkeeper/53"
+          "coverSource": "https://brunch.co.kr/%40roadkeeper/53",
+          "spineColor": "#ede8e3",
+          "spineInk": "#181a18",
+          "spineAccent": "#a6afbf"
         },
         {
           "id": "2023-06",
@@ -454,7 +613,10 @@
           "author": "게리 켈러·제이 파파산",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/9349031/XL",
-          "coverSource": "https://www.yes24.com/product/goods/9349031"
+          "coverSource": "https://www.yes24.com/product/goods/9349031",
+          "spineColor": "#fbbf00",
+          "spineInk": "#181a18",
+          "spineAccent": "#342c17"
         },
         {
           "id": "2023-07",
@@ -462,7 +624,10 @@
           "author": "류시화",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/35877927/XL",
-          "coverSource": "https://www.yes24.com/product/goods/35877927"
+          "coverSource": "https://www.yes24.com/product/goods/35877927",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#a39d7c"
         },
         {
           "id": "2023-08",
@@ -470,7 +635,10 @@
           "author": "호리에 다카후미",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/102100016/XL",
-          "coverSource": "https://www.yes24.com/product/goods/102100016"
+          "coverSource": "https://www.yes24.com/product/goods/102100016",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#000000"
         },
         {
           "id": "2023-09",
@@ -478,14 +646,20 @@
           "author": "엠제이 드마코",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/57958368/XL",
-          "coverSource": "https://www.yes24.com/product/goods/57958368"
+          "coverSource": "https://www.yes24.com/product/goods/57958368",
+          "spineColor": "#1d1815",
+          "spineInk": "#ffffff",
+          "spineAccent": "#a59688"
         },
         {
           "id": "2023-10",
           "title": "코딩숫자동화 팜 1: 숫자농장",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/117244288/XL",
-          "coverSource": "https://www.yes24.com/product/goods/117244288"
+          "coverSource": "https://www.yes24.com/product/goods/117244288",
+          "spineColor": "#a7c64e",
+          "spineInk": "#181a18",
+          "spineAccent": "#868159"
         },
         {
           "id": "2023-11",
@@ -493,7 +667,10 @@
           "author": "존 크럼볼츠·라이언 바비노",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/112343840/XL",
-          "coverSource": "https://www.yes24.com/product/goods/112343840"
+          "coverSource": "https://www.yes24.com/product/goods/112343840",
+          "spineColor": "#587b6c",
+          "spineInk": "#ffffff",
+          "spineAccent": "#e3cfba"
         },
         {
           "id": "2023-12",
@@ -501,7 +678,10 @@
           "author": "최진영",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/118578901/XL",
-          "coverSource": "https://www.yes24.com/product/goods/118578901"
+          "coverSource": "https://www.yes24.com/product/goods/118578901",
+          "spineColor": "#453736",
+          "spineInk": "#ffffff",
+          "spineAccent": "#8b6391"
         },
         {
           "id": "2023-13",
@@ -509,7 +689,10 @@
           "author": "테드 창",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/9295969/XL",
-          "coverSource": "https://www.yes24.com/product/goods/9295969"
+          "coverSource": "https://www.yes24.com/product/goods/9295969",
+          "spineColor": "#b49407",
+          "spineInk": "#181a18",
+          "spineAccent": "#000002"
         },
         {
           "id": "2023-14",
@@ -517,7 +700,10 @@
           "author": "이기주",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/125819467/XL",
-          "coverSource": "https://www.yes24.com/product/goods/125819467"
+          "coverSource": "https://www.yes24.com/product/goods/125819467",
+          "spineColor": "#02365d",
+          "spineInk": "#ffffff",
+          "spineAccent": "#ffffff"
         },
         {
           "id": "2023-15",
@@ -525,14 +711,20 @@
           "author": "이기주",
           "status": "finished",
           "cover": "https://img.seoul.co.kr/img/upload/2018/04/10/SSI_20180410105916.jpg",
-          "coverSource": "https://go.seoul.co.kr/news/newsView.php?id=20180410500041"
+          "coverSource": "https://go.seoul.co.kr/news/newsView.php?id=20180410500041",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#635797"
         },
         {
           "id": "2023-16",
           "title": "도파미네이션",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/108389546/XL",
-          "coverSource": "https://www.yes24.com/product/goods/108389546"
+          "coverSource": "https://www.yes24.com/product/goods/108389546",
+          "spineColor": "#fbfcf7",
+          "spineInk": "#181a18",
+          "spineAccent": "#b85d43"
         },
         {
           "id": "2023-17",
@@ -540,7 +732,10 @@
           "author": "제프 콜빈",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/4121680/XL",
-          "coverSource": "https://www.yes24.com/product/goods/4121680"
+          "coverSource": "https://www.yes24.com/product/goods/4121680",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#a68767"
         },
         {
           "id": "2023-18",
@@ -548,7 +743,10 @@
           "author": "마스다 미리",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/121192160/XL",
-          "coverSource": "https://www.yes24.com/product/goods/121192160"
+          "coverSource": "https://www.yes24.com/product/goods/121192160",
+          "spineColor": "#f4f1ee",
+          "spineInk": "#181a18",
+          "spineAccent": "#c9b897"
         },
         {
           "id": "2023-19",
@@ -556,7 +754,10 @@
           "author": "조경규",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/90576793/XL",
-          "coverSource": "https://www.yes24.com/product/goods/90576793"
+          "coverSource": "https://www.yes24.com/product/goods/90576793",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#ce5a57"
         },
         {
           "id": "2023-20",
@@ -564,7 +765,10 @@
           "author": "쇼펜하우어",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/122944685/XL",
-          "coverSource": "https://www.yes24.com/product/goods/122944685"
+          "coverSource": "https://www.yes24.com/product/goods/122944685",
+          "spineColor": "#17212b",
+          "spineInk": "#ffffff",
+          "spineAccent": "#645545"
         }
       ],
       "source": "https://huiyu.tistory.com/entry/2023%EB%85%84-%EB%8F%85%EC%84%9C-%EB%AA%A9%EB%A1%9D"
@@ -577,7 +781,10 @@
           "title": "NFT 레볼루션",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/103417076/XL",
-          "coverSource": "https://www.yes24.com/Product/goods/103417076"
+          "coverSource": "https://www.yes24.com/Product/goods/103417076",
+          "spineColor": "#dff394",
+          "spineInk": "#181a18",
+          "spineAccent": "#111418"
         },
         {
           "id": "2022-02",
@@ -589,21 +796,30 @@
           "title": "만화로 배우는 블록체인",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/63022054/XL",
-          "coverSource": "https://www.yes24.com/product/goods/63022054"
+          "coverSource": "https://www.yes24.com/product/goods/63022054",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#185486"
         },
         {
           "id": "2022-04",
           "title": "만화로 배우는 곤충의 진화",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/64708949/XL",
-          "coverSource": "https://www.yes24.com/product/goods/64708949"
+          "coverSource": "https://www.yes24.com/product/goods/64708949",
+          "spineColor": "#a47f68",
+          "spineInk": "#181a18",
+          "spineAccent": "#f8f8f8"
         },
         {
           "id": "2022-05",
           "title": "만화로 배우는 공룡의 생태",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/74316210/XL",
-          "coverSource": "https://www.yes24.com/product/goods/74316210"
+          "coverSource": "https://www.yes24.com/product/goods/74316210",
+          "spineColor": "#9a8983",
+          "spineInk": "#181a18",
+          "spineAccent": "#161318"
         },
         {
           "id": "2022-06",
@@ -611,7 +827,10 @@
           "author": "노리즈키 린타로",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/89392792/XL",
-          "coverSource": "https://www.yes24.com/product/goods/89392792"
+          "coverSource": "https://www.yes24.com/product/goods/89392792",
+          "spineColor": "#fc4a45",
+          "spineInk": "#181a18",
+          "spineAccent": "#59548e"
         },
         {
           "id": "2022-07",
@@ -619,7 +838,10 @@
           "author": "클리퍼드 허드슨",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/105861500/XL",
-          "coverSource": "https://www.yes24.com/product/goods/105861500"
+          "coverSource": "https://www.yes24.com/product/goods/105861500",
+          "spineColor": "#fefde8",
+          "spineInk": "#181a18",
+          "spineAccent": "#845656"
         },
         {
           "id": "2022-08",
@@ -627,7 +849,10 @@
           "author": "김호연",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/99308021/XL",
-          "coverSource": "https://www.yes24.com/product/goods/99308021"
+          "coverSource": "https://www.yes24.com/product/goods/99308021",
+          "spineColor": "#cda798",
+          "spineInk": "#181a18",
+          "spineAccent": "#775d5f"
         },
         {
           "id": "2022-09",
@@ -635,28 +860,40 @@
           "author": "김상균",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/26854/87/cover500/k462730590_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/m/mproduct.aspx?ItemId=268548767"
+          "coverSource": "https://www.aladin.co.kr/m/mproduct.aspx?ItemId=268548767",
+          "spineColor": "#132f78",
+          "spineInk": "#ffffff",
+          "spineAccent": "#8bb881"
         },
         {
           "id": "2022-10",
           "title": "게임 디자이너를 위한 문서 작성 기술",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/140829584/XL",
-          "coverSource": "https://www.yes24.com/product/goods/140829584"
+          "coverSource": "https://www.yes24.com/product/goods/140829584",
+          "spineColor": "#1d1815",
+          "spineInk": "#ffffff",
+          "spineAccent": "#85c246"
         },
         {
           "id": "2022-11",
           "title": "창업가의 답",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/105488384/XL",
-          "coverSource": "https://www.yes24.com/product/goods/105488384"
+          "coverSource": "https://www.yes24.com/product/goods/105488384",
+          "spineColor": "#d3eaf8",
+          "spineInk": "#181a18",
+          "spineAccent": "#2e2f2f"
         },
         {
           "id": "2022-12",
           "title": "0년차 게임 개발",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/103437436/XL",
-          "coverSource": "https://www.yes24.com/product/goods/103437436"
+          "coverSource": "https://www.yes24.com/product/goods/103437436",
+          "spineColor": "#241414",
+          "spineInk": "#ffffff",
+          "spineAccent": "#9f715e"
         },
         {
           "id": "2022-13",
@@ -664,28 +901,40 @@
           "author": "알베르토 사보이아",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/89707566/XL",
-          "coverSource": "https://www.yes24.com/product/goods/89707566"
+          "coverSource": "https://www.yes24.com/product/goods/89707566",
+          "spineColor": "#fffffe",
+          "spineInk": "#181a18",
+          "spineAccent": "#31292c"
         },
         {
           "id": "2022-14",
           "title": "아무튼, 달리기",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/93236987/XL",
-          "coverSource": "https://www.yes24.com/product/goods/93236987"
+          "coverSource": "https://www.yes24.com/product/goods/93236987",
+          "spineColor": "#141e8c",
+          "spineInk": "#ffffff",
+          "spineAccent": "#7e94db"
         },
         {
           "id": "2022-15",
           "title": "나는 달리기가 싫어",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/108422610/XL",
-          "coverSource": "https://www.yes24.com/product/goods/108422610"
+          "coverSource": "https://www.yes24.com/product/goods/108422610",
+          "spineColor": "#605f5e",
+          "spineInk": "#ffffff",
+          "spineAccent": "#cbcdcb"
         },
         {
           "id": "2022-16",
           "title": "달리기의 모든 것",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/107667740/XL",
-          "coverSource": "https://www.yes24.com/product/goods/107667740"
+          "coverSource": "https://www.yes24.com/product/goods/107667740",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#112e7e"
         },
         {
           "id": "2022-17",
@@ -693,7 +942,10 @@
           "author": "버나드 로스",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/23692151/XL",
-          "coverSource": "https://www.yes24.com/product/goods/23692151"
+          "coverSource": "https://www.yes24.com/product/goods/23692151",
+          "spineColor": "#fdd001",
+          "spineInk": "#181a18",
+          "spineAccent": "#483d19"
         },
         {
           "id": "2022-18",
@@ -701,7 +953,10 @@
           "author": "이동기",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/59432236/XL",
-          "coverSource": "https://www.yes24.com/product/goods/59432236"
+          "coverSource": "https://www.yes24.com/product/goods/59432236",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#dd2415"
         },
         {
           "id": "2022-19",
@@ -709,21 +964,30 @@
           "author": "허주일",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/17978118/XL",
-          "coverSource": "https://www.yes24.com/Product/goods/17978118"
+          "coverSource": "https://www.yes24.com/Product/goods/17978118",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#302926"
         },
         {
           "id": "2022-20",
           "title": "BM 특허 길라잡이",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/17472314/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/17472314"
+          "coverSource": "https://m.yes24.com/goods/detail/17472314",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#92556c"
         },
         {
           "id": "2022-21",
           "title": "초기 스타트업을 위한 비즈니스 모델 30문 30답",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/110327969/XL",
-          "coverSource": "https://www.yes24.com/product/goods/110327969"
+          "coverSource": "https://www.yes24.com/product/goods/110327969",
+          "spineColor": "#171c20",
+          "spineInk": "#ffffff",
+          "spineAccent": "#9b9692"
         }
       ],
       "source": "https://huiyu.tistory.com/category/%EC%9D%BC%EC%83%81/%EB%8F%85%EC%84%9C"
@@ -736,7 +1000,10 @@
           "title": "2021 한국의 논점",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/25659/71/cover500/k792735248_3.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=256597168"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=256597168",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#867461"
         },
         {
           "id": "2021-02",
@@ -744,7 +1011,10 @@
           "author": "존 리",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/93317297/XL",
-          "coverSource": "https://www.yes24.com/product/goods/93317297"
+          "coverSource": "https://www.yes24.com/product/goods/93317297",
+          "spineColor": "#221d5e",
+          "spineInk": "#ffffff",
+          "spineAccent": "#fefffe"
         },
         {
           "id": "2021-03",
@@ -752,7 +1022,10 @@
           "author": "타일러 라쉬",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/91181719/XL",
-          "coverSource": "https://www.yes24.com/product/goods/91181719"
+          "coverSource": "https://www.yes24.com/product/goods/91181719",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#181a18"
         },
         {
           "id": "2021-04",
@@ -760,7 +1033,10 @@
           "author": "존 리",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/174285368/XL",
-          "coverSource": "https://www.yes24.com/product/goods/174285368"
+          "coverSource": "https://www.yes24.com/product/goods/174285368",
+          "spineColor": "#988571",
+          "spineInk": "#181a18",
+          "spineAccent": "#22201d"
         },
         {
           "id": "2021-05",
@@ -768,7 +1044,10 @@
           "author": "고레에다 히로카즈",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/20053575/XL",
-          "coverSource": "https://www.yes24.com/product/goods/20053575"
+          "coverSource": "https://www.yes24.com/product/goods/20053575",
+          "spineColor": "#f2b7c2",
+          "spineInk": "#181a18",
+          "spineAccent": "#fdfce1"
         },
         {
           "id": "2021-06",
@@ -776,7 +1055,10 @@
           "author": "고레에다 히로카즈",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/57242213/XL",
-          "coverSource": "https://www.yes24.com/product/goods/57242213"
+          "coverSource": "https://www.yes24.com/product/goods/57242213",
+          "spineColor": "#fefffb",
+          "spineInk": "#181a18",
+          "spineAccent": "#87878c"
         },
         {
           "id": "2021-07",
@@ -784,14 +1066,20 @@
           "author": "크리스 네이피어",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/96380478/XL",
-          "coverSource": "https://www.yes24.com/product/goods/96380478"
+          "coverSource": "https://www.yes24.com/product/goods/96380478",
+          "spineColor": "#cecfca",
+          "spineInk": "#181a18",
+          "spineAccent": "#645557"
         },
         {
           "id": "2021-08",
           "title": "프로그래머의 길, 멘토에게 묻다",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/4045732/XL",
-          "coverSource": "https://www.yes24.com/product/goods/4045732"
+          "coverSource": "https://www.yes24.com/product/goods/4045732",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#53422a"
         },
         {
           "id": "2021-09",
@@ -799,7 +1087,10 @@
           "author": "임백준",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/26170562/XL",
-          "coverSource": "https://www.yes24.com/product/goods/26170562"
+          "coverSource": "https://www.yes24.com/product/goods/26170562",
+          "spineColor": "#fffcdb",
+          "spineInk": "#181a18",
+          "spineAccent": "#8152b2"
         },
         {
           "id": "2021-10",
@@ -807,14 +1098,20 @@
           "author": "임백준",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/3048401/XL",
-          "coverSource": "https://www.yes24.com/Product/Goods/3048401"
+          "coverSource": "https://www.yes24.com/Product/Goods/3048401",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#3c2f30"
         },
         {
           "id": "2021-11",
           "title": "객체지향의 사실과 오해",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/18249021/XL",
-          "coverSource": "https://www.yes24.com/product/goods/18249021"
+          "coverSource": "https://www.yes24.com/product/goods/18249021",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#aaa789"
         },
         {
           "id": "2021-12",
@@ -822,7 +1119,10 @@
           "author": "조지 쉬언",
           "status": "finished",
           "cover": "https://image.yes24.com/momo/TopCate3011/MidCate002/301011835.jpg",
-          "coverSource": "https://www.yes24.com/product/goods/89859648"
+          "coverSource": "https://www.yes24.com/product/goods/89859648",
+          "spineColor": "#fef7e7",
+          "spineInk": "#181a18",
+          "spineAccent": "#ccc2ba"
         },
         {
           "id": "2021-13",
@@ -830,14 +1130,20 @@
           "author": "고레에다 히로카즈",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/102835737/XL",
-          "coverSource": "https://www.yes24.com/product/goods/102835737"
+          "coverSource": "https://www.yes24.com/product/goods/102835737",
+          "spineColor": "#66836c",
+          "spineInk": "#000000",
+          "spineAccent": "#e4e5e1"
         },
         {
           "id": "2021-14",
           "title": "기계는 어떻게 생각하는가",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/84937604/XL",
-          "coverSource": "https://www.yes24.com/product/goods/84937604"
+          "coverSource": "https://www.yes24.com/product/goods/84937604",
+          "spineColor": "#004f4a",
+          "spineInk": "#ffffff",
+          "spineAccent": "#ffffff"
         },
         {
           "id": "2021-15",
@@ -845,7 +1151,10 @@
           "author": "홍천일",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/99109565/XL",
-          "coverSource": "https://www.yes24.com/product/goods/99109565"
+          "coverSource": "https://www.yes24.com/product/goods/99109565",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#0e3851"
         },
         {
           "id": "2021-16",
@@ -853,7 +1162,10 @@
           "author": "김겨울",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/126793964/XL",
-          "coverSource": "https://www.yes24.com/product/goods/126793964"
+          "coverSource": "https://www.yes24.com/product/goods/126793964",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#a2c1ec"
         },
         {
           "id": "2021-17",
@@ -861,7 +1173,10 @@
           "author": "박완서",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/2645026/XL",
-          "coverSource": "https://www.yes24.com/product/goods/2645026"
+          "coverSource": "https://www.yes24.com/product/goods/2645026",
+          "spineColor": "#eb8f2f",
+          "spineInk": "#181a18",
+          "spineAccent": "#d5dc6a"
         },
         {
           "id": "2021-18",
@@ -869,7 +1184,10 @@
           "author": "무라카미 하루키",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/32380/91/cover500/e572532566_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=323809163"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=323809163",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#3c3227"
         },
         {
           "id": "2021-19",
@@ -877,7 +1195,10 @@
           "author": "김상균",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/96061467/XL",
-          "coverSource": "https://www.yes24.com/product/goods/96061467"
+          "coverSource": "https://www.yes24.com/product/goods/96061467",
+          "spineColor": "#160d2c",
+          "spineInk": "#ffffff",
+          "spineAccent": "#ffffff"
         },
         {
           "id": "2021-20",
@@ -885,14 +1206,20 @@
           "author": "라프 코스터",
           "status": "finished",
           "cover": "https://image.trevari.co.kr/file/2adc4cd6-c6a3-40a4-ad8b-66c9846616b1.9791160501315.png",
-          "coverSource": "https://m.trevari.co.kr/product/7144015504385097728"
+          "coverSource": "https://m.trevari.co.kr/product/7144015504385097728",
+          "spineColor": "#9fc899",
+          "spineInk": "#181a18",
+          "spineAccent": "#62a960"
         },
         {
           "id": "2021-21",
           "title": "유저를 끌어당기는 모바일 게임 기획",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/96100759/XL",
-          "coverSource": "https://m.yes24.com/Goods/Detail/96100759"
+          "coverSource": "https://m.yes24.com/Goods/Detail/96100759",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#2e4969"
         },
         {
           "id": "2021-22",
@@ -900,7 +1227,10 @@
           "author": "김혼비",
           "status": "finished",
           "cover": "https://item.elandrs.com/upload/prd/orgimg/668/1911830668_0000001.jpg?h=&q=100&w=750",
-          "coverSource": "https://www.elandmall.co.kr/i/item?itemNo=1911830668&lowerVendNo=LV18009351"
+          "coverSource": "https://www.elandmall.co.kr/i/item?itemNo=1911830668&lowerVendNo=LV18009351",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#c5c1bd"
         }
       ],
       "source": "https://huiyu.tistory.com/entry/2021%EB%85%84-%EB%8F%85%EC%84%9C-%EB%AA%A9%EB%A1%9D"
@@ -914,7 +1244,10 @@
           "author": "아녕",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/62813951/XL",
-          "coverSource": "https://www.yes24.com/product/goods/62813951"
+          "coverSource": "https://www.yes24.com/product/goods/62813951",
+          "spineColor": "#e6d9c2",
+          "spineInk": "#181a18",
+          "spineAccent": "#796b56"
         },
         {
           "id": "2020-02",
@@ -922,7 +1255,10 @@
           "author": "임홍택",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/33730/69/cover500/k082939640_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=337306986"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=337306986",
+          "spineColor": "#00ce7c",
+          "spineInk": "#181a18",
+          "spineAccent": "#4a6155"
         },
         {
           "id": "2020-03",
@@ -930,7 +1266,10 @@
           "author": "마스다 미리",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/57242048/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/57242048"
+          "coverSource": "https://m.yes24.com/goods/detail/57242048",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#e6005c"
         },
         {
           "id": "2020-04",
@@ -938,7 +1277,10 @@
           "author": "고영",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/85431092/XL",
-          "coverSource": "https://www.yes24.com/product/goods/85431092"
+          "coverSource": "https://www.yes24.com/product/goods/85431092",
+          "spineColor": "#fff1f0",
+          "spineInk": "#181a18",
+          "spineAccent": "#736c8d"
         },
         {
           "id": "2020-05",
@@ -946,7 +1288,10 @@
           "author": "최규석",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/57820702/XL",
-          "coverSource": "https://www.yes24.com/product/goods/57820702"
+          "coverSource": "https://www.yes24.com/product/goods/57820702",
+          "spineColor": "#e3c285",
+          "spineInk": "#181a18",
+          "spineAccent": "#6f5e47"
         },
         {
           "id": "2020-06",
@@ -954,7 +1299,10 @@
           "author": "돌배",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/67138598/XL",
-          "coverSource": "https://www.yes24.com/product/goods/67138598"
+          "coverSource": "https://www.yes24.com/product/goods/67138598",
+          "spineColor": "#9bd5ea",
+          "spineInk": "#181a18",
+          "spineAccent": "#957062"
         },
         {
           "id": "2020-07",
@@ -962,7 +1310,10 @@
           "author": "조승연",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/8215/16/cover500/k212434756_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=362032300"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=362032300",
+          "spineColor": "#fd5320",
+          "spineInk": "#181a18",
+          "spineAccent": "#fcf65e"
         },
         {
           "id": "2020-08",
@@ -970,7 +1321,10 @@
           "author": "조승연",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/32438042/XL",
-          "coverSource": "https://www.yes24.com/product/goods/32438042"
+          "coverSource": "https://www.yes24.com/product/goods/32438042",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#060505"
         },
         {
           "id": "2020-09",
@@ -978,7 +1332,10 @@
           "author": "무라카미 하루키",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/24916244/XL",
-          "coverSource": "https://www.yes24.com/product/goods/24916244"
+          "coverSource": "https://www.yes24.com/product/goods/24916244",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#798e81"
         },
         {
           "id": "2020-10",
@@ -986,7 +1343,10 @@
           "author": "박정민",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/104649561/XL",
-          "coverSource": "https://www.yes24.com/product/goods/104649561"
+          "coverSource": "https://www.yes24.com/product/goods/104649561",
+          "spineColor": "#cacebd",
+          "spineInk": "#181a18",
+          "spineAccent": "#6f6e69"
         },
         {
           "id": "2020-11",
@@ -994,7 +1354,10 @@
           "author": "김이나",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/90322846/XL",
-          "coverSource": "https://www.yes24.com/product/goods/90322846"
+          "coverSource": "https://www.yes24.com/product/goods/90322846",
+          "spineColor": "#a8d7dd",
+          "spineInk": "#181a18",
+          "spineAccent": "#181a18"
         }
       ],
       "source": "https://huiyu.tistory.com/entry/2020%EB%85%84-%EB%8F%85%EC%84%9C-%EB%AA%A9%EB%A1%9D"
@@ -1008,14 +1371,20 @@
           "author": "하상욱",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/67463833/XL",
-          "coverSource": "https://m.yes24.com/Goods/Detail/67463833"
+          "coverSource": "https://m.yes24.com/Goods/Detail/67463833",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#7d7f4c"
         },
         {
           "id": "2019-02",
           "title": "거의 모든 인터넷의 역사",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/4650/42/cover500/115706017x_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=46504254"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=46504254",
+          "spineColor": "#f5e496",
+          "spineInk": "#181a18",
+          "spineAccent": "#010017"
         },
         {
           "id": "2019-03",
@@ -1023,7 +1392,10 @@
           "author": "무라카미 하루키",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/23880/55/cover500/e092537496_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=238805567"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=238805567",
+          "spineColor": "#e83426",
+          "spineInk": "#000000",
+          "spineAccent": "#ffffff"
         },
         {
           "id": "2019-04",
@@ -1031,7 +1403,10 @@
           "author": "김은성",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/3218242/XL",
-          "coverSource": "https://www.yes24.com/product/goods/3218242"
+          "coverSource": "https://www.yes24.com/product/goods/3218242",
+          "spineColor": "#fefefb",
+          "spineInk": "#181a18",
+          "spineAccent": "#c4a78b"
         },
         {
           "id": "2019-05",
@@ -1039,7 +1414,10 @@
           "author": "유키 타바타",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/25549743/XL",
-          "coverSource": "https://www.yes24.com/product/goods/25549743"
+          "coverSource": "https://www.yes24.com/product/goods/25549743",
+          "spineColor": "#c7957e",
+          "spineInk": "#181a18",
+          "spineAccent": "#232032"
         },
         {
           "id": "2019-06",
@@ -1047,7 +1425,10 @@
           "author": "마츠다 나오코",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/19887761/XL",
-          "coverSource": "https://www.yes24.com/product/goods/19887761"
+          "coverSource": "https://www.yes24.com/product/goods/19887761",
+          "spineColor": "#ffe001",
+          "spineInk": "#181a18",
+          "spineAccent": "#870001"
         },
         {
           "id": "2019-07",
@@ -1055,7 +1436,10 @@
           "author": "월용이",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/60561177/XL",
-          "coverSource": "https://www.yes24.com/product/goods/60561177"
+          "coverSource": "https://www.yes24.com/product/goods/60561177",
+          "spineColor": "#f3865e",
+          "spineInk": "#181a18",
+          "spineAccent": "#90796f"
         },
         {
           "id": "2019-08",
@@ -1063,7 +1447,10 @@
           "author": "최규석",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/3530030/XL",
-          "coverSource": "https://www.yes24.com/product/goods/3530030"
+          "coverSource": "https://www.yes24.com/product/goods/3530030",
+          "spineColor": "#696863",
+          "spineInk": "#ffffff",
+          "spineAccent": "#feefd4"
         },
         {
           "id": "2019-09",
@@ -1071,7 +1458,10 @@
           "author": "도종환 외",
           "status": "finished",
           "cover": "https://www.artinsight.co.kr/data/tmp/2001/20200121150257_piyigkfh.jpg",
-          "coverSource": "https://www.artinsight.co.kr/news/view.php?no=45861"
+          "coverSource": "https://www.artinsight.co.kr/news/view.php?no=45861",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#446e95"
         },
         {
           "id": "2019-10",
@@ -1079,7 +1469,10 @@
           "author": "불친절",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/8393/22/cover500/k072535866_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=83932242&srsltid=AfmBOorZtMawKG-N6spcaajimxhIZdu01mP4AXWxsov5nkzpnoASeImk"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=83932242&srsltid=AfmBOorZtMawKG-N6spcaajimxhIZdu01mP4AXWxsov5nkzpnoASeImk",
+          "spineColor": "#fafd70",
+          "spineInk": "#181a18",
+          "spineAccent": "#615f52"
         },
         {
           "id": "2019-11",
@@ -1087,7 +1480,10 @@
           "author": "미치 앨봄",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/2715/39/cover500/e895221332_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=27153968&srsltid=AfmBOoqzW5sA29MJFeK-CxTpguTSs8RcN0iwqfzB_y-hLFCoSvy8nqj6"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=27153968&srsltid=AfmBOoqzW5sA29MJFeK-CxTpguTSs8RcN0iwqfzB_y-hLFCoSvy8nqj6",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#e6531c"
         },
         {
           "id": "2019-12",
@@ -1095,7 +1491,10 @@
           "author": "월재연 부업왕",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/59436878/XL",
-          "coverSource": "https://www.yes24.com/product/goods/59436878"
+          "coverSource": "https://www.yes24.com/product/goods/59436878",
+          "spineColor": "#b5e1fc",
+          "spineInk": "#181a18",
+          "spineAccent": "#171217"
         },
         {
           "id": "2019-13",
@@ -1103,7 +1502,10 @@
           "author": "emi",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/64086860/XL",
-          "coverSource": "https://www.yes24.com/product/goods/64086860"
+          "coverSource": "https://www.yes24.com/product/goods/64086860",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#9f7e61"
         },
         {
           "id": "2019-14",
@@ -1111,7 +1513,10 @@
           "author": "하정우",
           "status": "finished",
           "cover": "https://img.sbs.co.kr/newsnet/etv/upload/2018/11/22/30000617920_700.jpg",
-          "coverSource": "https://ent.sbs.co.kr/news/article.do?article_id=E10009282906"
+          "coverSource": "https://ent.sbs.co.kr/news/article.do?article_id=E10009282906",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#3586be"
         },
         {
           "id": "2019-15",
@@ -1119,7 +1524,10 @@
           "author": "다카기 나오코",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/4735/39/cover500/895222910x_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=47353940&srsltid=AfmBOopxcK_8etBQnD_9i9bxmy47Qw2epD5zqzhL3uKboCLfDf_Khn3B"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=47353940&srsltid=AfmBOopxcK_8etBQnD_9i9bxmy47Qw2epD5zqzhL3uKboCLfDf_Khn3B",
+          "spineColor": "#82d2cd",
+          "spineInk": "#181a18",
+          "spineAccent": "#d55072"
         },
         {
           "id": "2019-16",
@@ -1127,7 +1535,10 @@
           "author": "김가빈",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/18651/39/cover500/k252635367_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=186513917&srsltid=AfmBOoroW3l1OT4BkSoSGXFRmQk3EWYVntHmEDD7AA2epiIUQqP46-Jt"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=186513917&srsltid=AfmBOoroW3l1OT4BkSoSGXFRmQk3EWYVntHmEDD7AA2epiIUQqP46-Jt",
+          "spineColor": "#fffdee",
+          "spineInk": "#181a18",
+          "spineAccent": "#73727c"
         },
         {
           "id": "2019-17",
@@ -1135,7 +1546,10 @@
           "author": "다카기 나오코",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/26837345/XL",
-          "coverSource": "https://www.yes24.com/product/goods/26837345"
+          "coverSource": "https://www.yes24.com/product/goods/26837345",
+          "spineColor": "#ffeb35",
+          "spineInk": "#181a18",
+          "spineAccent": "#42a7cc"
         },
         {
           "id": "2019-18",
@@ -1143,7 +1557,10 @@
           "author": "무라카미 하루키",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/9199790/XL",
-          "coverSource": "https://www.yes24.com/product/goods/9199790"
+          "coverSource": "https://www.yes24.com/product/goods/9199790",
+          "spineColor": "#2d3625",
+          "spineInk": "#ffffff",
+          "spineAccent": "#a88c71"
         },
         {
           "id": "2019-19",
@@ -1151,7 +1568,10 @@
           "author": "김동영",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/6867/8/cover500/k032434076_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=68670867&srsltid=AfmBOooBLAr_UQD763K5RtUcZDgZQPPHV1BXWAqtsOHDRsdLQZHsPC-T"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=68670867&srsltid=AfmBOooBLAr_UQD763K5RtUcZDgZQPPHV1BXWAqtsOHDRsdLQZHsPC-T",
+          "spineColor": "#cde9f4",
+          "spineInk": "#181a18",
+          "spineAccent": "#494646"
         },
         {
           "id": "2019-20",
@@ -1159,7 +1579,10 @@
           "author": "무라카미 하루키",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/32380/91/cover500/e572532566_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=323809163"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=323809163",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#3c3227"
         },
         {
           "id": "2019-21",
@@ -1167,7 +1590,10 @@
           "author": "정미진",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/13005095/XL",
-          "coverSource": "https://www.yes24.com/product/goods/13005095"
+          "coverSource": "https://www.yes24.com/product/goods/13005095",
+          "spineColor": "#e5e4e3",
+          "spineInk": "#181a18",
+          "spineAccent": "#067d6b"
         },
         {
           "id": "2019-22",
@@ -1175,7 +1601,10 @@
           "author": "권여선",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/61175911/XL",
-          "coverSource": "https://www.yes24.com/product/goods/61175911"
+          "coverSource": "https://www.yes24.com/product/goods/61175911",
+          "spineColor": "#fef339",
+          "spineInk": "#181a18",
+          "spineAccent": "#897967"
         }
       ],
       "source": "https://huiyu.tistory.com/entry/2019-%EC%9D%BD%EC%9D%80%EC%B1%85-%EC%A0%95%EB%A6%AC-1",
@@ -1191,7 +1620,10 @@
           "author": "조남주",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/93513583/XL",
-          "coverSource": "https://www.yes24.com/product/goods/93513583"
+          "coverSource": "https://www.yes24.com/product/goods/93513583",
+          "spineColor": "#e7e9e8",
+          "spineInk": "#181a18",
+          "spineAccent": "#797a81"
         },
         {
           "id": "2018-02",
@@ -1199,7 +1631,10 @@
           "author": "하야마 아마리",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/7302610/XL",
-          "coverSource": "https://www.yes24.com/product/goods/7302610"
+          "coverSource": "https://www.yes24.com/product/goods/7302610",
+          "spineColor": "#f4a1b2",
+          "spineInk": "#181a18",
+          "spineAccent": "#fefdde"
         },
         {
           "id": "2018-03",
@@ -1207,7 +1642,10 @@
           "author": "안상헌",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/3677403/XL",
-          "coverSource": "https://www.yes24.com/product/goods/3677403"
+          "coverSource": "https://www.yes24.com/product/goods/3677403",
+          "spineColor": "#f8f9fc",
+          "spineInk": "#181a18",
+          "spineAccent": "#998077"
         },
         {
           "id": "2018-04",
@@ -1215,7 +1653,10 @@
           "author": "스미노 요루",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/31385/76/cover500/e212531293_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=313857603"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=313857603",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#b3a88e"
         },
         {
           "id": "2018-05",
@@ -1223,7 +1664,10 @@
           "author": "앙투안 드 생텍쥐페리",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/6912/55/cover500/k902434578_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=69125509"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=69125509",
+          "spineColor": "#0e117a",
+          "spineInk": "#ffffff",
+          "spineAccent": "#fcefd3"
         },
         {
           "id": "2018-06",
@@ -1231,7 +1675,10 @@
           "author": "조지 오웰",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/27349/23/cover500/8979447612_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=273492323"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=273492323",
+          "spineColor": "#131419",
+          "spineInk": "#ffffff",
+          "spineAccent": "#bfa8b2"
         },
         {
           "id": "2018-07",
@@ -1239,7 +1686,10 @@
           "author": "래티샤 콜롱바니",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/57634487/XL",
-          "coverSource": "https://www.yes24.com/product/goods/57634487"
+          "coverSource": "https://www.yes24.com/product/goods/57634487",
+          "spineColor": "#f8c53d",
+          "spineInk": "#181a18",
+          "spineAccent": "#725850"
         },
         {
           "id": "2018-08",
@@ -1247,7 +1697,10 @@
           "author": "무라카미 하루키",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/126980649/XL",
-          "coverSource": "https://www.yes24.com/product/goods/126980649"
+          "coverSource": "https://www.yes24.com/product/goods/126980649",
+          "spineColor": "#b8d7bb",
+          "spineInk": "#181a18",
+          "spineAccent": "#89978a"
         },
         {
           "id": "2018-09",
@@ -1255,7 +1708,10 @@
           "author": "에도가와 란포",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/22000/97/cover500/scm270528359401.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=220009786"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=220009786",
+          "spineColor": "#e2d8bf",
+          "spineInk": "#181a18",
+          "spineAccent": "#7b6c61"
         },
         {
           "id": "2018-10",
@@ -1263,7 +1719,10 @@
           "author": "허영만",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/57638318/XL",
-          "coverSource": "https://www.yes24.com/product/goods/57638318"
+          "coverSource": "https://www.yes24.com/product/goods/57638318",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#a45552"
         },
         {
           "id": "2018-11",
@@ -1271,7 +1730,10 @@
           "author": "유시민",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/5491/63/cover500/8965133521_2.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=54916390"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=54916390",
+          "spineColor": "#fdfdfd",
+          "spineInk": "#181a18",
+          "spineAccent": "#768054"
         },
         {
           "id": "2018-12",
@@ -1279,7 +1741,10 @@
           "author": "윤인성",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/57556147/XL",
-          "coverSource": "https://www.yes24.com/product/goods/57556147"
+          "coverSource": "https://www.yes24.com/product/goods/57556147",
+          "spineColor": "#6ba39a",
+          "spineInk": "#181a18",
+          "spineAccent": "#bdc99a"
         },
         {
           "id": "2018-13",
@@ -1287,7 +1752,10 @@
           "author": "맘마미아",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/22310179/XL",
-          "coverSource": "https://www.yes24.com/Product/Goods/22310179"
+          "coverSource": "https://www.yes24.com/Product/Goods/22310179",
+          "spineColor": "#f7e401",
+          "spineInk": "#181a18",
+          "spineAccent": "#000001"
         },
         {
           "id": "2018-14",
@@ -1295,7 +1763,10 @@
           "author": "미야케 요이치로·모리카와 유키히토",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/43864969/XL",
-          "coverSource": "https://www.yes24.com/product/goods/43864969"
+          "coverSource": "https://www.yes24.com/product/goods/43864969",
+          "spineColor": "#69c4a3",
+          "spineInk": "#181a18",
+          "spineAccent": "#515549"
         },
         {
           "id": "2018-15",
@@ -1303,7 +1774,10 @@
           "author": "전옥표",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/90/86/cover500/8995881607_2.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=908671"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=908671",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#532633"
         },
         {
           "id": "2018-16",
@@ -1311,7 +1785,10 @@
           "author": "장두현",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/19727107/XL",
-          "coverSource": "https://www.yes24.com/product/Goods/19727107"
+          "coverSource": "https://www.yes24.com/product/Goods/19727107",
+          "spineColor": "#00153f",
+          "spineInk": "#ffffff",
+          "spineAccent": "#feec04"
         },
         {
           "id": "2018-17",
@@ -1319,7 +1796,10 @@
           "author": "김보통",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/57799350/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/57799350"
+          "coverSource": "https://m.yes24.com/goods/detail/57799350",
+          "spineColor": "#363844",
+          "spineInk": "#ffffff",
+          "spineAccent": "#cfc7a2"
         },
         {
           "id": "2018-18",
@@ -1327,7 +1807,10 @@
           "author": "고레에다 히로카즈",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/57242213/XL",
-          "coverSource": "https://www.yes24.com/product/goods/57242213"
+          "coverSource": "https://www.yes24.com/product/goods/57242213",
+          "spineColor": "#fefffb",
+          "spineInk": "#181a18",
+          "spineAccent": "#87878c"
         },
         {
           "id": "2018-19",
@@ -1335,7 +1818,10 @@
           "author": "하시다 스가코",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/59258291/XL",
-          "coverSource": "https://www.yes24.com/product/goods/59258291"
+          "coverSource": "https://www.yes24.com/product/goods/59258291",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#313275"
         },
         {
           "id": "2018-20",
@@ -1343,7 +1829,10 @@
           "author": "서현우",
           "status": "finished",
           "cover": "https://cdn-prod.hanbit.co.kr/books/B2311609331_l.jpg",
-          "coverSource": "https://m.hanbit.co.kr/store/books/book_view.html?p_code=B2311609331"
+          "coverSource": "https://m.hanbit.co.kr/store/books/book_view.html?p_code=B2311609331",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#965b5c"
         },
         {
           "id": "2018-21",
@@ -1351,7 +1840,10 @@
           "author": "조엘 H. 코언",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/59581699/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/59581699"
+          "coverSource": "https://m.yes24.com/goods/detail/59581699",
+          "spineColor": "#33b1d9",
+          "spineInk": "#181a18",
+          "spineAccent": "#985327"
         },
         {
           "id": "2018-22",
@@ -1359,7 +1851,10 @@
           "author": "고레에다 히로카즈",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/20053575/XL",
-          "coverSource": "https://www.yes24.com/product/goods/20053575"
+          "coverSource": "https://www.yes24.com/product/goods/20053575",
+          "spineColor": "#f2b7c2",
+          "spineInk": "#181a18",
+          "spineAccent": "#fdfce1"
         },
         {
           "id": "2018-23",
@@ -1367,7 +1862,10 @@
           "author": "카이 해링",
           "status": "finished",
           "cover": "https://sitem.ssgcdn.com/13/29/60/item/1000559602913_i1_750.jpg",
-          "coverSource": "https://www.ssg.com/item/itemView.ssg?itemId=1000559602913"
+          "coverSource": "https://www.ssg.com/item/itemView.ssg?itemId=1000559602913",
+          "spineColor": "#a08971",
+          "spineInk": "#181a18",
+          "spineAccent": "#612e28"
         },
         {
           "id": "2018-24",
@@ -1375,7 +1873,10 @@
           "author": "하완",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/60208514/XL",
-          "coverSource": "https://www.yes24.com/product/goods/60208514"
+          "coverSource": "https://www.yes24.com/product/goods/60208514",
+          "spineColor": "#5de3ef",
+          "spineInk": "#181a18",
+          "spineAccent": "#181a18"
         },
         {
           "id": "2018-25",
@@ -1383,7 +1884,10 @@
           "author": "김소영",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/14335/15/cover500/ek60253253_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=143351557&srsltid=AfmBOopwK71NLi0BU2v6CsJoRwmgniWlLDsfd0PNpP7zy6d3yoGfp3lJ"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=143351557&srsltid=AfmBOopwK71NLi0BU2v6CsJoRwmgniWlLDsfd0PNpP7zy6d3yoGfp3lJ",
+          "spineColor": "#fde7e6",
+          "spineInk": "#181a18",
+          "spineAccent": "#68707a"
         },
         {
           "id": "2018-26",
@@ -1391,7 +1895,10 @@
           "author": "무라카미 하루키",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/14382311/XL",
-          "coverSource": "https://www.yes24.com/product/goods/14382311"
+          "coverSource": "https://www.yes24.com/product/goods/14382311",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#5e1d86"
         },
         {
           "id": "2018-27",
@@ -1399,7 +1906,10 @@
           "author": "이수희",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/60211958/XL",
-          "coverSource": "https://www.yes24.com/product/goods/60211958"
+          "coverSource": "https://www.yes24.com/product/goods/60211958",
+          "spineColor": "#fff5e9",
+          "spineInk": "#181a18",
+          "spineAccent": "#9c7154"
         },
         {
           "id": "2018-28",
@@ -1407,7 +1917,10 @@
           "author": "허5파6",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/43243829/XL",
-          "coverSource": "https://www.yes24.com/product/goods/43243829"
+          "coverSource": "https://www.yes24.com/product/goods/43243829",
+          "spineColor": "#fcf9f6",
+          "spineInk": "#181a18",
+          "spineAccent": "#af9f85"
         },
         {
           "id": "2018-29",
@@ -1415,7 +1928,10 @@
           "author": "무라타 사야카",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/81984507/XL",
-          "coverSource": "https://www.yes24.com/product/goods/81984507"
+          "coverSource": "https://www.yes24.com/product/goods/81984507",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#080402"
         },
         {
           "id": "2018-30",
@@ -1423,7 +1939,10 @@
           "author": "무라타 사야카",
           "status": "finished",
           "cover": "https://image.yes24.com/momo/TopCate1342/MidCate002/134115108.jpg",
-          "coverSource": "https://www.yes24.com/product/goods/47685940"
+          "coverSource": "https://www.yes24.com/product/goods/47685940",
+          "spineColor": "#e5f1f7",
+          "spineInk": "#181a18",
+          "spineAccent": "#181a18"
         },
         {
           "id": "2018-31",
@@ -1431,7 +1950,10 @@
           "author": "무라타 사야카",
           "status": "finished",
           "cover": "https://t1.daumcdn.net/lbook/image/1007823?timestamp=20190126102839",
-          "coverSource": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=826990&ty=B"
+          "coverSource": "https://library.kaist.ac.kr/search/ctlgSearch/posesn/view.do?bibctrlno=826990&ty=B",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#7b6870"
         },
         {
           "id": "2018-32",
@@ -1439,7 +1961,10 @@
           "author": "히라마쓰 요코",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/9861/61/cover500/k132535459_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=98616124"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=98616124",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#b68d70"
         },
         {
           "id": "2018-33",
@@ -1447,7 +1972,10 @@
           "author": "무라카미 하루키",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/59709372/XL",
-          "coverSource": "https://www.yes24.com/product/goods/59709372"
+          "coverSource": "https://www.yes24.com/product/goods/59709372",
+          "spineColor": "#c5161d",
+          "spineInk": "#ffffff",
+          "spineAccent": "#f8f6f5"
         },
         {
           "id": "2018-34",
@@ -1455,7 +1983,10 @@
           "author": "요시타케 신스케",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/62189929/XL",
-          "coverSource": "https://www.yes24.com/product/goods/62189929"
+          "coverSource": "https://www.yes24.com/product/goods/62189929",
+          "spineColor": "#fbf4da",
+          "spineInk": "#181a18",
+          "spineAccent": "#6a864f"
         },
         {
           "id": "2018-35",
@@ -1463,7 +1994,10 @@
           "author": "이동건",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/55227258/XL",
-          "coverSource": "https://www.yes24.com/product/goods/55227258"
+          "coverSource": "https://www.yes24.com/product/goods/55227258",
+          "spineColor": "#fddfdd",
+          "spineInk": "#181a18",
+          "spineAccent": "#181a18"
         },
         {
           "id": "2018-36",
@@ -1471,7 +2005,10 @@
           "author": "하태완",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/58603565/XL",
-          "coverSource": "https://www.yes24.com/product/goods/58603565"
+          "coverSource": "https://www.yes24.com/product/goods/58603565",
+          "spineColor": "#f3d4d8",
+          "spineInk": "#181a18",
+          "spineAccent": "#d69fc0"
         },
         {
           "id": "2018-37",
@@ -1479,7 +2016,10 @@
           "author": "김은경",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/15685/12/cover500/k632533130_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=156851279"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=156851279",
+          "spineColor": "#fef3ef",
+          "spineInk": "#181a18",
+          "spineAccent": "#99a5cb"
         },
         {
           "id": "2018-38",
@@ -1487,7 +2027,10 @@
           "author": "오상진",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/60710232/XL",
-          "coverSource": "https://www.yes24.com/product/goods/60710232"
+          "coverSource": "https://www.yes24.com/product/goods/60710232",
+          "spineColor": "#f9dad0",
+          "spineInk": "#181a18",
+          "spineAccent": "#5d636e"
         },
         {
           "id": "2018-39",
@@ -1495,7 +2038,10 @@
           "author": "윤진",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/63022054/XL",
-          "coverSource": "https://www.yes24.com/product/goods/63022054"
+          "coverSource": "https://www.yes24.com/product/goods/63022054",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#185486"
         },
         {
           "id": "2018-40",
@@ -1503,7 +2049,10 @@
           "author": "김애란",
           "status": "finished",
           "cover": "https://image.coupangcdn.com/image/vendor_inventory/images/2019/02/08/16/2/6747998b-e42a-44d0-bb64-c457a8ad64f9.jpg",
-          "coverSource": "https://www.coupang.com/vp/products/181771210"
+          "coverSource": "https://www.coupang.com/vp/products/181771210",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#6dafc0"
         },
         {
           "id": "2018-41",
@@ -1511,7 +2060,10 @@
           "author": "조너선 헤네시",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/62162469/XL",
-          "coverSource": "https://www.yes24.com/product/goods/62162469"
+          "coverSource": "https://www.yes24.com/product/goods/62162469",
+          "spineColor": "#66657e",
+          "spineInk": "#ffffff",
+          "spineAccent": "#261d44"
         },
         {
           "id": "2018-42",
@@ -1519,7 +2071,10 @@
           "author": "손원평",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/38248102/XL",
-          "coverSource": "https://www.yes24.com/product/goods/38248102"
+          "coverSource": "https://www.yes24.com/product/goods/38248102",
+          "spineColor": "#fef4eb",
+          "spineInk": "#181a18",
+          "spineAccent": "#5f433c"
         },
         {
           "id": "2018-43",
@@ -1527,7 +2082,10 @@
           "author": "다니엘 슈라이버",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/59192332/XL",
-          "coverSource": "https://www.yes24.com/product/goods/59192332"
+          "coverSource": "https://www.yes24.com/product/goods/59192332",
+          "spineColor": "#f0efeb",
+          "spineInk": "#181a18",
+          "spineAccent": "#181a18"
         },
         {
           "id": "2018-44",
@@ -1535,7 +2093,10 @@
           "author": "이언 매큐언",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/41833671/XL",
-          "coverSource": "https://www.yes24.com/product/goods/41833671"
+          "coverSource": "https://www.yes24.com/product/goods/41833671",
+          "spineColor": "#000000",
+          "spineInk": "#ffffff",
+          "spineAccent": "#acbfb0"
         },
         {
           "id": "2018-45",
@@ -1543,7 +2104,10 @@
           "author": "마스다 미리",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/3763/27/cover500/8954624111_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=37632758"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=37632758",
+          "spineColor": "#d7e4e1",
+          "spineInk": "#181a18",
+          "spineAccent": "#2c2b37"
         }
       ],
       "source": "https://huiyu.tistory.com/entry/2018%EB%85%84%EC%97%90-%EC%9D%BD%EC%9D%80-%EC%B1%85%EB%93%A4",
@@ -1559,7 +2123,10 @@
           "author": "설민석",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/8989/92/cover500/e893387069_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=89899212"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=89899212",
+          "spineColor": "#aea8aa",
+          "spineInk": "#181a18",
+          "spineAccent": "#3c0001"
         },
         {
           "id": "2017-02",
@@ -1567,7 +2134,10 @@
           "author": "강원국",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/12184873/XL",
-          "coverSource": "https://www.yes24.com/product/goods/12184873"
+          "coverSource": "https://www.yes24.com/product/goods/12184873",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#8d684e"
         },
         {
           "id": "2017-03",
@@ -1575,7 +2145,10 @@
           "author": "흔글",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/27843273/XL",
-          "coverSource": "https://www.yes24.com/product/goods/27843273"
+          "coverSource": "https://www.yes24.com/product/goods/27843273",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#181a18"
         },
         {
           "id": "2017-04",
@@ -1583,7 +2156,10 @@
           "author": "정지훈",
           "status": "finished",
           "cover": "https://image.coupangcdn.com/image/retail/images/2025/04/23/9/6/81981c4b-e23a-4a84-a4fd-e31ad72fe894.jpg",
-          "coverSource": "https://www.coupang.com/vp/products/8728444986"
+          "coverSource": "https://www.coupang.com/vp/products/8728444986",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#ad976e"
         },
         {
           "id": "2017-05",
@@ -1591,7 +2167,10 @@
           "author": "유시민",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/13644727/XL",
-          "coverSource": "https://www.yes24.com/product/goods/13644727"
+          "coverSource": "https://www.yes24.com/product/goods/13644727",
+          "spineColor": "#b99e75",
+          "spineInk": "#181a18",
+          "spineAccent": "#fcfcfb"
         },
         {
           "id": "2017-06",
@@ -1599,7 +2178,10 @@
           "author": "임백준",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/415216/XL",
-          "coverSource": "https://www.yes24.com/product/goods/415216"
+          "coverSource": "https://www.yes24.com/product/goods/415216",
+          "spineColor": "#fce85c",
+          "spineInk": "#181a18",
+          "spineAccent": "#0b0a00"
         },
         {
           "id": "2017-07",
@@ -1607,7 +2189,10 @@
           "author": "김민규",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/36107195/XL",
-          "coverSource": "https://www.yes24.com/product/goods/36107195"
+          "coverSource": "https://www.yes24.com/product/goods/36107195",
+          "spineColor": "#eddece",
+          "spineInk": "#181a18",
+          "spineAccent": "#4f3d3e"
         },
         {
           "id": "2017-08",
@@ -1615,7 +2200,10 @@
           "author": "김성완 외",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/24767236/XL",
-          "coverSource": "https://www.yes24.com/product/goods/24767236"
+          "coverSource": "https://www.yes24.com/product/goods/24767236",
+          "spineColor": "#971e1c",
+          "spineInk": "#ffffff",
+          "spineAccent": "#e8d4d3"
         },
         {
           "id": "2017-09",
@@ -1623,7 +2211,10 @@
           "author": "이토후지 마사시",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/1480452/XL",
-          "coverSource": "https://www.yes24.com/product/goods/1480452"
+          "coverSource": "https://www.yes24.com/product/goods/1480452",
+          "spineColor": "#cd2f4a",
+          "spineInk": "#ffffff",
+          "spineAccent": "#fcfcfe"
         },
         {
           "id": "2017-10",
@@ -1631,7 +2222,10 @@
           "author": "박스 브라운",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/42685760/XL",
-          "coverSource": "https://www.yes24.com/product/goods/42685760"
+          "coverSource": "https://www.yes24.com/product/goods/42685760",
+          "spineColor": "#f4e908",
+          "spineInk": "#181a18",
+          "spineAccent": "#29304a"
         },
         {
           "id": "2017-11",
@@ -1639,7 +2233,10 @@
           "author": "앙투안 드 생텍쥐페리",
           "status": "finished",
           "cover": "https://image.aladin.co.kr/product/30742/46/cover500/e412530454_1.jpg",
-          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=307424664"
+          "coverSource": "https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=307424664",
+          "spineColor": "#0085d0",
+          "spineInk": "#000000",
+          "spineAccent": "#d8ece7"
         },
         {
           "id": "2017-12",
@@ -1647,7 +2244,10 @@
           "author": "구작가",
           "status": "finished",
           "cover": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1666636323i/26079118.jpg",
-          "coverSource": "https://www.goodreads.com/book/show/26079118"
+          "coverSource": "https://www.goodreads.com/book/show/26079118",
+          "spineColor": "#fbed80",
+          "spineInk": "#181a18",
+          "spineAccent": "#acc59f"
         },
         {
           "id": "2017-13",
@@ -1655,7 +2255,10 @@
           "author": "최용범",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/80860615/XL",
-          "coverSource": "https://www.yes24.com/product/goods/80860615"
+          "coverSource": "https://www.yes24.com/product/goods/80860615",
+          "spineColor": "#f6eee1",
+          "spineInk": "#181a18",
+          "spineAccent": "#3f62a6"
         },
         {
           "id": "2017-14",
@@ -1663,7 +2266,10 @@
           "author": "정동완",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/38821822/XL",
-          "coverSource": "https://www.yes24.com/product/goods/38821822"
+          "coverSource": "https://www.yes24.com/product/goods/38821822",
+          "spineColor": "#b5dee2",
+          "spineInk": "#181a18",
+          "spineAccent": "#552c2b"
         },
         {
           "id": "2017-15",
@@ -1671,7 +2277,10 @@
           "author": "조슈아 포어",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/26947170/XL",
-          "coverSource": "https://www.yes24.com/product/goods/26947170"
+          "coverSource": "https://www.yes24.com/product/goods/26947170",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#f35269"
         },
         {
           "id": "2017-16",
@@ -1679,7 +2288,10 @@
           "author": "서정욱",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/3071331/XL",
-          "coverSource": "https://www.yes24.com/product/goods/3071331"
+          "coverSource": "https://www.yes24.com/product/goods/3071331",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#92909c"
         },
         {
           "id": "2017-17",
@@ -1687,7 +2299,10 @@
           "author": "구작가",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/38242266/XL",
-          "coverSource": "https://www.yes24.com/product/goods/38242266"
+          "coverSource": "https://www.yes24.com/product/goods/38242266",
+          "spineColor": "#f19ea6",
+          "spineInk": "#181a18",
+          "spineAccent": "#efe7ba"
         },
         {
           "id": "2017-18",
@@ -1695,7 +2310,10 @@
           "author": "이병률",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/3986918/XL",
-          "coverSource": "https://www.yes24.com/product/goods/3986918"
+          "coverSource": "https://www.yes24.com/product/goods/3986918",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#181a18"
         },
         {
           "id": "2017-19",
@@ -1703,7 +2321,10 @@
           "author": "유키 히로시",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/56426522/XL",
-          "coverSource": "https://m.yes24.com/goods/detail/56426522"
+          "coverSource": "https://m.yes24.com/goods/detail/56426522",
+          "spineColor": "#ffffff",
+          "spineInk": "#181a18",
+          "spineAccent": "#663c63"
         },
         {
           "id": "2017-20",
@@ -1711,7 +2332,10 @@
           "author": "윤태호",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/45471958/XL",
-          "coverSource": "https://m.yes24.com/Goods/Detail/45471958"
+          "coverSource": "https://m.yes24.com/Goods/Detail/45471958",
+          "spineColor": "#fefefe",
+          "spineInk": "#181a18",
+          "spineAccent": "#dd4371"
         },
         {
           "id": "2017-21",
@@ -1719,7 +2343,10 @@
           "author": "유시민",
           "status": "finished",
           "cover": "https://asset.m-gs.kr/prod/38171317/1/550",
-          "coverSource": "https://m.gsshop.com/prd/prd.gs?prdid=38171317"
+          "coverSource": "https://m.gsshop.com/prd/prd.gs?prdid=38171317",
+          "spineColor": "#fdfdfd",
+          "spineInk": "#181a18",
+          "spineAccent": "#a69b5b"
         },
         {
           "id": "2017-22",
@@ -1727,7 +2354,10 @@
           "author": "마크 맨슨",
           "status": "finished",
           "cover": "https://image.yes24.com/goods/54233937/XL",
-          "coverSource": "https://www.yes24.com/product/goods/54233937"
+          "coverSource": "https://www.yes24.com/product/goods/54233937",
+          "spineColor": "#ff6f3c",
+          "spineInk": "#181a18",
+          "spineAccent": "#1d1a1b"
         }
       ],
       "source": "https://huiyu.tistory.com/entry/2017%EB%85%84-%EC%9D%BD%EC%9D%80-%EC%B1%85-%EC%A0%95%EB%A6%AC"
