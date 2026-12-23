@@ -15,19 +15,9 @@ layout: default
   <p class="placeholder">Coming soon.</p>
   {% endif %}
 </section>
-<section class="section home-section" id="books">
-  <div class="section-head"><h2>Books</h2></div>
-  <a class="books-entry" href="{% if lang == 'en' %}{{ '/en/books/' | relative_url }}{% else %}{{ '/books/' | relative_url }}{% endif %}">
-    <div class="books-entry-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-    <div><strong>Reading archive</strong><small>2017–2027 · {{ site.data.reading.total }} entries</small></div><span class="entry-arrow" aria-hidden="true">↗</span>
-  </a>
-</section>
-<section class="section home-section" id="films">
-  <div class="section-head"><h2>Films</h2></div>
-  <a class="books-entry" href="{% if lang == 'en' %}{{ '/en/films/' | relative_url }}{% else %}{{ '/films/' | relative_url }}{% endif %}">
-    <span class="film-entry-icon" aria-hidden="true">▣</span>
-    <div><strong>Film archive</strong><small>{{ site.data.films.movies.size }} films</small></div><span class="entry-arrow" aria-hidden="true">↗</span>
-  </a>
+<section class="section home-section" id="archive">
+  <div class="section-head"><h2><a href="{% if lang == 'en' %}{{ '/en/archive/' | relative_url }}{% else %}{{ '/archive/' | relative_url }}{% endif %}">Archive</a></h2></div>
+  {% include archive-cards.html %}
 </section>
 <section class="section home-section" id="about">
   <div class="section-head"><h2>About</h2></div>
