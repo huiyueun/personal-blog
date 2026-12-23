@@ -7,3 +7,5 @@
 .about-copy{max-width:720px;color:#414943;font-size:.95rem;line-height:1.85}.about-copy p{margin:0 0 16px;word-break:keep-all}.about-links{display:flex;gap:20px;flex-wrap:wrap;font-size:.8rem;color:#36775e;margin-top:21px}
 .books-meta{color:#687169;font-size:.86rem;margin:8px 0 0}.footer{min-height:76px}
 @media(max-width:720px){.masthead{gap:12px}.masthead nav{justify-content:flex-start;gap:24px}.home-hero{padding:39px 0 31px}.home-hero .lead{font-size:.82rem}.home-section{padding:22px 0 28px}.home-section .section-head h2{font-size:1.42rem}.home-section .section-head{margin-bottom:14px}.books-entry{padding:13px;gap:13px}.about-copy{font-size:.89rem}.footer div{gap:12px}}
+
+.film-entry-icon{display:grid;place-items:center;flex:none;background:#e6ece3;color:#36775e;width:84px;height:45px;font-size:2rem;border:1px solid #cbd4c7;border-radius:4px;line-height:1}@media(max-width:720px){.film-entry-icon{width:70px}}
