@@ -3,23 +3,20 @@ layout: default
 ---
 {% assign lang = page.lang | default: 'ko' %}
 <section class="books-hero" aria-labelledby="books-title">
-  <p class="eyebrow"><span class="dot"></span> Reading archive · 2017 — 2027</p>
-  <h1 id="books-title">{% if lang == 'ko' %}나의 책장{% else %}A shelf of years{% endif %}</h1>
-  <p class="lead">{% if lang == 'ko' %}읽었던 책을 한 권씩 쌓아가는 기록.{% else %}A record of reading, one book at a time.{% endif %}</p>
-  <div class="books-summary"><span><b>{{ site.data.reading.total }}</b> {% if lang == 'ko' %}기록{% else %}entries{% endif %}</span><span><b>10</b> {% if lang == 'ko' %}년의 책장{% else %}years of reading{% endif %}</span><span><b>2027</b> {% if lang == 'ko' %}새로운 페이지{% else %}a new chapter{% endif %}</span></div>
+  <h1 id="books-title">Books</h1>
+  <p class="books-meta">2017–2027 · {{ site.data.reading.total }} entries</p>
 </section>
 <div class="books-tools">
- <nav class="year-nav" aria-label="{% if lang == 'ko' %}연도 이동{% else %}Jump to year{% endif %}">{% for shelf in site.data.reading.years %}<a href="#year-{{ shelf.year }}">{{ shelf.year }}</a>{% endfor %}</nav>
- <label class="book-search"><span>{% if lang == 'ko' %}책 검색{% else %}Find a book{% endif %}</span><input id="book-search" type="search" placeholder="{% if lang == 'ko' %}제목 또는 저자{% else %}Title or author{% endif %}" autocomplete="off"></label>
+ <nav class="year-nav" aria-label="Jump to year">{% for shelf in site.data.reading.years %}<a href="#year-{{ shelf.year }}">{{ shelf.year }}</a>{% endfor %}</nav>
+ <label class="book-search"><span>Search</span><input id="book-search" type="search" placeholder="Title or author" autocomplete="off"></label>
  <span class="sr-only" id="search-status" role="status"></span>
 </div>
-<p class="book-caption">{% if lang == 'ko' %}책등을 누르면 책을 꺼내 볼 수 있습니다. 표지는 확인된 출판사의 참고 이미지입니다.{% else %}Select a spine to pull a book off the shelf. Available covers are reference images of published editions.{% endif %}</p>
 {% for shelf in site.data.reading.years %}
 <section id="year-{{ shelf.year }}" class="year-shelf" data-year="{{ shelf.year }}">
   <header class="shelf-heading">
     <h2>{{ shelf.year }}</h2>
-    <span class="shelf-count">{{ shelf.books.size }} {% if lang == 'ko' %}권·기록{% else %}entries{% endif %}</span>
-    {% if shelf.source %}<a class="shelf-source" href="{{ shelf.source | escape }}" target="_blank" rel="noopener noreferrer">{% if lang == 'ko' %}원래 독서 기록{% else %}Original reading log{% endif %} ↗</a>{% endif %}
+    <span class="shelf-count">{{ shelf.books.size }} books</span>
+    {% if shelf.source %}<a class="shelf-source" href="{{ shelf.source | escape }}" target="_blank" rel="noopener noreferrer">Archive ↗</a>{% endif %}
   </header>
   {% if shelf.books.size > 0 %}
     <div class="shelf-books">
@@ -33,22 +30,22 @@ layout: default
       {% endfor %}
     </div>
   {% else %}
-    <div class="shelf-empty"><span class="empty-book" aria-hidden="true">+</span><span>{% if lang == 'ko' %}올해의 새로운 이야기를 기다리는 책장.<small>제목, 저자, 현재 페이지, 감상 등을 기록할 수 있습니다.</small>{% else %}A shelf waiting for new stories.<small>Title, author, reading progress and notes can be recorded here.</small>{% endif %}</span></div>
+    <div class="shelf-empty"><span class="empty-book" aria-hidden="true">+</span><span>No books yet.</span></div>
   {% endif %}
   {% if shelf.note_ko or shelf.note_en %}<p class="shelf-note">{% if lang == 'ko' %}{{ shelf.note_ko | escape }}{% else %}{{ shelf.note_en | escape }}{% endif %}</p>{% endif %}
 </section>
 {% endfor %}
 <section id="book-detail" class="book-detail" hidden aria-labelledby="detail-title">
  <div class="detail-shell">
-   <button class="book-close" aria-label="{% if lang == 'ko' %}닫기{% else %}Close{% endif %}" type="button">×</button>
+   <button class="book-close" aria-label="Close" type="button">×</button>
    <div class="detail-cover" id="detail-cover" aria-hidden="true"><span id="cover-year"></span><strong id="cover-title"></strong><span id="cover-author"></span><img id="actual-cover" alt="" referrerpolicy="no-referrer" hidden></div>
    <div class="detail-copy">
       <p id="detail-year" class="eyebrow"></p><h2 id="detail-title"></h2><p id="detail-author"></p>
       <p id="detail-status" class="status-pill"></p><p id="detail-finished" hidden></p>
       <div id="detail-progress" hidden><progress id="progress-bar" max="100" value="0"></progress><p id="progress-text"></p></div>
       <p id="detail-note" hidden></p>
-      <a id="cover-source" class="cover-source" target="_blank" rel="noopener noreferrer" hidden>{% if lang == 'ko' %}표지 출처{% else %}Cover source{% endif %} ↗</a>
-      <a id="detail-source" class="detail-source" target="_blank" rel="noopener noreferrer" hidden>{% if lang == 'ko' %}기존 독서 기록 보기{% else %}View original reading log{% endif %} ↗</a>
+      <a id="cover-source" class="cover-source" target="_blank" rel="noopener noreferrer" hidden>Cover source ↗</a>
+      <a id="detail-source" class="detail-source" target="_blank" rel="noopener noreferrer" hidden>Archive ↗</a>
    </div>
  </div>
 </section>
