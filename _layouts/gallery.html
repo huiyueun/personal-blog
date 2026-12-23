@@ -2,33 +2,38 @@
 layout: default
 ---
 {% assign lang = page.lang | default: 'ko' %}
-<section class="hero" aria-labelledby="intro">
-  <p class="eyebrow"><span class="dot"></span> A personal archive · 2027</p>
-  <h1 id="intro">{% if lang == 'ko' %}만들고, 배우고,<br>기록합니다.{% else %}Making, learning,<br>and documenting.{% endif %}</h1>
-  <p class="lead">{% if lang == 'ko' %}만들고, 탐구하고, 생각하는 과정의 기록.{% else %}A record of making, exploring, and thinking.{% endif %}</p>
-  <a class="down" href="#projects" aria-label="{% if lang == 'ko' %}프로젝트 보기{% else %}View projects{% endif %}">↓</a>
+<section class="hero home-hero" aria-labelledby="intro">
+  <h1 id="intro">Huiyu Eun</h1>
+  <p class="lead">Software Engineer · Robotics &amp; AI · Graphics</p>
 </section>
-{% assign sections = "projects,research,essays" | split: "," %}
-{% for section in sections %}
- {% assign entries = site[section] | where: "lang", lang | sort: "date" | reverse %}
- <section class="section" id="{{ section }}">
-   <div class="section-head"><span class="index">0{{ forloop.index }}</span><h2>{{ section | capitalize }}</h2><span class="count">{{ entries.size | prepend: "0" | slice: -2, 2 }}</span></div>
-   <p class="subhead">{% if section == "projects" %}{% if lang == "ko" %}아이디어부터 결과까지, 함께 만들어가는 과정.{% else %}From idea to outcome, a record of making together.{% endif %}{% elsif section == "research" %}{% if lang == "ko" %}질문에서 시작하는 기술 탐구.{% else %}Exploring technology through questions.{% endif %}{% else %}{% if lang == "ko" %}기술과 일상에서 발견한 생각들.{% else %}Reflections on technology and everyday life.{% endif %}{% endif %}</p>
-   {% if entries.size > 0 %}
-    <div class="cards {% unless section == 'projects' %}list{% endunless %}">
-    {% for entry in entries %}<a class="card" href="{{ entry.url | relative_url }}">{% if entry.image %}<img loading="lazy" src="{{ entry.image | relative_url }}" alt="{{ entry.image_alt | default: '' | escape }}">{% endif %}<span class="card-date">{{ entry.date | date: "%Y.%m.%d" }}</span><h3>{{ entry.title | escape }}</h3>{% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}<span class="arrow" aria-hidden="true">↗</span></a>{% endfor %}
-    </div>
-   {% else %}
-     <div class="empty {% if section == 'projects' %}empty-gallery{% endif %}"><span class="empty-mark" aria-hidden="true">+</span><span>{% if lang == "ko" %}아직 공개된 기록이 없습니다.{% else %}No entries yet.{% endif %}</span></div>
-   {% endif %}
- </section>
-{% endfor %}
-<section class="section" id="books">
- <div class="section-head"><span class="index">04</span><h2>Books</h2><span class="count">{{ site.data.reading.total }}</span></div>
- <p class="subhead">{% if lang == "ko" %}한 권씩 쌓여 온 시간의 기록. 2017년부터 이어진 나의 책장.{% else %}Time recorded one book at a time. A shelf of reading since 2017.{% endif %}</p>
- <a class="card" style="display:block;min-height:130px" href="{% if lang == 'en' %}{{ '/en/books/' | relative_url }}{% else %}{{ '/books/' | relative_url }}{% endif %}"><span class="card-date">2017 — 2027</span><h3>{% if lang == "ko" %}연도별 책장{% else %}A shelf of years{% endif %}</h3><p>{% if lang == "ko" %}읽었던 책, 그리고 앞으로 읽어갈 책들.{% else %}Books read, and books yet to come.{% endif %}</p><span class="arrow" aria-hidden="true">↗</span></a>
+{% assign entries = site.projects | where: "lang", lang | sort: "date" | reverse %}
+<section class="section home-section" id="projects">
+  <div class="section-head"><h2>Projects</h2></div>
+  {% if entries.size > 0 %}
+  <div class="cards">{% for entry in entries %}<a class="card" href="{{ entry.url | relative_url }}">{% if entry.image %}<img loading="lazy" src="{{ entry.image | relative_url }}" alt="{{ entry.image_alt | default: '' | escape }}">{% endif %}<span class="card-date">{{ entry.date | date: "%Y.%m.%d" }}</span><h3>{{ entry.title | escape }}</h3>{% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}<span class="arrow" aria-hidden="true">↗</span></a>{% endfor %}</div>
+  {% else %}
+  <p class="placeholder">Coming soon.</p>
+  {% endif %}
 </section>
-<section class="section" id="about">
- <div class="section-head"><span class="index">05</span><h2>About</h2></div>
- <div class="empty"><span class="empty-mark" aria-hidden="true">+</span><span>{% if lang == "ko" %}소개는 준비 중입니다.{% else %}About page coming soon.{% endif %}</span></div>
+<section class="section home-section" id="books">
+  <div class="section-head"><h2>Books</h2></div>
+  <a class="books-entry" href="{% if lang == 'en' %}{{ '/en/books/' | relative_url }}{% else %}{{ '/books/' | relative_url }}{% endif %}">
+    <div class="books-entry-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div><strong>Reading archive</strong><small>2017–2027 · {{ site.data.reading.total }} entries</small></div><span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
+</section>
+<section class="section home-section" id="about">
+  <div class="section-head"><h2>About</h2></div>
+  <div class="about-copy">
+  {% if lang == 'ko' %}
+    <p>삼성리서치에서 소프트웨어 엔지니어로 일하고 있습니다. 10년 이상 그래픽스와 UI 플랫폼, 3D 인터랙션, AI 기술을 개발해 왔으며, 현재는 로봇 시뮬레이션 기술을 개발하고 있습니다.</p>
+    <p>성균관대학교 DMC공학과 석사과정에서 신경망 기반 학습을 통한 로봇의 Sim-to-Real Gap 보정 방법을 연구하고 있습니다.</p>
+    <p>일상에서는 달리기와 독서를 즐기고, AI를 활용해 작은 아이디어를 직접 만들어 봅니다. 이곳에 개발한 프로젝트와 읽은 책, 그 과정의 기록을 남깁니다.</p>
+  {% else %}
+    <p>I am a software engineer at Samsung Research with over ten years of experience in graphics, UI platforms, 3D interaction, and AI. I currently develop robot simulation technology.</p>
+    <p>I am pursuing a master's degree in DMC Engineering at Sungkyunkwan University, researching neural network-based learning methods to reduce the sim-to-real gap.</p>
+    <p>Outside of work, I enjoy running, reading, and bringing small ideas to life with AI. This is where I keep a record of my projects, books, and creative process.</p>
+  {% endif %}
+  </div>
+  <div class="about-links"><a href="https://www.linkedin.com/in/huiyu-eun-a34a95134/">LinkedIn ↗</a><a href="https://github.com/huiyueun">GitHub ↗</a><a href="https://huiyu.tistory.com/">Tistory ↗</a></div>
 </section>
