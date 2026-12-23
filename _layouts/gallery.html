@@ -23,7 +23,12 @@ layout: default
    {% endif %}
  </section>
 {% endfor %}
+<section class="section" id="books">
+ <div class="section-head"><span class="index">04</span><h2>Books</h2><span class="count">{{ site.data.reading.total }}</span></div>
+ <p class="subhead">{% if lang == "ko" %}한 권씩 쌓여 온 시간의 기록. 2017년부터 이어진 나의 책장.{% else %}Time recorded one book at a time. A shelf of reading since 2017.{% endif %}</p>
+ <a class="card" style="display:block;min-height:130px" href="{% if lang == 'en' %}{{ '/en/books/' | relative_url }}{% else %}{{ '/books/' | relative_url }}{% endif %}"><span class="card-date">2017 — 2027</span><h3>{% if lang == "ko" %}연도별 책장{% else %}A shelf of years{% endif %}</h3><p>{% if lang == "ko" %}읽었던 책, 그리고 앞으로 읽어갈 책들.{% else %}Books read, and books yet to come.{% endif %}</p><span class="arrow" aria-hidden="true">↗</span></a>
+</section>
 <section class="section" id="about">
- <div class="section-head"><span class="index">04</span><h2>About</h2></div>
+ <div class="section-head"><span class="index">05</span><h2>About</h2></div>
  <div class="empty"><span class="empty-mark" aria-hidden="true">+</span><span>{% if lang == "ko" %}소개는 준비 중입니다.{% else %}About page coming soon.{% endif %}</span></div>
 </section>
