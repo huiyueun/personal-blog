@@ -1,0 +1,1317 @@
+{
+  "years": [
+    {
+      "year": 2027,
+      "books": []
+    },
+    {
+      "year": 2026,
+      "books": [
+        {
+          "id": "2026-01",
+          "title": "AI 에이전트 생태계",
+          "author": "조쉬(이주환)",
+          "status": "finished"
+        },
+        {
+          "id": "2026-02",
+          "title": "어디서 살 것인가",
+          "author": "유현준",
+          "status": "finished"
+        },
+        {
+          "id": "2026-03",
+          "title": "먼저 온 미래",
+          "author": "장강명",
+          "status": "finished"
+        },
+        {
+          "id": "2026-04",
+          "title": "MIT 로봇 수업",
+          "author": "다니엘라 루스",
+          "status": "finished"
+        },
+        {
+          "id": "2026-05",
+          "title": "피지컬AI 메가트렌드",
+          "author": "최홍섭·원미르",
+          "status": "finished"
+        },
+        {
+          "id": "2026-06",
+          "title": "경험의 멸종",
+          "author": "크리스틴 로젠",
+          "status": "finished"
+        },
+        {
+          "id": "2026-07",
+          "title": "양면의 조개껍데기",
+          "author": "김초엽",
+          "status": "finished"
+        },
+        {
+          "id": "2026-08",
+          "title": "괴테는 모든 것을 말했다",
+          "author": "스즈키 유이",
+          "status": "finished"
+        },
+        {
+          "id": "2026-09",
+          "title": "도둑맞은 집중력",
+          "author": "요한 하리",
+          "status": "finished"
+        },
+        {
+          "id": "2026-10",
+          "title": "서성이다",
+          "author": "장강명",
+          "status": "finished"
+        },
+        {
+          "id": "2026-11",
+          "title": "AI 신의 탄생, 인간의 종말",
+          "author": "엘레에저·네이트",
+          "status": "finished"
+        },
+        {
+          "id": "2026-12",
+          "title": "좋아한다 말하기에 조금 숨이 차지만",
+          "status": "finished"
+        },
+        {
+          "id": "2026-13",
+          "title": "기술이 바꾼 일상의 역사",
+          "author": "연유진",
+          "status": "finished"
+        },
+        {
+          "id": "2026-14",
+          "title": "논문의 힘",
+          "author": "김기란",
+          "status": "finished"
+        },
+        {
+          "id": "2026-15",
+          "title": "빵충 사육 준수 사항",
+          "author": "김혜영",
+          "status": "finished"
+        },
+        {
+          "id": "2026-16",
+          "title": "논문 쓸 때 알았더라면 좋았을 것들",
+          "author": "박용근",
+          "status": "finished"
+        },
+        {
+          "id": "2026-17",
+          "title": "우연한 미래에 우리가 있어서",
+          "author": "신용목",
+          "status": "finished"
+        },
+        {
+          "id": "2026-18",
+          "title": "초보자를 위한 학위논문 작성법",
+          "status": "finished"
+        }
+      ]
+    },
+    {
+      "year": 2025,
+      "books": [
+        {
+          "id": "2025-01",
+          "title": "녹나무의 여신",
+          "author": "히가시노 게이고",
+          "status": "finished"
+        },
+        {
+          "id": "2025-02",
+          "title": "100 Days of runner",
+          "author": "이동훈",
+          "status": "finished"
+        },
+        {
+          "id": "2025-03",
+          "title": "소년이 온다",
+          "author": "한강",
+          "status": "finished"
+        },
+        {
+          "id": "2025-04",
+          "title": "인생에 달리기가 필요한 시간",
+          "author": "권은주",
+          "status": "finished"
+        },
+        {
+          "id": "2025-05",
+          "title": "그 해 여름, 완주",
+          "author": "김금희",
+          "status": "finished"
+        },
+        {
+          "id": "2025-06",
+          "title": "파타고니아, 파도가 칠 때 서핑을",
+          "author": "이본 쉬나드",
+          "status": "finished"
+        },
+        {
+          "id": "2025-07",
+          "title": "슈독",
+          "author": "필 나이트",
+          "status": "finished"
+        },
+        {
+          "id": "2025-08",
+          "title": "여행의 이유",
+          "author": "김영하",
+          "status": "finished"
+        },
+        {
+          "id": "2025-09",
+          "title": "시대예보: 경량문명의 탄생",
+          "author": "송길영",
+          "status": "finished"
+        },
+        {
+          "id": "2025-10",
+          "title": "듀얼브레인",
+          "author": "이선 몰릭",
+          "status": "finished"
+        }
+      ]
+    },
+    {
+      "year": 2024,
+      "books": [
+        {
+          "id": "2024-01",
+          "title": "트렌드코리아 2024",
+          "status": "finished"
+        },
+        {
+          "id": "2024-02",
+          "title": "시대예보: 핵개인의 시대",
+          "author": "송길영",
+          "status": "finished"
+        },
+        {
+          "id": "2024-03",
+          "title": "다정한 것이 살아남는다",
+          "status": "finished"
+        },
+        {
+          "id": "2024-04",
+          "title": "그러라 그래",
+          "author": "양희은",
+          "status": "finished"
+        },
+        {
+          "id": "2024-05",
+          "title": "미래에서 온 남자 폰 노이만",
+          "status": "finished"
+        },
+        {
+          "id": "2024-06",
+          "title": "약간의 거리를 둔다",
+          "author": "소노 아야코",
+          "status": "finished"
+        },
+        {
+          "id": "2024-07",
+          "title": "만일 내가 인생을 다시 산다면",
+          "author": "김혜남",
+          "status": "finished"
+        },
+        {
+          "id": "2024-08",
+          "title": "느리게 나이 드는 습관",
+          "author": "정희원",
+          "status": "finished"
+        },
+        {
+          "id": "2024-09",
+          "title": "날마다 젊어지는 처방전",
+          "author": "송은호",
+          "status": "finished"
+        },
+        {
+          "id": "2024-10",
+          "title": "사람풍경",
+          "author": "김형경",
+          "status": "finished"
+        },
+        {
+          "id": "2024-11",
+          "title": "단 한 사람",
+          "author": "최진영",
+          "status": "finished"
+        },
+        {
+          "id": "2024-12",
+          "title": "마흔에 읽는 쇼펜하우어",
+          "status": "finished"
+        },
+        {
+          "id": "2024-13",
+          "title": "사랑을 무게로 안 느끼게",
+          "author": "박완서",
+          "status": "finished"
+        },
+        {
+          "id": "2024-14",
+          "title": "우리는 약속도 없이 사랑을 하고",
+          "author": "정현우",
+          "status": "finished"
+        },
+        {
+          "id": "2024-15",
+          "title": "모순",
+          "author": "양귀자",
+          "status": "finished"
+        },
+        {
+          "id": "2024-16",
+          "title": "안녕한 내일",
+          "author": "정은우",
+          "status": "finished"
+        },
+        {
+          "id": "2024-17",
+          "title": "만약 고교야구 여자 매니저가 피터 드러커를 읽는다면",
+          "author": "이와사키 나쓰미",
+          "status": "finished"
+        },
+        {
+          "id": "2024-18",
+          "title": "게임이 세상을 바꾸는 방법",
+          "author": "제인 맥고니걸",
+          "status": "finished"
+        },
+        {
+          "id": "2024-19",
+          "title": "그대들, 어떻게 살 것인가",
+          "author": "요시노 겐자부로",
+          "status": "finished"
+        },
+        {
+          "id": "2024-20",
+          "title": "나이 든다는 것에 관하여",
+          "author": "베레나 카스트",
+          "status": "finished"
+        },
+        {
+          "id": "2024-21",
+          "title": "희랍어 시간",
+          "author": "한강",
+          "status": "finished"
+        }
+      ],
+      "source": "https://huiyu.tistory.com/category/%EC%9D%BC%EC%83%81/%EB%8F%85%EC%84%9C",
+      "note_ko": "완독 번호는 23번까지 확인되지만, 공개 기록에서 확인한 21개 제목만 수록했습니다.",
+      "note_en": "The original record reaches no. 23; this shelf includes only the 21 titles visible in the public archive."
+    },
+    {
+      "year": 2023,
+      "books": [
+        {
+          "id": "2023-01",
+          "title": "부동산 변곡점이 왔다",
+          "author": "삼토시",
+          "status": "finished"
+        },
+        {
+          "id": "2023-02",
+          "title": "트렌드코리아 2023",
+          "status": "finished"
+        },
+        {
+          "id": "2023-03",
+          "title": "지구 끝의 온실",
+          "author": "김초엽",
+          "status": "finished"
+        },
+        {
+          "id": "2023-04",
+          "title": "시절일기",
+          "author": "김연수",
+          "status": "finished"
+        },
+        {
+          "id": "2023-05",
+          "title": "우리가 빛의 속도로 갈 수 없다면",
+          "author": "김초엽",
+          "status": "finished"
+        },
+        {
+          "id": "2023-06",
+          "title": "원씽",
+          "author": "게리 켈러·제이 파파산",
+          "status": "finished"
+        },
+        {
+          "id": "2023-07",
+          "title": "새는 날아가면서 뒤돌아보지 않는다",
+          "author": "류시화",
+          "status": "finished"
+        },
+        {
+          "id": "2023-08",
+          "title": "가진 돈은 몽땅 써라",
+          "author": "호리에 다카후미",
+          "status": "finished"
+        },
+        {
+          "id": "2023-09",
+          "title": "언스크립티드: 부의 추월차선 완결판",
+          "author": "엠제이 드마코",
+          "status": "finished"
+        },
+        {
+          "id": "2023-10",
+          "title": "코딩숫자동화 팜 1: 숫자농장",
+          "status": "finished"
+        },
+        {
+          "id": "2023-11",
+          "title": "빠르게 실패하기",
+          "author": "존 크럼볼츠·라이언 바비노",
+          "status": "finished"
+        },
+        {
+          "id": "2023-12",
+          "title": "구의 증명",
+          "author": "최진영",
+          "status": "finished"
+        },
+        {
+          "id": "2023-13",
+          "title": "소프트웨어 객체의 생애주기",
+          "author": "테드 창",
+          "status": "finished"
+        },
+        {
+          "id": "2023-14",
+          "title": "말의 품격",
+          "author": "이기주",
+          "status": "finished"
+        },
+        {
+          "id": "2023-15",
+          "title": "언어의 온도",
+          "author": "이기주",
+          "status": "finished"
+        },
+        {
+          "id": "2023-16",
+          "title": "도파미네이션",
+          "status": "finished"
+        },
+        {
+          "id": "2023-17",
+          "title": "재능은 어떻게 단련되는가",
+          "author": "제프 콜빈",
+          "status": "finished"
+        },
+        {
+          "id": "2023-18",
+          "title": "매일 이곳이 좋아집니다",
+          "author": "마스다 미리",
+          "status": "finished"
+        },
+        {
+          "id": "2023-19",
+          "title": "오무라이스 잼잼 1",
+          "author": "조경규",
+          "status": "finished"
+        },
+        {
+          "id": "2023-20",
+          "title": "남에게 보여주려고 인생을 낭비하지 마라",
+          "author": "쇼펜하우어",
+          "status": "finished"
+        }
+      ],
+      "source": "https://huiyu.tistory.com/entry/2023%EB%85%84-%EB%8F%85%EC%84%9C-%EB%AA%A9%EB%A1%9D"
+    },
+    {
+      "year": 2022,
+      "books": [
+        {
+          "id": "2022-01",
+          "title": "NFT 레볼루션",
+          "status": "finished"
+        },
+        {
+          "id": "2022-02",
+          "title": "NFT 사용법",
+          "status": "finished"
+        },
+        {
+          "id": "2022-03",
+          "title": "만화로 배우는 블록체인",
+          "status": "finished"
+        },
+        {
+          "id": "2022-04",
+          "title": "만화로 배우는 곤충의 진화",
+          "status": "finished"
+        },
+        {
+          "id": "2022-05",
+          "title": "만화로 배우는 공룡의 생태",
+          "status": "finished"
+        },
+        {
+          "id": "2022-06",
+          "title": "요리코를 위해",
+          "author": "노리즈키 린타로",
+          "status": "finished"
+        },
+        {
+          "id": "2022-07",
+          "title": "리더가 다 잘할 필요는 없다",
+          "author": "클리퍼드 허드슨",
+          "status": "finished"
+        },
+        {
+          "id": "2022-08",
+          "title": "불편한 편의점",
+          "author": "김호연",
+          "status": "finished"
+        },
+        {
+          "id": "2022-09",
+          "title": "게임인류",
+          "author": "김상균",
+          "status": "finished"
+        },
+        {
+          "id": "2022-10",
+          "title": "게임 디자이너를 위한 문서 작성 기술",
+          "status": "finished"
+        },
+        {
+          "id": "2022-11",
+          "title": "창업가의 답",
+          "status": "finished"
+        },
+        {
+          "id": "2022-12",
+          "title": "0년차 게임 개발",
+          "status": "finished"
+        },
+        {
+          "id": "2022-13",
+          "title": "아이디어 불패의 법칙",
+          "author": "알베르토 사보이아",
+          "status": "finished"
+        },
+        {
+          "id": "2022-14",
+          "title": "아무튼, 달리기",
+          "status": "finished"
+        },
+        {
+          "id": "2022-15",
+          "title": "나는 달리기가 싫어",
+          "status": "finished"
+        },
+        {
+          "id": "2022-16",
+          "title": "달리기의 모든 것",
+          "status": "finished"
+        },
+        {
+          "id": "2022-17",
+          "title": "성취습관",
+          "author": "버나드 로스",
+          "status": "finished"
+        },
+        {
+          "id": "2022-18",
+          "title": "스타트업을 위한 특허 비즈니스",
+          "author": "이동기",
+          "status": "finished"
+        },
+        {
+          "id": "2022-19",
+          "title": "나는 특허로 평생 월급 받는다",
+          "author": "허주일",
+          "status": "finished"
+        },
+        {
+          "id": "2022-20",
+          "title": "BM 특허 길라잡이",
+          "status": "finished"
+        },
+        {
+          "id": "2022-21",
+          "title": "초기 스타트업을 위한 비즈니스 모델 30문 30답",
+          "status": "finished"
+        }
+      ],
+      "source": "https://huiyu.tistory.com/category/%EC%9D%BC%EC%83%81/%EB%8F%85%EC%84%9C"
+    },
+    {
+      "year": 2021,
+      "books": [
+        {
+          "id": "2021-01",
+          "title": "2021 한국의 논점",
+          "status": "finished"
+        },
+        {
+          "id": "2021-02",
+          "title": "존리의 금융문맹 탈출",
+          "author": "존 리",
+          "status": "finished"
+        },
+        {
+          "id": "2021-03",
+          "title": "두 번째 지구는 없다",
+          "author": "타일러 라쉬",
+          "status": "finished"
+        },
+        {
+          "id": "2021-04",
+          "title": "존리의 부자되기 습관",
+          "author": "존 리",
+          "status": "finished"
+        },
+        {
+          "id": "2021-05",
+          "title": "걷는 듯 천천히",
+          "author": "고레에다 히로카즈",
+          "status": "finished"
+        },
+        {
+          "id": "2021-06",
+          "title": "영화를 찍으며 생각한 것",
+          "author": "고레에다 히로카즈",
+          "status": "finished"
+        },
+        {
+          "id": "2021-07",
+          "title": "달리기의 과학",
+          "author": "크리스 네이피어",
+          "status": "finished"
+        },
+        {
+          "id": "2021-08",
+          "title": "프로그래머의 길, 멘토에게 묻다",
+          "status": "finished"
+        },
+        {
+          "id": "2021-09",
+          "title": "임백준의 대살개문",
+          "author": "임백준",
+          "status": "finished"
+        },
+        {
+          "id": "2021-10",
+          "title": "프로그래밍은 상상이다",
+          "author": "임백준",
+          "status": "finished"
+        },
+        {
+          "id": "2021-11",
+          "title": "객체지향의 사실과 오해",
+          "status": "finished"
+        },
+        {
+          "id": "2021-12",
+          "title": "달리기와 존재하기",
+          "author": "조지 쉬언",
+          "status": "finished"
+        },
+        {
+          "id": "2021-13",
+          "title": "작은 이야기를 계속하겠습니다",
+          "author": "고레에다 히로카즈",
+          "status": "finished"
+        },
+        {
+          "id": "2021-14",
+          "title": "기계는 어떻게 생각하는가",
+          "status": "finished"
+        },
+        {
+          "id": "2021-15",
+          "title": "죽을 때까지 코딩하며 사는 법",
+          "author": "홍천일",
+          "status": "finished"
+        },
+        {
+          "id": "2021-16",
+          "title": "독서의 기쁨",
+          "author": "김겨울",
+          "status": "finished"
+        },
+        {
+          "id": "2021-17",
+          "title": "도둑맞은 가난",
+          "author": "박완서",
+          "status": "finished"
+        },
+        {
+          "id": "2021-18",
+          "title": "달리기를 말할 때 내가 하고 싶은 이야기",
+          "author": "무라카미 하루키",
+          "status": "finished"
+        },
+        {
+          "id": "2021-19",
+          "title": "메타버스",
+          "author": "김상균",
+          "status": "finished"
+        },
+        {
+          "id": "2021-20",
+          "title": "라프 코스터의 재미이론",
+          "author": "라프 코스터",
+          "status": "finished"
+        },
+        {
+          "id": "2021-21",
+          "title": "유저를 끌어당기는 모바일 게임 기획",
+          "status": "finished"
+        },
+        {
+          "id": "2021-22",
+          "title": "아무튼, 술",
+          "author": "김혼비",
+          "status": "finished"
+        }
+      ],
+      "source": "https://huiyu.tistory.com/entry/2021%EB%85%84-%EB%8F%85%EC%84%9C-%EB%AA%A9%EB%A1%9D"
+    },
+    {
+      "year": 2020,
+      "books": [
+        {
+          "id": "2020-01",
+          "title": "조선에 놀러간 고양이",
+          "author": "아녕",
+          "status": "finished"
+        },
+        {
+          "id": "2020-02",
+          "title": "90년생이 온다",
+          "author": "임홍택",
+          "status": "finished"
+        },
+        {
+          "id": "2020-03",
+          "title": "오늘의 인생",
+          "author": "마스다 미리",
+          "status": "finished"
+        },
+        {
+          "id": "2020-04",
+          "title": "이러다 죽겠다 싶어서 운동을 시작했습니다",
+          "author": "고영",
+          "status": "finished"
+        },
+        {
+          "id": "2020-05",
+          "title": "뜨거운 기억, 6월 민주항쟁 100°C",
+          "author": "최규석",
+          "status": "finished"
+        },
+        {
+          "id": "2020-06",
+          "title": "헤어진 다음 날 달리기",
+          "author": "돌배",
+          "status": "finished"
+        },
+        {
+          "id": "2020-07",
+          "title": "조승연의 영어 공부기술",
+          "author": "조승연",
+          "status": "finished"
+        },
+        {
+          "id": "2020-08",
+          "title": "플루언트",
+          "author": "조승연",
+          "status": "finished"
+        },
+        {
+          "id": "2020-09",
+          "title": "후와 후와",
+          "author": "무라카미 하루키",
+          "status": "finished"
+        },
+        {
+          "id": "2020-10",
+          "title": "쓸 만한 인간",
+          "author": "박정민",
+          "status": "finished"
+        },
+        {
+          "id": "2020-11",
+          "title": "보통의 언어들",
+          "author": "김이나",
+          "status": "finished"
+        }
+      ],
+      "source": "https://huiyu.tistory.com/entry/2020%EB%85%84-%EB%8F%85%EC%84%9C-%EB%AA%A9%EB%A1%9D"
+    },
+    {
+      "year": 2019,
+      "books": [
+        {
+          "id": "2019-01",
+          "title": "시로",
+          "author": "하상욱",
+          "status": "finished"
+        },
+        {
+          "id": "2019-02",
+          "title": "거의 모든 인터넷의 역사",
+          "status": "finished"
+        },
+        {
+          "id": "2019-03",
+          "title": "노르웨이의 숲",
+          "author": "무라카미 하루키",
+          "status": "finished"
+        },
+        {
+          "id": "2019-04",
+          "title": "내 어머니 이야기 1~4권",
+          "author": "김은성",
+          "status": "finished"
+        },
+        {
+          "id": "2019-05",
+          "title": "블랙 클로버 1~3권",
+          "author": "유키 타바타",
+          "status": "finished"
+        },
+        {
+          "id": "2019-06",
+          "title": "중쇄를 찍자 1~2권",
+          "author": "마츠다 나오코",
+          "status": "finished"
+        },
+        {
+          "id": "2019-07",
+          "title": "35세 인서울 청약의 법칙",
+          "author": "월용이",
+          "status": "finished"
+        },
+        {
+          "id": "2019-08",
+          "title": "공룡 둘리에 대한 슬픈 오마주",
+          "author": "최규석",
+          "status": "finished"
+        },
+        {
+          "id": "2019-09",
+          "title": "너에게 주고픈 아름다운 시",
+          "author": "도종환 외",
+          "status": "finished"
+        },
+        {
+          "id": "2019-10",
+          "title": "500만원으로 결혼하기",
+          "author": "불친절",
+          "status": "finished"
+        },
+        {
+          "id": "2019-11",
+          "title": "천국에서 만난 다섯 사람",
+          "author": "미치 앨봄",
+          "status": "finished"
+        },
+        {
+          "id": "2019-12",
+          "title": "왕초보 월백만원 부업왕",
+          "author": "월재연 부업왕",
+          "status": "finished"
+        },
+        {
+          "id": "2019-13",
+          "title": "나는 오늘 책상을 정리하기로 했다",
+          "author": "emi",
+          "status": "finished"
+        },
+        {
+          "id": "2019-14",
+          "title": "걷는 사람, 하정우",
+          "author": "하정우",
+          "status": "finished"
+        },
+        {
+          "id": "2019-15",
+          "title": "마라톤 1년차",
+          "author": "다카기 나오코",
+          "status": "finished"
+        },
+        {
+          "id": "2019-16",
+          "title": "퇴사 후 비로소 나다운 인생이 시작되었다",
+          "author": "김가빈",
+          "status": "finished"
+        },
+        {
+          "id": "2019-17",
+          "title": "마라톤 2년차",
+          "author": "다카기 나오코",
+          "status": "finished"
+        },
+        {
+          "id": "2019-18",
+          "title": "빵가게를 습격하다",
+          "author": "무라카미 하루키",
+          "status": "finished"
+        },
+        {
+          "id": "2019-19",
+          "title": "너도 떠나보면 나를 알게 될 거야",
+          "author": "김동영",
+          "status": "finished"
+        },
+        {
+          "id": "2019-20",
+          "title": "달리기를 말할 때 내가 하고 싶은 이야기",
+          "author": "무라카미 하루키",
+          "status": "finished"
+        },
+        {
+          "id": "2019-21",
+          "title": "깎은 손톱",
+          "author": "정미진",
+          "status": "finished"
+        },
+        {
+          "id": "2019-22",
+          "title": "오늘 뭐 먹지?",
+          "author": "권여선",
+          "status": "finished"
+        }
+      ],
+      "source": "https://huiyu.tistory.com/entry/2019-%EC%9D%BD%EC%9D%80%EC%B1%85-%EC%A0%95%EB%A6%AC-1",
+      "note_ko": "여러 권으로 기록된 시리즈는 책등 하나로 표시했습니다.",
+      "note_en": "Multi-volume series are represented by a single spine."
+    },
+    {
+      "year": 2018,
+      "books": [
+        {
+          "id": "2018-01",
+          "title": "82년생 김지영",
+          "author": "조남주",
+          "status": "finished"
+        },
+        {
+          "id": "2018-02",
+          "title": "스물아홉 생일, 1년 후 죽기로 결심했다",
+          "author": "하야마 아마리",
+          "status": "finished"
+        },
+        {
+          "id": "2018-03",
+          "title": "생산적 책읽기 두 번째 이야기",
+          "author": "안상헌",
+          "status": "finished"
+        },
+        {
+          "id": "2018-04",
+          "title": "너의 췌장을 먹고 싶어",
+          "author": "스미노 요루",
+          "status": "finished"
+        },
+        {
+          "id": "2018-05",
+          "title": "어린 왕자",
+          "author": "앙투안 드 생텍쥐페리",
+          "status": "finished"
+        },
+        {
+          "id": "2018-06",
+          "title": "동물농장",
+          "author": "조지 오웰",
+          "status": "finished"
+        },
+        {
+          "id": "2018-07",
+          "title": "세 갈래 길",
+          "author": "래티샤 콜롱바니",
+          "status": "finished"
+        },
+        {
+          "id": "2018-08",
+          "title": "이렇게 작지만 확실한 행복",
+          "author": "무라카미 하루키",
+          "status": "finished"
+        },
+        {
+          "id": "2018-09",
+          "title": "유령탑",
+          "author": "에도가와 란포",
+          "status": "finished"
+        },
+        {
+          "id": "2018-10",
+          "title": "허영만의 3천만원",
+          "author": "허영만",
+          "status": "finished"
+        },
+        {
+          "id": "2018-11",
+          "title": "유시민의 글쓰기 특강",
+          "author": "유시민",
+          "status": "finished"
+        },
+        {
+          "id": "2018-12",
+          "title": "Hello Coding 쌩초보의 처음 프로그래밍 파이썬",
+          "author": "윤인성",
+          "status": "finished"
+        },
+        {
+          "id": "2018-13",
+          "title": "맘마미아 월급 재테크",
+          "author": "맘마미아",
+          "status": "finished"
+        },
+        {
+          "id": "2018-14",
+          "title": "재미있게 알아보는 AI 키워드 70",
+          "author": "미야케 요이치로·모리카와 유키히토",
+          "status": "finished"
+        },
+        {
+          "id": "2018-15",
+          "title": "이기는 습관",
+          "author": "전옥표",
+          "status": "finished"
+        },
+        {
+          "id": "2018-16",
+          "title": "블로그의 신",
+          "author": "장두현",
+          "status": "finished"
+        },
+        {
+          "id": "2018-17",
+          "title": "어른이 된다는 서글픈 일",
+          "author": "김보통",
+          "status": "finished"
+        },
+        {
+          "id": "2018-18",
+          "title": "영화를 찍으며 생각한 것",
+          "author": "고레에다 히로카즈",
+          "status": "finished"
+        },
+        {
+          "id": "2018-19",
+          "title": "나답게 살다 나답게 죽고 싶다",
+          "author": "하시다 스가코",
+          "status": "finished"
+        },
+        {
+          "id": "2018-20",
+          "title": "이것이 C언어다",
+          "author": "서현우",
+          "status": "finished"
+        },
+        {
+          "id": "2018-21",
+          "title": "마라톤에서 지는 법",
+          "author": "조엘 H. 코언",
+          "status": "finished"
+        },
+        {
+          "id": "2018-22",
+          "title": "걷는 듯 천천히",
+          "author": "고레에다 히로카즈",
+          "status": "finished"
+        },
+        {
+          "id": "2018-23",
+          "title": "키스 해링: 낙서를 사랑한 아이",
+          "author": "카이 해링",
+          "status": "finished"
+        },
+        {
+          "id": "2018-24",
+          "title": "하마터면 열심히 살 뻔했다",
+          "author": "하완",
+          "status": "finished"
+        },
+        {
+          "id": "2018-25",
+          "title": "진작 할 걸 그랬어",
+          "author": "김소영",
+          "status": "finished"
+        },
+        {
+          "id": "2018-26",
+          "title": "반딧불이",
+          "author": "무라카미 하루키",
+          "status": "finished"
+        },
+        {
+          "id": "2018-27",
+          "title": "엄마가 아니어도 괜찮아",
+          "author": "이수희",
+          "status": "finished"
+        },
+        {
+          "id": "2018-28",
+          "title": "여중생 A 1~5권",
+          "author": "허5파6",
+          "status": "finished"
+        },
+        {
+          "id": "2018-29",
+          "title": "편의점 인간",
+          "author": "무라타 사야카",
+          "status": "finished"
+        },
+        {
+          "id": "2018-30",
+          "title": "소멸세계",
+          "author": "무라타 사야카",
+          "status": "finished"
+        },
+        {
+          "id": "2018-31",
+          "title": "살인출산",
+          "author": "무라타 사야카",
+          "status": "finished"
+        },
+        {
+          "id": "2018-32",
+          "title": "혼자서도 잘 먹었습니다",
+          "author": "히라마쓰 요코",
+          "status": "finished"
+        },
+        {
+          "id": "2018-33",
+          "title": "버스데이 걸",
+          "author": "무라카미 하루키",
+          "status": "finished"
+        },
+        {
+          "id": "2018-34",
+          "title": "있으려나 서점",
+          "author": "요시타케 신스케",
+          "status": "finished"
+        },
+        {
+          "id": "2018-35",
+          "title": "유미의 세포들 1~3권",
+          "author": "이동건",
+          "status": "finished"
+        },
+        {
+          "id": "2018-36",
+          "title": "모든 순간이 너였다",
+          "author": "하태완",
+          "status": "finished"
+        },
+        {
+          "id": "2018-37",
+          "title": "에세이를 써보고 싶으세요?",
+          "author": "김은경",
+          "status": "finished"
+        },
+        {
+          "id": "2018-38",
+          "title": "당신과 함께라면 말이야",
+          "author": "오상진",
+          "status": "finished"
+        },
+        {
+          "id": "2018-39",
+          "title": "만화로 배우는 블록체인",
+          "author": "윤진",
+          "status": "finished"
+        },
+        {
+          "id": "2018-40",
+          "title": "바깥은 여름",
+          "author": "김애란",
+          "status": "finished"
+        },
+        {
+          "id": "2018-41",
+          "title": "만화로 배우는 비디오 게임의 역사",
+          "author": "조너선 헤네시",
+          "status": "finished"
+        },
+        {
+          "id": "2018-42",
+          "title": "아몬드",
+          "author": "손원평",
+          "status": "finished"
+        },
+        {
+          "id": "2018-43",
+          "title": "어느 애주가의 고백",
+          "author": "다니엘 슈라이버",
+          "status": "finished"
+        },
+        {
+          "id": "2018-44",
+          "title": "넛셸",
+          "author": "이언 매큐언",
+          "status": "finished"
+        },
+        {
+          "id": "2018-45",
+          "title": "나의 우주는 아직 멀다",
+          "author": "마스다 미리",
+          "status": "finished"
+        }
+      ],
+      "source": "https://huiyu.tistory.com/entry/2018%EB%85%84%EC%97%90-%EC%9D%BD%EC%9D%80-%EC%B1%85%EB%93%A4",
+      "note_ko": "여러 권으로 기록된 시리즈는 책등 하나로 표시했습니다.",
+      "note_en": "Multi-volume series are represented by a single spine."
+    },
+    {
+      "year": 2017,
+      "books": [
+        {
+          "id": "2017-01",
+          "title": "설민석의 조선왕조실록",
+          "author": "설민석",
+          "status": "finished"
+        },
+        {
+          "id": "2017-02",
+          "title": "대통령의 글쓰기",
+          "author": "강원국",
+          "status": "finished"
+        },
+        {
+          "id": "2017-03",
+          "title": "무너지지만 말아",
+          "author": "흔글",
+          "status": "finished"
+        },
+        {
+          "id": "2017-04",
+          "title": "거의 모든 IT의 역사",
+          "author": "정지훈",
+          "status": "finished"
+        },
+        {
+          "id": "2017-05",
+          "title": "나의 한국현대사",
+          "author": "유시민",
+          "status": "finished"
+        },
+        {
+          "id": "2017-06",
+          "title": "누워서 읽는 알고리즘",
+          "author": "임백준",
+          "status": "finished"
+        },
+        {
+          "id": "2017-07",
+          "title": "질문 같지 않은 질문",
+          "author": "김민규",
+          "status": "finished"
+        },
+        {
+          "id": "2017-08",
+          "title": "게임 프로그래머로 산다는 것",
+          "author": "김성완 외",
+          "status": "finished"
+        },
+        {
+          "id": "2017-09",
+          "title": "보고 잘하는 법",
+          "author": "이토후지 마사시",
+          "status": "finished"
+        },
+        {
+          "id": "2017-10",
+          "title": "테트리스",
+          "author": "박스 브라운",
+          "status": "finished"
+        },
+        {
+          "id": "2017-11",
+          "title": "어린 왕자",
+          "author": "앙투안 드 생텍쥐페리",
+          "status": "finished"
+        },
+        {
+          "id": "2017-12",
+          "title": "그래도 괜찮은 하루",
+          "author": "구작가",
+          "status": "finished"
+        },
+        {
+          "id": "2017-13",
+          "title": "하룻밤에 읽는 한국사",
+          "author": "최용범",
+          "status": "finished"
+        },
+        {
+          "id": "2017-14",
+          "title": "9등급 꼴찌, 1년만에 통역사 된 비법",
+          "author": "정동완",
+          "status": "finished"
+        },
+        {
+          "id": "2017-15",
+          "title": "1년만에 기억력 천재가 된 남자",
+          "author": "조슈아 포어",
+          "status": "finished"
+        },
+        {
+          "id": "2017-16",
+          "title": "최대 다수의 최대 행복 이야기",
+          "author": "서정욱",
+          "status": "finished"
+        },
+        {
+          "id": "2017-17",
+          "title": "엄마 오늘도 사랑해",
+          "author": "구작가",
+          "status": "finished"
+        },
+        {
+          "id": "2017-18",
+          "title": "끌림",
+          "author": "이병률",
+          "status": "finished"
+        },
+        {
+          "id": "2017-19",
+          "title": "만화로 읽는 페르마의 마지막 정리 1",
+          "author": "유키 히로시",
+          "status": "finished"
+        },
+        {
+          "id": "2017-20",
+          "title": "오리진",
+          "author": "윤태호",
+          "status": "finished"
+        },
+        {
+          "id": "2017-21",
+          "title": "어떻게 살 것인가",
+          "author": "유시민",
+          "status": "finished"
+        },
+        {
+          "id": "2017-22",
+          "title": "신경 끄기의 기술",
+          "author": "마크 맨슨",
+          "status": "finished"
+        }
+      ],
+      "source": "https://huiyu.tistory.com/entry/2017%EB%85%84-%EC%9D%BD%EC%9D%80-%EC%B1%85-%EC%A0%95%EB%A6%AC"
+    }
+  ],
+  "total": 212
+}
