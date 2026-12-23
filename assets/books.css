@@ -2,3 +2,20 @@
 .spine-slot{height:166px;margin:0 0 18px;display:flex;align-items:flex-end;flex:none}.spine-slot[hidden]{display:none!important}.spine-slot .book-spine{margin:0}.shelf-books{align-items:start;align-content:start}
 /* Keep the first filled shelf within reach, even before the 2027 shelf fills. */
 .books-hero{padding:42px 0 28px}.books-hero h1{font-size:clamp(2.4rem,5vw,3.55rem);margin:12px 0 4px}.books-summary{margin-top:18px}.book-caption{margin:12px 0 15px}.year-shelf:has(.shelf-empty){padding:12px 0 18px;margin-bottom:8px}.shelf-empty{min-height:76px;padding:10px 16px}.shelf-empty .empty-book{width:32px;height:56px}.year-shelf:has(.shelf-empty) .shelf-heading{margin-bottom:8px}@media(max-width:720px){.books-hero{padding:30px 0 20px}.books-summary{gap:12px}.books-tools{padding:12px 0;gap:10px}.book-caption{margin-bottom:10px}.year-nav a{padding:4px 7px}.shelf-empty{min-height:70px}.shelf-empty small{font-size:.71rem}}
+/* The open book is part of the shelf, not a modal. */
+.shelf-books{background:none;gap:0 3px;align-items:flex-start;min-height:168px}
+.spine-slot{position:relative;margin-bottom:18px}
+.spine-slot::after{content:"";position:absolute;left:-2px;right:-2px;bottom:-4px;height:4px;background:#c7c9bd;box-shadow:0 2px 2px #20242112;pointer-events:none}
+.book-spine[aria-expanded="true"]{transform:translateY(-10px) rotate(-2deg);box-shadow:2px 6px 12px #20242140;outline:2px solid #36775e;outline-offset:2px;z-index:1}
+.book-detail{box-sizing:border-box;flex:0 0 100%;min-width:0;margin:0 0 20px;position:relative;border:1px solid #d7ded1;border-radius:8px;background:#f8faf5;box-shadow:0 8px 18px #25362b0c;overflow:visible}
+.book-detail[hidden]{display:none!important}
+.detail-shell{display:grid;grid-template-columns:156px minmax(0,1fr);gap:26px;padding:22px 28px;position:relative;align-items:center;perspective:1000px}
+.detail-shell .detail-cover{box-sizing:border-box;width:156px;min-height:226px;aspect-ratio:2/3;margin:0;box-shadow:5px 7px 14px #20242128;transform-origin:left center;z-index:2}
+.detail-cover img{display:block;width:100%;height:100%;object-fit:contain;background:#f8faf5}
+.detail-cover:has(img:not([hidden])){box-shadow:5px 7px 14px #20242128}
+.detail-copy{min-width:0;align-self:center;padding-right:18px}
+.detail-copy .cover-source{display:inline-block;color:#687169;font-size:.73rem;text-decoration:underline;margin:12px 14px 0 0}
+.detail-copy a[hidden]{display:none!important}
+.detail-copy .detail-source{margin-top:12px}
+@media(max-width:720px){.detail-shell{grid-template-columns:104px minmax(0,1fr);gap:15px;padding:16px 12px}.detail-shell .detail-cover{width:104px;min-height:156px;padding:10px}.detail-cover:has(img:not([hidden])){padding:0}.detail-copy{padding-right:12px}.detail-copy h2{font-size:1.06rem}.detail-copy p{font-size:.78rem}.book-close{right:4px;top:3px}.book-detail{margin:0 0 16px}.detail-shell .detail-cover strong{font-size:.83rem}}
+@media(prefers-reduced-motion:reduce){.book-spine[aria-expanded="true"]{transform:none}}
