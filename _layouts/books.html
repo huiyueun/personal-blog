@@ -2,6 +2,7 @@
 layout: default
 ---
 {% assign lang = page.lang | default: 'ko' %}
+{% include archive-tabs.html %}
 <section class="books-hero" aria-labelledby="books-title">
   <h1 id="books-title">Books</h1>
   <p class="books-meta">2017–2027 · {{ site.data.reading.total }} entries</p>
