@@ -7,6 +7,8 @@ A bilingual personal gallery and journal. No articles or projects are published 
 - `_research/`: publicly shareable research notes.
 - `_essays/`: personal essays and reflections.
 - `_layouts/gallery.html`: home layout for Korean and English.
+- `/archive/` and `/en/archive/`: Archive landing page; Books and Films remain at their existing URLs.
+- `_includes/archive-cards.html`: shared archive category cards; `_includes/archive-tabs.html`: child navigation.
 - `_layouts/article.html`: Markdown article layout.
 - `assets/style.css`: visual styling.
 
