@@ -19,3 +19,17 @@
 .detail-copy .detail-source{margin-top:12px}
 @media(max-width:720px){.detail-shell{grid-template-columns:104px minmax(0,1fr);gap:15px;padding:16px 12px}.detail-shell .detail-cover{width:104px;min-height:156px;padding:10px}.detail-cover:has(img:not([hidden])){padding:0}.detail-copy{padding-right:12px}.detail-copy h2{font-size:1.06rem}.detail-copy p{font-size:.78rem}.book-close{right:4px;top:3px}.book-detail{margin:0 0 16px}.detail-shell .detail-cover strong{font-size:.83rem}}
 @media(prefers-reduced-motion:reduce){.book-spine[aria-expanded="true"]{transform:none}}
+
+/* Cover-inspired spine designs. Color data is extracted offline from the linked reference edition. */
+.book-spine{--accent:var(--ink);background:
+ linear-gradient(90deg,rgba(0,0,0,.19) 0,rgba(255,255,255,.13) 5%,transparent 16%,transparent 83%,rgba(0,0,0,.09) 96%,rgba(0,0,0,.14) 100%),
+ var(--spine);border-left:1px solid rgba(0,0,0,.18);border-right:1px solid rgba(0,0,0,.16);
+ padding:6px 3px 3px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08),1px 1px 3px rgba(32,36,33,.18);border-radius:3px 3px 0 0;gap:3px}
+.spine-band{height:4px;background:var(--accent);opacity:.92;width:calc(100% + 6px);margin:0;flex-shrink:0}
+.spine-title{max-height:110px;max-width:100%;white-space:normal;overflow-wrap:anywhere;line-height:1.12;letter-spacing:.01em;font-weight:700;font-size:.72rem;margin:1px auto;flex:1;min-height:0;display:block}
+.spine-author{max-height:36px;font-size:.54rem;font-weight:560;opacity:.91;margin:0;flex-shrink:0;line-height:1.1}
+.spine-author:empty{display:none}
+.spine-foot{height:5px;width:calc(100% + 6px);background:var(--accent);flex:none;opacity:.84}
+.book-spine:nth-child(2n) .spine-band{height:3px}
+.book-spine:hover{filter:saturate(1.05);box-shadow:1px 6px 10px #20242130}
+@media(max-width:720px){.spine-title{font-size:.68rem;max-height:108px}.spine-author{font-size:.5rem}.book-spine{padding-inline:2px}.spine-band,.spine-foot{width:calc(100% + 4px)}}
