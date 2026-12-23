@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<section class="films-hero" aria-labelledby="films-title">
+ <h1 id="films-title">Films</h1><p class="films-meta">{{ site.data.films.movies.size }} films · <span id="films-average">—</span> avg.</p>
+</section>
+<div class="films-tools">
+ <label><span>Search</span><input type="search" id="film-search" placeholder="Film title" autocomplete="off"></label>
+ <label><span>Rating</span><select id="film-rating"><option value="">All ratings</option><option value="5">★ 5.0</option><option value="4.5">4.5+</option><option value="4">4.0+</option><option value="3">3.0+</option><option value="low">Below 3.0</option></select></label>
+ <label><span>Sort</span><select id="film-sort"><option value="recent">Recently added</option><option value="highest">Highest rated</option><option value="title">Title A–Z</option></select></label>
+ <label id="year-control" hidden><span>Watch year</span><select id="film-year"><option value="">All years</option></select></label>
+</div>
+<p class="film-results" id="film-results" role="status"></p>
+<div class="film-grid" id="film-grid"></div>
+<section class="film-detail" id="film-detail" hidden aria-labelledby="film-detail-title"><div><button type="button" class="film-close" aria-label="Close">×</button><div class="film-detail-poster" id="film-detail-poster"></div><div class="film-detail-copy"><h2 id="film-detail-title"></h2><p id="film-detail-rating"></p><p id="film-detail-date" hidden></p><div class="film-detail-links"><a id="film-watcha" target="_blank" rel="noopener noreferrer">Watcha Pedia ↗</a><a id="film-poster-source" target="_blank" rel="noopener noreferrer" hidden>Poster source ↗</a></div></div></div></section>
+<div class="film-more"><button id="film-more" type="button">Load more</button></div>
+<p class="films-credit">{% if page.lang == 'en' %}Personal ratings from Watcha Pedia. Poster sources are linked where available. Watch dates are shown only when recorded.{% else %}왓챠피디아에 남긴 개인 평점 기록입니다. 포스터는 확인 가능한 출처를 연결하고, 감상일은 기록이 있을 때만 표시합니다.{% endif %}</p>
+<noscript>JavaScript is required to browse the film archive.</noscript>
+<script id="films-data" type="application/json">{{ site.data.films | jsonify }}</script>
+<script src="{{ '/assets/films.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
