@@ -202,6 +202,17 @@
           "spineColor": "#ffffff",
           "spineInk": "#181a18",
           "spineAccent": "#f2b95a"
+        },
+        {
+          "id": "2026-19",
+          "title": "사적인 마음",
+          "author": "이다예",
+          "status": "finished",
+          "cover": "https://image.yes24.com/goods/197977420/XL",
+          "coverSource": "https://www.yes24.com/product/goods/197977420",
+          "spineColor": "#414d83",
+          "spineInk": "#f3e49d",
+          "spineAccent": "#f5e5a4"
         }
       ]
     },
@@ -2363,5 +2374,5 @@
       "source": "https://huiyu.tistory.com/entry/2017%EB%85%84-%EC%9D%BD%EC%9D%80-%EC%B1%85-%EC%A0%95%EB%A6%AC"
     }
   ],
-  "total": 212
+  "total": 213
 }
