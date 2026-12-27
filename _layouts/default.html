@@ -26,6 +26,24 @@
     </div>
   </header>
   <main id="main" class="wrap">{{ content }}</main>
-  <footer class="wrap footer"><span>© <span id="year">2027</span> huiyu</span><div><a href="https://github.com/huiyueun">GitHub ↗</a><a href="https://www.linkedin.com/in/huiyu-eun-a34a95134/">LinkedIn ↗</a><a href="https://huiyu.tistory.com/">Tistory ↗</a></div></footer>
+  <footer class="wrap footer"><span>© <span id="year">2027</span> huiyu · <span title="{% if lang == 'en' %}Total visits{% else %}누적 방문 수{% endif %}">Visits <span id="site-visits" aria-live="polite">—</span></span></span><div><a href="https://github.com/huiyueun">GitHub ↗</a><a href="https://www.linkedin.com/in/huiyu-eun-a34a95134/">LinkedIn ↗</a><a href="https://huiyu.tistory.com/">Tistory ↗</a></div></footer>
+  <script data-goatcounter="https://huiyu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+  <script>
+    (function () {
+      var target = document.getElementById('site-visits');
+      if (!target || !window.fetch) return;
+      fetch('https://huiyu.goatcounter.com/counter/TOTAL.json', {credentials: 'omit'})
+        .then(function (response) {
+          if (!response.ok) throw new Error('Counter unavailable');
+          return response.json();
+        })
+        .then(function (data) {
+          if (typeof data.count === 'string' && /^\d[\d,.\s]*$/.test(data.count)) {
+            target.textContent = data.count;
+          }
+        })
+        .catch(function () { /* Statistics must never block the site. */ });
+    }());
+  </script>
 </body>
 </html>
