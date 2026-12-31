@@ -13,7 +13,7 @@
     <form data-comment-form>
       <label>{% if engage_lang == 'en' %}Nickname{% else %}닉네임{% endif %}<input name="name" maxlength="48" required autocomplete="nickname"></label>
       <label>{% if engage_lang == 'en' %}Comment{% else %}댓글{% endif %}<textarea name="body" maxlength="1500" rows="4" required></textarea></label>
-      <p class="reader-note">{% if engage_lang == 'en' %}No account or email required. Your nickname and comment become public only after moderation. Please avoid personal information. <a href="/en/privacy/">Privacy details</a>.{% else %}가입이나 이메일은 필요 없어요. 닉네임과 댓글은 검토 후 공개됩니다. 개인정보는 입력하지 마세요. <a href="/privacy/">개인정보 안내</a>.{% endif %}</p>
+      <p class="reader-note">{% if engage_lang == 'en' %}No account or email required. Your nickname and comment are public immediately after submission. Please avoid personal information. <a href="/en/privacy/">Privacy details</a>.{% else %}가입이나 이메일은 필요 없어요. 닉네임과 댓글은 등록 즉시 공개됩니다. 개인정보는 입력하지 마세요. <a href="/privacy/">개인정보 안내</a>.{% endif %}</p>
       <button type="submit" class="reader-button reader-submit">{% if engage_lang == 'en' %}Submit{% else %}댓글 등록{% endif %}</button>
     </form>
   </div>

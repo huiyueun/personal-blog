@@ -72,8 +72,8 @@ export async function handle(request,env,ctx,verifyFetch=fetch) {
       const h=await env.DB.prepare('SELECT COUNT(*) AS n FROM hearts WHERE article=?').bind(article).first();
       return reply(200,{hearts:Number(h.n),liked:data.liked});
     }
-    await env.DB.prepare('INSERT INTO comments(id,article,name,body) VALUES(?,?,?,?)').bind(crypto.randomUUID(),article,name,body).run();
-    return reply(201,{status:'pending'});
+    await env.DB.prepare('INSERT INTO comments(id,article,name,body,state) VALUES(?,?,?,?,?)').bind(crypto.randomUUID(),article,name,body,'approved').run();
+    return reply(201,{status:'published'});
   } catch {return fail(503,'temporarily_unavailable');}
 }
 export default {fetch:handle};

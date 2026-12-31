@@ -17,7 +17,7 @@ try{
  for(const [name,viewport] of [['desktop',{width:1280,height:900}],['mobile',{width:390,height:844}]]){
   const ctx=await browser.newContext({viewport,isMobile:name==='mobile',hasTouch:name==='mobile',permissions:['clipboard-read','clipboard-write']});
   const page=await ctx.newPage(), hits=[];
-  let hearts=0,commentCount=0, apiDown=false;
+  let hearts=0,commentCount=0, apiDown=false;const comments=[{id:1,name:'Fixture',body:'<img src=x onerror=alert(1)>',created_at:'2027-01-01'}];
   await page.route('https://huiyu.dev/**',async route=>{
    const url=new URL(route.request().url());
    if(url.pathname==='/assets/engagement.js')return route.fulfill({contentType:'application/javascript',body:read('assets/engagement.js')});
@@ -29,10 +29,10 @@ try{
    if(apiDown)return route.abort('failed');
    const headers={'access-control-allow-origin':'https://huiyu.dev','access-control-allow-methods':'GET, POST, OPTIONS','access-control-allow-headers':'Content-Type'};
    if(r.method()==='OPTIONS')return route.fulfill({status:204,headers});
-   if(url.pathname.endsWith('state'))return route.fulfill({json:{hearts,comments:[{id:1,name:'Fixture',body:'<img src=x onerror=alert(1)>',created_at:'2027-01-01'}]},headers});
+   if(url.pathname.endsWith('state'))return route.fulfill({json:{hearts,comments},headers});
    const data=r.postDataJSON();hits.push(data);
    if(url.pathname.endsWith('heart')){hearts=data.liked?1:0;return route.fulfill({json:{hearts,liked:data.liked},headers});}
-   commentCount++;return route.fulfill({status:201,json:{status:'pending'},headers});
+   commentCount++;comments.unshift({id:commentCount+1,name:data.name,body:data.body,created_at:'2027-01-01'});return route.fulfill({status:201,json:{status:'published'},headers});
   });
   await page.goto('https://huiyu.dev/essays/test-ko/');
   const heart=page.locator('[data-heart]');
@@ -42,8 +42,8 @@ try{
   await page.goto('https://huiyu.dev/essays/test-en/');await heart.waitFor({state:'visible'});assert.equal(await heart.getAttribute('aria-pressed'),'true');assert.equal(await page.locator('[data-heart-count]').innerText(),'1');
   await heart.click();await page.waitForFunction(()=>document.querySelector('[data-heart]').getAttribute('aria-pressed')==='false');
   await page.locator('input[name=name]').fill('Reader');await page.locator('textarea[name=body]').fill('A sample response');await page.locator('button[type=submit]').click();
-  await page.waitForFunction(()=>document.querySelector('[data-feedback]').textContent.includes('moderation'));
-  assert.equal(commentCount,1);assert.equal(hits[0].article,hits[1].article);
+  await page.waitForFunction(()=>document.querySelector('[data-feedback]').textContent.includes('Comment published.'));
+  await page.locator('[data-comment-list]').getByText('A sample response').waitFor();assert.equal(commentCount,1);assert.equal(hits[0].article,hits[1].article);await page.goto('https://huiyu.dev/essays/test-ko/');await page.locator('[data-comment-list]').getByText('A sample response').waitFor();
   assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+1));
   await page.goto('https://huiyu.dev/essays/static-ko/');assert.equal(await heart.isVisible(),false);assert.ok(await page.locator('[data-share]').isVisible());
   if(name==='desktop'){await page.locator('[data-share]').click();await page.waitForFunction(()=>document.querySelector('[data-feedback]').textContent.includes('복사'));assert.equal(await page.evaluate(()=>navigator.clipboard.readText()),'https://huiyu.dev/essays/test-ko/');}
@@ -52,6 +52,6 @@ try{
   assert.equal(await heart.isVisible(),false);assert.ok(await page.locator('[data-share]').isVisible());
   assert.ok(await page.getByText('Test fixture, not a published article.').isVisible());
   if(name==='desktop'){await page.locator('[data-share]').click();await page.waitForFunction(()=>document.querySelector('[data-feedback]').textContent.includes('복사'));}
-  await ctx.close();console.log(name,'UI passed: heart toggle, bilingual persistence, pending comment, escaped text, static and API-outage fallback, no overflow');
+  await ctx.close();console.log(name,'UI passed: heart toggle, bilingual persistence, immediate comment and bilingual visibility, escaped text, static and API-outage fallback, no overflow');
  }
 }finally{await browser.close();}
