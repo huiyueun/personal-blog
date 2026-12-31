@@ -15,3 +15,5 @@ A bilingual personal gallery and journal. No articles or projects are published 
 To add an entry, create a Markdown file in the relevant collection, using distinct file names for each language. Set front matter `title`, `lang: ko` or `lang: en`, `date`, and optional `description`, `image`, `image_alt`, `translation` (the other article's relative path). Only publish content explicitly intended for the public. The homepage indexes entries by language, newest first. Keep writing and navigation simple; reserve richer interaction for project pages.
 
 Deployment: GitHub Pages, main branch root. Custom domain: huiyu.dev (configure Pages and registrar separately). Older GitHub Pages sites and Tistory remain independent.
+
+Optional reader engagement: use a shared stable engagement_id in both translations; follow engagement-worker/README.md for the free Cloudflare backend and moderation checklist. Share and RSS work without a backend. Do not put secrets in front matter or public files.

@@ -3,7 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="{{ site.description | escape }}">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url | escape }}">
+  <meta property="og:type" content="{% if page.collection %}article{% else %}website{% endif %}">
+  {% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url | escape }}">{% endif %}
+  <link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+  <link rel="alternate" type="application/rss+xml" title="huiyu.dev RSS" href="{{ '/feed.xml' | absolute_url }}">
   <meta name="theme-color" content="#faf9f6">
   <title>{% if page.title and page.title != 'Home' %}{{ page.title | escape }} · {% endif %}{{ site.title }}</title>
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
@@ -26,7 +33,7 @@
     </div>
   </header>
   <main id="main" class="wrap">{{ content }}</main>
-  <footer class="wrap footer"><span>© <span id="year">2027</span> huiyu · <span title="{% if lang == 'en' %}Total visits{% else %}누적 방문 수{% endif %}">Visits <span id="site-visits" aria-live="polite">—</span></span></span><div><a href="https://github.com/huiyueun">GitHub ↗</a><a href="https://www.linkedin.com/in/huiyu-eun-a34a95134/">LinkedIn ↗</a><a href="https://huiyu.tistory.com/">Tistory ↗</a></div></footer>
+  <footer class="wrap footer"><span>© <span id="year">2027</span> huiyu · <span title="{% if lang == 'en' %}Total visits{% else %}누적 방문 수{% endif %}">Visits <span id="site-visits" aria-live="polite">—</span></span></span><div><a href="{{ '/feed.xml' | relative_url }}">RSS</a><a href="{% if lang == 'en' %}{{ '/en/privacy/' | relative_url }}{% else %}{{ '/privacy/' | relative_url }}{% endif %}">{% if lang == 'en' %}Privacy{% else %}개인정보{% endif %}</a><a href="https://github.com/huiyueun">GitHub ↗</a><a href="https://www.linkedin.com/in/huiyu-eun-a34a95134/">LinkedIn ↗</a><a href="https://huiyu.tistory.com/">Tistory ↗</a></div></footer>
   <script data-goatcounter="https://huiyu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
   <script>
     (function () {

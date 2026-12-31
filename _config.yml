@@ -1,5 +1,9 @@
 title: "huiyu"
 description: "Making, learning, and documenting."
+url: "https://huiyu.dev"
+engagement:
+  api: "https://huiyu-reader-engagement.huiyu-blog.workers.dev"
+  sitekey: "0x4AAAAAAHK0h82Vk0ThQN6D"
 markdown: kramdown
 permalink: pretty
 collections:
@@ -32,3 +36,4 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - engagement-worker

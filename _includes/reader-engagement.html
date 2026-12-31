@@ -1,0 +1,21 @@
+{% assign engage_lang = page.lang | default: 'ko' %}
+<section class="reader-engagement" aria-label="{% if engage_lang == 'en' %}Reader actions{% else %}독자 참여{% endif %}" data-reader-engagement data-article="{{ page.engagement_id | default: '' | escape }}" data-api="{{ site.engagement.api | default: '' | escape }}" data-sitekey="{{ site.engagement.sitekey | default: '' | escape }}" data-lang="{{ engage_lang }}" data-url="{{ page.url | absolute_url | escape }}" data-title="{{ page.title | escape }}">
+  <div class="reader-actions">
+    <button type="button" class="reader-button reader-heart" data-heart hidden aria-pressed="false"><span aria-hidden="true">♡</span> {% if engage_lang == 'en' %}Like{% else %}공감{% endif %} <span data-heart-count>—</span></button>
+    <a class="reader-button" href="#reader-comments" data-comment-link hidden><span aria-hidden="true">◌</span> {% if engage_lang == 'en' %}Comments{% else %}댓글{% endif %}</a>
+    <button type="button" class="reader-button" data-share><span aria-hidden="true">↗</span> {% if engage_lang == 'en' %}Share{% else %}공유{% endif %}</button>
+  </div>
+  <div data-captcha></div>
+  <p class="reader-feedback" data-feedback role="status" aria-live="polite"></p>
+  <div id="reader-comments" data-comments hidden>
+    <h2>{% if engage_lang == 'en' %}Comments{% else %}댓글{% endif %}</h2>
+    <div data-comment-list></div>
+    <form data-comment-form>
+      <label>{% if engage_lang == 'en' %}Nickname{% else %}닉네임{% endif %}<input name="name" maxlength="48" required autocomplete="nickname"></label>
+      <label>{% if engage_lang == 'en' %}Comment{% else %}댓글{% endif %}<textarea name="body" maxlength="1500" rows="4" required></textarea></label>
+      <p class="reader-note">{% if engage_lang == 'en' %}No account or email required. Your nickname and comment become public only after moderation. Please avoid personal information. <a href="/en/privacy/">Privacy details</a>.{% else %}가입이나 이메일은 필요 없어요. 닉네임과 댓글은 검토 후 공개됩니다. 개인정보는 입력하지 마세요. <a href="/privacy/">개인정보 안내</a>.{% endif %}</p>
+      <button type="submit" class="reader-button reader-submit">{% if engage_lang == 'en' %}Submit{% else %}댓글 등록{% endif %}</button>
+    </form>
+  </div>
+</section>
+<script src="{{ '/assets/engagement.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>

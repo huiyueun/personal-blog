@@ -1,0 +1,12 @@
+name = "huiyu-reader-engagement"
+main = "worker.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+preview_urls = false
+[vars]
+ALLOWED_ORIGIN = "https://huiyu.dev"
+TURNSTILE_HOSTNAME = "huiyu.dev"
+[[d1_databases]]
+binding = "DB"
+database_name = "huiyu-blog-engagement"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"

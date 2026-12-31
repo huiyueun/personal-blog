@@ -9,4 +9,5 @@ layout: default
  <h1>{{ page.title | escape }}</h1>
  {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
  <div class="prose">{{ content }}</div>
+ {% unless page.engagement == false %}{% include reader-engagement.html %}{% endunless %}
 </article>
