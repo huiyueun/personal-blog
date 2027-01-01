@@ -25,11 +25,13 @@ layout: default
         {% assign color = forloop.index0 | modulo: 12 %}
         {% assign height = forloop.index0 | modulo: 7 %}
         {% assign width = forloop.index0 | modulo: 4 %}
-        <div class="spine-slot"><button class="book-spine palette-{{ color }} height-{{ height }} width-{{ width }}"{% if book.spineColor and book.spineInk and book.spineAccent %} style="--spine:{{ book.spineColor | escape }};--ink:{{ book.spineInk | escape }};--accent:{{ book.spineAccent | escape }}"{% endif %} type="button" aria-expanded="false" aria-controls="book-detail" aria-label="{{ book.title | escape }}{% if book.author %}, {{ book.author | escape }}{% endif %}" data-book="{{ book.id | escape }}" title="{{ book.title | escape }}" data-title="{{ book.title | escape }}" data-author="{{ book.author | escape }}" data-year="{{ shelf.year }}" data-status="{{ book.status | default: 'finished' | escape }}" data-finished="{{ book.finishedOn | escape }}" data-pages-read="{{ book.pagesRead | escape }}" data-pages-total="{{ book.pagesTotal | escape }}" data-note="{{ book.note | escape }}" data-cover="{{ book.cover | escape }}" data-cover-source="{{ book.coverSource | escape }}" data-source="{{ book.source | default: shelf.source | escape }}">
+        {% assign book_note = book.note_ko | default: book.note %}{% if lang == 'en' %}{% assign book_note = book.note_en | default: book_note %}{% endif %}
+        <div class="spine-slot"><button class="book-spine palette-{{ color }} height-{{ height }} width-{{ width }}"{% if book.spineColor and book.spineInk and book.spineAccent %} style="--spine:{{ book.spineColor | escape }};--ink:{{ book.spineInk | escape }};--accent:{{ book.spineAccent | escape }}"{% endif %} type="button" aria-expanded="false" aria-controls="book-detail" aria-label="{{ book.title | escape }}{% if book.author %}, {{ book.author | escape }}{% endif %}{% if book_note or book.quote %}, {% if lang == 'ko' %}독서 메모{% else %}reading note{% endif %}{% endif %}" data-book="{{ book.id | escape }}" title="{{ book.title | escape }}" data-title="{{ book.title | escape }}" data-author="{{ book.author | escape }}" data-year="{{ shelf.year }}" data-status="{{ book.status | default: 'finished' | escape }}" data-finished="{{ book.finishedOn | escape }}" data-pages-read="{{ book.pagesRead | escape }}" data-pages-total="{{ book.pagesTotal | escape }}" data-note="{{ book_note | escape }}" data-quote="{{ book.quote | escape }}" data-quote-source="{{ book.quoteSource | escape }}" data-cover="{{ book.cover | escape }}" data-cover-source="{{ book.coverSource | escape }}" data-source="{{ book.source | default: shelf.source | escape }}">
           <span class="front-jacket" aria-hidden="true">
             <span class="front-fallback"><span>{{ shelf.year }}</span><strong>{{ book.title | escape }}</strong><small>{{ book.author | escape }}</small></span>
             {% if book.cover %}<img class="cover-preview" src="{{ book.cover | escape }}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">{% endif %}
           </span>
+          {% if book_note or book.quote %}<span class="book-note-mark" aria-hidden="true">{% if lang == 'ko' %}메모{% else %}Note{% endif %}</span>{% endif %}
           <span class="front-title">{{ book.title | escape }}</span>
         </button></div>
       {% endfor %}
@@ -48,10 +50,14 @@ layout: default
       <p id="detail-year" class="eyebrow"></p><h2 id="detail-title"></h2><p id="detail-author"></p>
       <p id="detail-status" class="status-pill"></p><p id="detail-finished" hidden></p>
       <div id="detail-progress" hidden><progress id="progress-bar" max="100" value="0"></progress><p id="progress-text"></p></div>
-      <p id="detail-note" hidden></p>
       <a id="cover-source" class="cover-source" target="_blank" rel="noopener noreferrer" hidden>Cover source ↗</a>
       <a id="detail-source" class="detail-source" target="_blank" rel="noopener noreferrer" hidden>Archive ↗</a>
    </div>
+   <section class="reading-note" id="detail-reading-note" hidden aria-labelledby="reading-note-title">
+     <h3 id="reading-note-title">{% if lang == 'ko' %}독서 메모{% else %}Reading note{% endif %}</h3>
+     <blockquote id="detail-quote-block" hidden><p id="detail-quote"></p><cite id="detail-quote-source" hidden></cite></blockquote>
+     <p id="detail-note" hidden></p>
+   </section>
  </div>
 </section>
 <script src="{{ '/assets/books.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
