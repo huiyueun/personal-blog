@@ -1,6 +1,17 @@
 {
   "movies": [
     {
+      "id": "m85XM3W",
+      "title": "하나 그리고 둘",
+      "originalTitle": "Yi Yi",
+      "rating": 4,
+      "source": "https://pedia.watcha.com/ko/contents/m85XM3W",
+      "order": 0,
+      "watchedOn": "2027-01-01",
+      "poster": "https://image.cine21.com/resize/cine21/poster/2025/1215/17_06_14__693fc1767fe56%5BX280,400%5D.jpg",
+      "posterSource": "https://cine21.com/movie/info/?movie_id=5523"
+    },
+    {
       "id": "mdKpgEy",
       "title": "러브 앳",
       "rating": 3,
@@ -6088,7 +6099,7 @@
       "source": "https://pedia.watcha.com/ko/contents/m5Gvy2d"
     }
   ],
-  "updated": "2026-12-23",
-  "source": "Personal film ratings; 833 saved records plus 12 newer ratings checked on 2026-12-23",
+  "updated": "2027-01-01",
+  "source": "Personal film ratings; 833 saved records plus 12 newer ratings checked on 2026-12-23; one new rating verified 2027-01-01",
   "order": "Recently added (not a confirmed watched date)"
 }
