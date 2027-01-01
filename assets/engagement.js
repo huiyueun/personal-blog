@@ -63,8 +63,13 @@
     showHearts(result.hearts);say(liked?'공감했어요.':'공감을 취소했어요.',liked?'Liked.':'Like removed.');
   }));
   form.addEventListener('submit',e=>{e.preventDefault();wrap(async()=>{
-    const values=new FormData(form);await request('comment',{article,name:values.get('name'),body:values.get('body'),token:await token('comment')});
-    form.reset();say('댓글을 접수했어요. 검토 후 공개됩니다.','Comment received. It will appear after moderation.');
+    const values=new FormData(form);const result=await request('comment',{article,name:values.get('name'),body:values.get('body'),token:await token('comment')});
+    form.reset();
+    if(result.status==='published'){
+      say('댓글이 등록됐어요.','Comment published.');
+      try{const state=await request('state?article='+encodeURIComponent(article));renderComments(state.comments);}
+      catch{say('댓글이 등록됐어요. 새로고침하면 확인할 수 있어요.','Comment published. Refresh to see it.');}
+    }else{say('댓글을 접수했어요.','Comment received.');}
   });});
   request('state?article='+encodeURIComponent(article)).then(state=>{
     showHearts(state.hearts);heart.hidden=!visitor;q('[data-comment-link]').hidden=false;q('[data-comments]').hidden=false;renderComments(state.comments);

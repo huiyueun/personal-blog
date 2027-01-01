@@ -16,4 +16,4 @@ To add an entry, create a Markdown file in the relevant collection, using distin
 
 Deployment: GitHub Pages, main branch root. Custom domain: huiyu.dev (configure Pages and registrar separately). Older GitHub Pages sites and Tistory remain independent.
 
-Optional reader engagement: use a shared stable engagement_id in both translations; follow engagement-worker/README.md for the free Cloudflare backend and moderation checklist. Share and RSS work without a backend. Do not put secrets in front matter or public files.
+Optional reader engagement: use a shared stable engagement_id in both translations; follow engagement-worker/README.md for the free Cloudflare backend and comment removal checklist. Share and RSS work without a backend. Do not put secrets in front matter or public files.
