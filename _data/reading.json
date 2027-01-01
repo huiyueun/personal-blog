@@ -2,7 +2,20 @@
   "years": [
     {
       "year": 2027,
-      "books": []
+      "books": [
+        {
+          "id": "2027-01",
+          "title": "깊은 강",
+          "author": "엔도 슈사쿠",
+          "status": "finished",
+          "completedDate": "2027-01-01",
+          "cover": "https://image.yes24.com/goods/2750328/XL",
+          "coverSource": "https://www.yes24.com/product/goods/2750328",
+          "spineColor": "#fafaf8",
+          "spineInk": "#181a18",
+          "spineAccent": "#315c63"
+        }
+      ]
     },
     {
       "year": 2026,
@@ -2374,5 +2387,5 @@
       "source": "https://huiyu.tistory.com/entry/2017%EB%85%84-%EC%9D%BD%EC%9D%80-%EC%B1%85-%EC%A0%95%EB%A6%AC"
     }
   ],
-  "total": 213
+  "total": 214
 }
