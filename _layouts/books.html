@@ -21,10 +21,11 @@ layout: default
   </header>
   {% if shelf.books.size > 0 %}
     <div class="shelf-books">
-      {% for book in shelf.books %}
-        {% assign color = forloop.index0 | modulo: 12 %}
-        {% assign height = forloop.index0 | modulo: 7 %}
-        {% assign width = forloop.index0 | modulo: 4 %}
+      {% comment %}Records stay in append order; show newest first in each shelf.{% endcomment %}
+      {% for book in shelf.books reversed %}
+        {% assign color = forloop.rindex0 | modulo: 12 %}
+        {% assign height = forloop.rindex0 | modulo: 7 %}
+        {% assign width = forloop.rindex0 | modulo: 4 %}
         {% assign book_note = book.note_ko | default: book.note %}{% if lang == 'en' %}{% assign book_note = book.note_en | default: book_note %}{% endif %}
         <div class="spine-slot"><button class="book-spine palette-{{ color }} height-{{ height }} width-{{ width }}"{% if book.spineColor and book.spineInk and book.spineAccent %} style="--spine:{{ book.spineColor | escape }};--ink:{{ book.spineInk | escape }};--accent:{{ book.spineAccent | escape }}"{% endif %} type="button" aria-expanded="false" aria-controls="book-detail" aria-label="{{ book.title | escape }}{% if book.author %}, {{ book.author | escape }}{% endif %}{% if book_note or book.quote %}, {% if lang == 'ko' %}독서 메모{% else %}reading note{% endif %}{% endif %}" data-book="{{ book.id | escape }}" title="{{ book.title | escape }}" data-title="{{ book.title | escape }}" data-author="{{ book.author | escape }}" data-year="{{ shelf.year }}" data-status="{{ book.status | default: 'finished' | escape }}" data-finished="{{ book.finishedOn | escape }}" data-pages-read="{{ book.pagesRead | escape }}" data-pages-total="{{ book.pagesTotal | escape }}" data-note="{{ book_note | escape }}" data-quote="{{ book.quote | escape }}" data-quote-source="{{ book.quoteSource | escape }}" data-cover="{{ book.cover | escape }}" data-cover-source="{{ book.coverSource | escape }}" data-source="{{ book.source | default: shelf.source | escape }}">
           <span class="front-jacket" aria-hidden="true">
