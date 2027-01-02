@@ -32,7 +32,7 @@ layout: default
     </div>
   </section>
   <section class="run-section run-lifetime" aria-labelledby="lifetime-heading">
-    <div class="run-section-head"><h2 id="lifetime-heading">Lifetime</h2><span>km</span></div>
+    <div class="run-section-head"><h2 id="lifetime-heading">All Time</h2><span>km</span></div>
     <p class="run-period">2019 — {{ r.current_year }}</p>
     <div class="run-hero-number">{{ r.lifetime.distance_label }} <small>km</small></div>
     <dl class="run-stats">
@@ -53,5 +53,4 @@ layout: default
     {% endfor %}
     </ul>
   </section>
-  <p class="run-source">{% if en %}Garmin running records since 2019. Pace = total recorded duration ÷ distance. Only yearly and monthly aggregates are displayed. Updated {{ r.as_of_month }}.{% else %}2019년부터 확인된 Garmin 러닝 기록입니다. 평균 페이스는 총 운동 시간 ÷ 거리로 계산하며, 연·월별 집계만 공개합니다. {{ r.as_of_month }} 기준.{% endif %}</p>
 </div>

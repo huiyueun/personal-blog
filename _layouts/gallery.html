@@ -6,14 +6,9 @@ layout: default
   <h1 id="intro">huiyu</h1>
   <p class="lead">Software Engineer · Robotics &amp; AI · Graphics</p>
 </section>
-{% assign entries = site.projects | where: "lang", lang | sort: "date" | reverse %}
 <section class="section home-section" id="projects">
-  <div class="section-head"><h2>Projects</h2></div>
-  {% if entries.size > 0 %}
-  <div class="cards">{% for entry in entries %}<a class="card" href="{{ entry.url | relative_url }}">{% if entry.image %}<img loading="lazy" src="{{ entry.image | relative_url }}" alt="{{ entry.image_alt | default: '' | escape }}">{% endif %}<span class="card-date">{{ entry.date | date: "%Y.%m.%d" }}</span><h3>{{ entry.title | escape }}</h3>{% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}<span class="arrow" aria-hidden="true">↗</span></a>{% endfor %}</div>
-  {% else %}
-  <p class="placeholder">Coming soon.</p>
-  {% endif %}
+  <div class="section-head"><h2><a href="{% if lang == 'en' %}{{ '/en/projects/' | relative_url }}{% else %}{{ '/projects/' | relative_url }}{% endif %}">Projects</a></h2></div>
+  {% include project-list.html %}
 </section>
 <section class="section home-section" id="essays">
   <div class="section-head"><h2><a href="{% if lang == 'en' %}{{ '/en/essays/' | relative_url }}{% else %}{{ '/essays/' | relative_url }}{% endif %}">Essays</a></h2></div>

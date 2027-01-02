@@ -1,0 +1,10 @@
+---
+layout: default
+---
+{% assign lang = page.lang | default: 'ko' %}
+<section class="archive-title" aria-labelledby="projects-heading">
+  <h1 id="projects-heading">Projects</h1>
+</section>
+<section class="archive-landing" aria-label="Projects">
+  {% include project-list.html %}
+</section>

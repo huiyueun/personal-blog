@@ -25,33 +25,25 @@
   <header class="masthead wrap">
     <a class="brand" href="{{ home | relative_url }}">huiyu<span class="brand-dot">.</span>dev</a>
     <nav aria-label="Main navigation">
-      <a href="{{ home | relative_url }}#projects">Projects</a>
+      <a href="{% if lang == 'en' %}{{ '/en/projects/' | relative_url }}{% else %}{{ '/projects/' | relative_url }}{% endif %}"{% if page.layout == 'projects' %} aria-current="page"{% elsif page.collection == 'projects' %} aria-current="location"{% endif %}>Projects</a>
       <a href="{% if lang == 'en' %}{{ '/en/essays/' | relative_url }}{% else %}{{ '/essays/' | relative_url }}{% endif %}"{% if page.layout == 'essays' %} aria-current="page"{% elsif page.collection == 'essays' %} aria-current="location"{% endif %}>Essays</a>
       <a href="{% if lang == 'en' %}{{ '/en/archive/' | relative_url }}{% else %}{{ '/archive/' | relative_url }}{% endif %}"{% if page.layout == 'archive' %} aria-current="page"{% elsif page.layout == 'books' or page.layout == 'films' or page.layout == 'running' %} aria-current="location"{% endif %}>Archive</a>
     </nav>
+    {% assign translation = page.translation %}
+    {% unless translation %}
+      {% if page.collection == 'essays' %}
+        {% if lang == 'en' %}{% assign translation = '/essays/' %}{% else %}{% assign translation = '/en/essays/' %}{% endif %}
+      {% elsif page.collection == 'projects' %}
+        {% if lang == 'en' %}{% assign translation = '/projects/' %}{% else %}{% assign translation = '/en/projects/' %}{% endif %}
+      {% endif %}
+    {% endunless %}
     <div class="language" aria-label="Language">
-      {% if lang == 'ko' %}<span aria-current="page">KO</span><a href="{{ page.translation | default: '/en/' | relative_url }}" lang="en">EN</a>{% else %}<a href="{{ page.translation | default: '/' | relative_url }}" lang="ko">KO</a><span aria-current="page">EN</span>{% endif %}
+      {% if lang == 'ko' %}<span aria-current="page">KO</span><a href="{{ translation | default: '/en/' | relative_url }}" lang="en">EN</a>{% else %}<a href="{{ translation | default: '/' | relative_url }}" lang="ko">KO</a><span aria-current="page">EN</span>{% endif %}
     </div>
   </header>
   <main id="main" class="wrap">{{ content }}</main>
-  <footer class="wrap footer"><span>© <span id="year">2027</span> huiyu · <span title="{% if lang == 'en' %}Total visits{% else %}누적 방문 수{% endif %}">Visits <span id="site-visits" aria-live="polite">—</span></span></span><div><a href="{{ '/feed.xml' | relative_url }}">RSS</a><a href="{% if lang == 'en' %}{{ '/en/privacy/' | relative_url }}{% else %}{{ '/privacy/' | relative_url }}{% endif %}">{% if lang == 'en' %}Privacy{% else %}개인정보{% endif %}</a><a href="https://github.com/huiyueun">GitHub ↗</a><a href="https://www.linkedin.com/in/huiyu-eun-a34a95134/">LinkedIn ↗</a><a href="https://huiyu.tistory.com/">Tistory ↗</a></div></footer>
+  <footer class="wrap footer"><span>© <span id="year">2027</span> huiyu · <span class="visit-counter" title="{% if lang == 'en' %}Visits; cached, not live{% else %}방문 수 (실시간이 아닐 수 있음){% endif %}">Visits <span class="visit-label">Today</span> <span id="site-visits-today" aria-live="polite">—</span> / <span class="visit-label">Total</span> <span id="site-visits" aria-live="polite">—</span></span></span><div><a href="{{ '/feed.xml' | relative_url }}">RSS</a><a href="{% if lang == 'en' %}{{ '/en/privacy/' | relative_url }}{% else %}{{ '/privacy/' | relative_url }}{% endif %}">{% if lang == 'en' %}Privacy{% else %}개인정보{% endif %}</a><a href="https://github.com/huiyueun">GitHub ↗</a><a href="https://www.linkedin.com/in/huiyu-eun-a34a95134/">LinkedIn ↗</a><a href="https://huiyu.tistory.com/">Tistory ↗</a></div></footer>
   <script data-goatcounter="https://huiyu.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-  <script>
-    (function () {
-      var target = document.getElementById('site-visits');
-      if (!target || !window.fetch) return;
-      fetch('https://huiyu.goatcounter.com/counter/TOTAL.json', {credentials: 'omit'})
-        .then(function (response) {
-          if (!response.ok) throw new Error('Counter unavailable');
-          return response.json();
-        })
-        .then(function (data) {
-          if (typeof data.count === 'string' && /^\d[\d,.\s]*$/.test(data.count)) {
-            target.textContent = data.count;
-          }
-        })
-        .catch(function () { /* Statistics must never block the site. */ });
-    }());
-  </script>
+  <script src="{{ '/assets/visits.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </body>
 </html>

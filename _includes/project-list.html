@@ -1,0 +1,6 @@
+{% assign entries = site.projects | where: "lang", lang | where_exp: "entry", "entry.published != false" | sort: "date" | reverse %}
+{% if entries.size > 0 %}
+<div class="cards">{% for entry in entries %}<a class="card" href="{{ entry.url | relative_url }}">{% if entry.image %}<img loading="lazy" src="{{ entry.image | relative_url }}" alt="{{ entry.image_alt | default: '' | escape }}">{% endif %}<span class="card-date">{{ entry.date | date: "%Y.%m.%d" }}</span><h3>{{ entry.title | escape }}</h3>{% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}<span class="arrow" aria-hidden="true">↗</span></a>{% endfor %}</div>
+{% else %}
+<p class="placeholder">Coming soon.</p>
+{% endif %}
