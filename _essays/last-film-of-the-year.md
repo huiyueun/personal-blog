@@ -4,6 +4,7 @@ lang: ko
 title: "한 해의 마지막 영화"
 date: 2027-01-02
 description: "한 해의 마지막 날엔 AI에게 영화 한 편을 추천받는다."
+show_description: false
 image: /assets/journal/yi-yi-poster.jpg
 engagement_id: journal-2027-01-02-last-film
 permalink: /journal/last-film-of-the-year/

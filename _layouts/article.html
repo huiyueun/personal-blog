@@ -7,7 +7,7 @@ layout: default
  <a class="back" href="{% if page.collection == 'essays' %}{% if lang == 'en' %}{{ '/en/journal/' | relative_url }}{% else %}{{ '/journal/' | relative_url }}{% endif %}{% elsif page.collection == 'projects' %}{% if lang == 'en' %}{{ '/en/projects/' | relative_url }}{% else %}{{ '/projects/' | relative_url }}{% endif %}{% else %}{{ home | relative_url }}#{{ page.collection }}{% endif %}">← {% if page.collection == "essays" %}Journal{% else %}{{ page.collection | capitalize }}{% endif %}</a>
  <p class="eyebrow">{{ page.date | date: "%Y.%m.%d" }}</p>
  <h1>{{ page.title | escape }}</h1>
- {% if page.description %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
+ {% if page.description and page.show_description != false %}<p class="lead">{{ page.description | escape }}</p>{% endif %}
  <div class="prose">{{ content }}</div>
  {% unless page.engagement == false %}{% include reader-engagement.html %}{% endunless %}
 </article>
