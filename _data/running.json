@@ -1,0 +1,212 @@
+{
+  "source": "Garmin personal running records",
+  "as_of_month": "2027-01",
+  "current_year": 2027,
+  "lifetime": {
+    "distance_km": 14449.42,
+    "distance_label": "14,449",
+    "runs": 2373,
+    "runs_label": "2,373",
+    "time": "1,346:44:25",
+    "pace": "5:36"
+  },
+  "years": [
+    {
+      "year": 2019,
+      "distance_km": 418.31,
+      "distance_label": "418.31",
+      "bar_percent": 13.479
+    },
+    {
+      "year": 2020,
+      "distance_km": 1721.44,
+      "distance_label": "1,721.44",
+      "bar_percent": 55.471
+    },
+    {
+      "year": 2021,
+      "distance_km": 1741.15,
+      "distance_label": "1,741.15",
+      "bar_percent": 56.106
+    },
+    {
+      "year": 2022,
+      "distance_km": 1713.2,
+      "distance_label": "1,713.20",
+      "bar_percent": 55.205
+    },
+    {
+      "year": 2023,
+      "distance_km": 1756.93,
+      "distance_label": "1,756.93",
+      "bar_percent": 56.615
+    },
+    {
+      "year": 2024,
+      "distance_km": 2195.41,
+      "distance_label": "2,195.41",
+      "bar_percent": 70.744
+    },
+    {
+      "year": 2025,
+      "distance_km": 3103.32,
+      "distance_label": "3,103.32",
+      "bar_percent": 100.0
+    },
+    {
+      "year": 2026,
+      "distance_km": 1789.43,
+      "distance_label": "1,789.43",
+      "bar_percent": 57.662
+    },
+    {
+      "year": 2027,
+      "distance_km": 10.23,
+      "distance_label": "10.23",
+      "bar_percent": 0.33
+    }
+  ],
+  "current": {
+    "distance_km": 10.23,
+    "distance_label": "10.23",
+    "runs": 1,
+    "runs_label": "1",
+    "time": "1:00:58",
+    "pace": "5:57"
+  },
+  "month_chart_max": 15,
+  "months": [
+    {
+      "distance_km": 10.23,
+      "distance_label": "10.23",
+      "runs": 1,
+      "runs_label": "1",
+      "time": "1:00:58",
+      "pace": "5:57",
+      "month": 1,
+      "is_future": false,
+      "bar_percent": 68.2
+    },
+    {
+      "distance_km": 0.0,
+      "distance_label": "0.00",
+      "runs": 0,
+      "runs_label": "0",
+      "time": "0:00:00",
+      "pace": "—",
+      "month": 2,
+      "is_future": true,
+      "bar_percent": 0.0
+    },
+    {
+      "distance_km": 0.0,
+      "distance_label": "0.00",
+      "runs": 0,
+      "runs_label": "0",
+      "time": "0:00:00",
+      "pace": "—",
+      "month": 3,
+      "is_future": true,
+      "bar_percent": 0.0
+    },
+    {
+      "distance_km": 0.0,
+      "distance_label": "0.00",
+      "runs": 0,
+      "runs_label": "0",
+      "time": "0:00:00",
+      "pace": "—",
+      "month": 4,
+      "is_future": true,
+      "bar_percent": 0.0
+    },
+    {
+      "distance_km": 0.0,
+      "distance_label": "0.00",
+      "runs": 0,
+      "runs_label": "0",
+      "time": "0:00:00",
+      "pace": "—",
+      "month": 5,
+      "is_future": true,
+      "bar_percent": 0.0
+    },
+    {
+      "distance_km": 0.0,
+      "distance_label": "0.00",
+      "runs": 0,
+      "runs_label": "0",
+      "time": "0:00:00",
+      "pace": "—",
+      "month": 6,
+      "is_future": true,
+      "bar_percent": 0.0
+    },
+    {
+      "distance_km": 0.0,
+      "distance_label": "0.00",
+      "runs": 0,
+      "runs_label": "0",
+      "time": "0:00:00",
+      "pace": "—",
+      "month": 7,
+      "is_future": true,
+      "bar_percent": 0.0
+    },
+    {
+      "distance_km": 0.0,
+      "distance_label": "0.00",
+      "runs": 0,
+      "runs_label": "0",
+      "time": "0:00:00",
+      "pace": "—",
+      "month": 8,
+      "is_future": true,
+      "bar_percent": 0.0
+    },
+    {
+      "distance_km": 0.0,
+      "distance_label": "0.00",
+      "runs": 0,
+      "runs_label": "0",
+      "time": "0:00:00",
+      "pace": "—",
+      "month": 9,
+      "is_future": true,
+      "bar_percent": 0.0
+    },
+    {
+      "distance_km": 0.0,
+      "distance_label": "0.00",
+      "runs": 0,
+      "runs_label": "0",
+      "time": "0:00:00",
+      "pace": "—",
+      "month": 10,
+      "is_future": true,
+      "bar_percent": 0.0
+    },
+    {
+      "distance_km": 0.0,
+      "distance_label": "0.00",
+      "runs": 0,
+      "runs_label": "0",
+      "time": "0:00:00",
+      "pace": "—",
+      "month": 11,
+      "is_future": true,
+      "bar_percent": 0.0
+    },
+    {
+      "distance_km": 0.0,
+      "distance_label": "0.00",
+      "runs": 0,
+      "runs_label": "0",
+      "time": "0:00:00",
+      "pace": "—",
+      "month": 12,
+      "is_future": true,
+      "bar_percent": 0.0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+---
+layout: default
+---
+{% include archive-tabs.html %}
+{% assign r = site.data.running %}
+{% assign en = false %}{% if page.lang == 'en' %}{% assign en = true %}{% endif %}
+<div class="run-archive">
+  <section class="run-title" aria-labelledby="run-heading">
+    <p class="eyebrow"><span class="dot"></span> {% if en %}Distance over time{% else %}달려온 시간{% endif %}</p>
+    <h1 id="run-heading">Running</h1>
+    <p class="run-period">2019 — {{ r.current_year }}</p>
+    <div class="run-hero-number">{{ r.lifetime.distance_label }} <small>km</small></div>
+    <dl class="run-stats">
+      <div><dt>{% if en %}Runs{% else %}러닝 횟수{% endif %}</dt><dd>{{ r.lifetime.runs_label }}</dd></div>
+      <div><dt>{% if en %}Avg. pace{% else %}평균 페이스{% endif %}</dt><dd>{{ r.lifetime.pace }}<small> /km</small></dd></div>
+      <div><dt>{% if en %}Time{% else %}누적 시간{% endif %}</dt><dd>{{ r.lifetime.time }}</dd></div>
+    </dl>
+  </section>
+  <section class="run-section" aria-labelledby="years-heading">
+    <div class="run-section-head"><h2 id="years-heading">{% if en %}Yearly mileage{% else %}연도별 마일리지{% endif %}</h2><span>km</span></div>
+    <ul class="run-years">
+    {% for y in r.years %}
+      <li{% if y.year == r.current_year %} class="current-year"{% endif %}>
+        <span class="run-year-label">{{ y.year }}</span>
+        <div class="run-year-track" aria-hidden="true"><div style="width:{{ y.bar_percent }}%"></div></div>
+        <span class="run-year-distance">{{ y.distance_label }}</span>
+      </li>
+    {% endfor %}
+    </ul>
+  </section>
+  <section class="run-section" aria-labelledby="current-heading">
+    <div class="run-section-head"><h2 id="current-heading">{{ r.current_year }}</h2><span>{% if en %}This year{% else %}올해의 기록{% endif %}</span></div>
+    <div class="run-current-number">{{ r.current.distance_label }} <small>km</small></div>
+    <dl class="run-stats run-current-stats">
+      <div><dt>{% if en %}Runs{% else %}러닝 횟수{% endif %}</dt><dd>{{ r.current.runs_label }}</dd></div>
+      <div><dt>{% if en %}Avg. pace{% else %}평균 페이스{% endif %}</dt><dd>{{ r.current.pace }}<small> /km</small></dd></div>
+      <div><dt>{% if en %}Time{% else %}시간{% endif %}</dt><dd>{{ r.current.time }}</dd></div>
+    </dl>
+    <div class="run-month-plot"><div class="run-month-axis" aria-hidden="true"><span>{{ r.month_chart_max }}</span><span>{{ r.month_chart_max | divided_by: 2.0 }}</span><span>0</span></div>
+    <div class="run-month-chart" role="img" aria-label="{% if en %}Monthly running distances, in kilometers{% else %}월별 러닝 거리 (km){% endif %}">
+      {% for m in r.months %}
+      <div class="run-month-col{% if m.is_future %} future{% endif %}" title="{{ m.month }}: {{ m.distance_label }} km">
+        <div class="run-month-track"><div class="run-month-bar" style="height:{{ m.bar_percent }}%"></div></div><span>{{ m.month }}</span>
+      </div>
+      {% endfor %}
+    </div>
+    </div>
+    <div class="run-month-table">
+      <table><thead><tr><th scope="col">{% if en %}Month{% else %}월{% endif %}</th><th scope="col">{% if en %}Distance{% else %}거리{% endif %}</th><th scope="col">{% if en %}Runs{% else %}횟수{% endif %}</th><th scope="col">{% if en %}Pace{% else %}페이스{% endif %}</th><th scope="col">{% if en %}Time{% else %}시간{% endif %}</th></tr></thead>
+      <tbody>{% assign reversed = r.months | reverse %}{% for m in reversed %}{% unless m.is_future %}<tr><th scope="row">{{ m.month }}{% unless en %}월{% endunless %}</th><td>{{ m.distance_label }} <small>km</small></td><td>{{ m.runs }}</td><td>{{ m.pace }}</td><td>{{ m.time }}</td></tr>{% endunless %}{% endfor %}</tbody></table>
+    </div>
+  </section>
+  <p class="run-source">{% if en %}Garmin running records since 2019. Pace = total recorded duration ÷ distance. Only yearly and monthly aggregates are displayed. Updated {{ r.as_of_month }}.{% else %}2019년부터 확인된 Garmin 러닝 기록입니다. 평균 페이스는 총 운동 시간 ÷ 거리로 계산하며, 연·월별 집계만 공개합니다. {{ r.as_of_month }} 기준.{% endif %}</p>
+</div>

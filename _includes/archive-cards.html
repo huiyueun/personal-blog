@@ -8,4 +8,8 @@
     <span class="film-entry-icon" aria-hidden="true">▣</span>
     <div><strong>Films</strong><small>{{ site.data.films.movies.size }} films</small></div><span class="entry-arrow" aria-hidden="true">↗</span>
   </a>
+  <a class="books-entry" href="{% if archive_lang == 'en' %}{{ '/en/running/' | relative_url }}{% else %}{{ '/running/' | relative_url }}{% endif %}">
+    <span class="running-entry-icon" aria-hidden="true"><svg viewBox="0 0 84 45" fill="none"><path d="M10 35C20 35 22 9 34 9S43 32 55 32 64 13 74 13" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="74" cy="13" r="4" fill="currentColor"/></svg></span>
+    <div><strong>Running</strong><small>{{ site.data.running.lifetime.distance_label }} km</small></div><span class="entry-arrow" aria-hidden="true">↗</span>
+  </a>
 </div>

@@ -40,3 +40,8 @@
 .reader-comment{padding:15px 0;border-bottom:1px solid #deded7;overflow-wrap:anywhere}
 .reader-comment time{margin-left:10px;font-size:.75rem;color:#687169}
 .reader-comment p{white-space:pre-wrap;margin:8px 0}
+
+/* Running archive entry */
+.running-entry-icon{display:grid;place-items:center;flex:none;width:84px;height:45px;border:1px solid #cbd4c7;background:#e6ece3;color:#36775e;border-radius:4px}.running-entry-icon svg{width:100%;height:100%}
+@media(min-width:1000px){.archive-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.running-entry-icon{width:70px}}
