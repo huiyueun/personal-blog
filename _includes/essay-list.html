@@ -1,0 +1,8 @@
+<div class="essay-list">
+  {% for entry in include.items limit: include.limit %}
+  <a class="essay-row" href="{{ entry.url | relative_url }}">
+    <time class="essay-date" datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: "%Y.%m.%d" }}</time>
+    <div class="essay-copy"><h3>{{ entry.title | escape }}</h3>{% if entry.description %}<p>{{ entry.description | escape }}</p>{% endif %}</div><span class="essay-arrow" aria-hidden="true">↗</span>
+  </a>
+  {% endfor %}
+</div>

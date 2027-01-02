@@ -26,8 +26,8 @@
     <a class="brand" href="{{ home | relative_url }}">huiyu<span class="brand-dot">.</span>dev</a>
     <nav aria-label="Main navigation">
       <a href="{{ home | relative_url }}#projects">Projects</a>
+      <a href="{% if lang == 'en' %}{{ '/en/essays/' | relative_url }}{% else %}{{ '/essays/' | relative_url }}{% endif %}"{% if page.layout == 'essays' %} aria-current="page"{% elsif page.collection == 'essays' %} aria-current="location"{% endif %}>Essays</a>
       <a href="{% if lang == 'en' %}{{ '/en/archive/' | relative_url }}{% else %}{{ '/archive/' | relative_url }}{% endif %}"{% if page.layout == 'archive' %} aria-current="page"{% elsif page.layout == 'books' or page.layout == 'films' or page.layout == 'running' %} aria-current="location"{% endif %}>Archive</a>
-      <a href="{{ home | relative_url }}#about">About</a>
     </nav>
     <div class="language" aria-label="Language">
       {% if lang == 'ko' %}<span aria-current="page">KO</span><a href="{{ page.translation | default: '/en/' | relative_url }}" lang="en">EN</a>{% else %}<a href="{{ page.translation | default: '/' | relative_url }}" lang="ko">KO</a><span aria-current="page">EN</span>{% endif %}

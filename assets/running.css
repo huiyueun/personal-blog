@@ -17,3 +17,6 @@
 
 .run-month-plot{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:7px;align-items:start;margin:25px 0 18px}.run-month-chart{margin:0}.run-month-axis{height:145px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;color:#687169;font-size:.7rem;line-height:1}
 @media(max-width:560px){.run-month-axis{height:96px}.run-month-plot{grid-template-columns:1.5rem minmax(0,1fr);gap:4px}}
+
+/* Current year leads; cumulative history follows. */
+.run-title{padding-bottom:19px}.run-title h1{margin-bottom:4px}.run-lifetime .run-hero-number{font-size:clamp(3rem,7.5vw,5.5rem)}.run-lifetime .run-period{margin-top:0}

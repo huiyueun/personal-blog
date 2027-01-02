@@ -15,6 +15,16 @@ layout: default
   <p class="placeholder">Coming soon.</p>
   {% endif %}
 </section>
+<section class="section home-section" id="essays">
+  <div class="section-head"><h2><a href="{% if lang == 'en' %}{{ '/en/essays/' | relative_url }}{% else %}{{ '/essays/' | relative_url }}{% endif %}">Essays</a></h2></div>
+  {% assign essays = site.essays | where: "lang", lang | where_exp: "entry", "entry.published != false" | sort: "date" | reverse %}
+  {% if essays.size > 0 %}
+  {% include essay-list.html items=essays limit=3 %}
+  {% if essays.size > 3 %}<a class="essay-all" href="{% if lang == 'en' %}{{ '/en/essays/' | relative_url }}{% else %}{{ '/essays/' | relative_url }}{% endif %}">{% if lang == 'en' %}All essays{% else %}모든 글{% endif %} ↗</a>{% endif %}
+  {% else %}
+  <p class="placeholder">{% if lang == 'en' %}No essays yet.{% else %}아직 등록된 글이 없습니다.{% endif %}</p>
+  {% endif %}
+</section>
 <section class="section home-section" id="archive">
   <div class="section-head"><h2><a href="{% if lang == 'en' %}{{ '/en/archive/' | relative_url }}{% else %}{{ '/archive/' | relative_url }}{% endif %}">Archive</a></h2></div>
   {% include archive-cards.html %}

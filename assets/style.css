@@ -45,3 +45,7 @@
 .running-entry-icon{display:grid;place-items:center;flex:none;width:84px;height:45px;border:1px solid #cbd4c7;background:#e6ece3;color:#36775e;border-radius:4px}.running-entry-icon svg{width:100%;height:100%}
 @media(min-width:1000px){.archive-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:720px){.running-entry-icon{width:70px}}
+
+/* Essay timeline: one row for each published thought, newest first. */
+.essay-index{max-width:780px;padding-bottom:65px;min-height:46vh}.essay-list{border-top:1px solid #deded7}.essay-row{display:grid;grid-template-columns:100px minmax(0,1fr) 20px;gap:12px;align-items:baseline;padding:17px 0;border-bottom:1px solid #deded7}.essay-row:hover{text-decoration:none}.essay-row:hover h3{text-decoration:underline;text-underline-offset:4px}.essay-date{font-size:.77rem;font-variant-numeric:tabular-nums;color:#687169;white-space:nowrap}.essay-copy{min-width:0}.essay-copy h3{margin:0;font-size:1.03rem;font-weight:600;letter-spacing:-.02em;overflow-wrap:anywhere}.essay-copy p{margin:5px 0 0;color:#687169;font-size:.84rem}.essay-arrow{color:#36775e;justify-self:end}.essay-all{display:inline-block;margin-top:12px;color:#36775e;font-size:.83rem}
+@media(max-width:560px){.essay-row{grid-template-columns:76px minmax(0,1fr) 14px;gap:8px;padding:14px 0}.essay-date{font-size:.72rem}.essay-copy h3{font-size:.94rem}}
