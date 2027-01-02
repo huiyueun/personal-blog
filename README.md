@@ -10,7 +10,7 @@ A bilingual personal gallery and journal. No articles or projects are published 
 - `/archive/` and `/en/archive/`: Archive landing page; Books, Films, and Running have dedicated pages.
 - `_includes/archive-cards.html`: shared archive category cards; `_includes/archive-tabs.html`: child navigation.
 - `/projects/` and `/en/projects/`: independent project index, newest first.
-- `/essays/` and `/en/essays/`: newest-first essay index. The homepage shows the three latest in each language.
+- `/journal/` and `/en/journal/`: newest-first journal index. Legacy essay index URLs remain accessible. The homepage shows the three latest entries.
 - `_layouts/article.html`: Markdown article layout.
 - `assets/style.css`: visual styling.
 

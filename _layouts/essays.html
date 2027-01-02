@@ -3,13 +3,14 @@ layout: default
 ---
 {% assign lang = page.lang | default: 'ko' %}
 {% assign essays = site.essays | where: "lang", lang | where_exp: "entry", "entry.published != false" | sort: "date" | reverse %}
+{% if lang == "en" and essays.size == 0 %}{% assign essays = site.essays | where: "lang", "ko" | where_exp: "entry", "entry.published != false" | sort: "date" | reverse %}{% endif %}
 <section class="archive-title" aria-labelledby="essays-heading">
-  <h1 id="essays-heading">Essays</h1>
+  <h1 id="essays-heading">Journal</h1>
 </section>
-<section class="essay-index" aria-label="Essays">
+<section class="essay-index" aria-label="Journal">
   {% if essays.size > 0 %}
     {% include essay-list.html items=essays limit=essays.size %}
   {% else %}
-    <p class="placeholder">{% if lang == 'en' %}No essays yet.{% else %}아직 등록된 글이 없습니다.{% endif %}</p>
+    <p class="placeholder">{% if lang == 'en' %}No journal entries yet.{% else %}아직 등록된 글이 없습니다.{% endif %}</p>
   {% endif %}
 </section>

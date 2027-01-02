@@ -15,7 +15,7 @@ collections:
     permalink: /research/:name/
   essays:
     output: true
-    permalink: /essays/:name/
+    permalink: /journal/:name/
 defaults:
   - scope:
       path: ""

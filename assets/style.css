@@ -52,3 +52,5 @@
 
 /* The two counters are compact on mobile, and each can fail independently. */
 .visit-counter{white-space:nowrap;font-variant-numeric:tabular-nums}.visit-label{color:#687169;font-size:.9em}
+
+.essay-language{color:#687169;font-size:.64rem;letter-spacing:.08em;font-weight:500}.prose .journal-photo{margin:0 0 30px}.journal-photo img{display:block;width:100%;height:auto}.journal-photo figcaption{font-size:.72rem;color:#687169;margin-top:9px}.journal-photo figcaption a{color:inherit}.prose blockquote{margin:1.5em 0;padding:.15em 0 .15em 1em;border-left:2px solid #b8c2b5;color:#435248}.prose blockquote p{margin:.55em 0}

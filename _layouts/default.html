@@ -26,13 +26,13 @@
     <a class="brand" href="{{ home | relative_url }}">huiyu<span class="brand-dot">.</span>dev</a>
     <nav aria-label="Main navigation">
       <a href="{% if lang == 'en' %}{{ '/en/projects/' | relative_url }}{% else %}{{ '/projects/' | relative_url }}{% endif %}"{% if page.layout == 'projects' %} aria-current="page"{% elsif page.collection == 'projects' %} aria-current="location"{% endif %}>Projects</a>
-      <a href="{% if lang == 'en' %}{{ '/en/essays/' | relative_url }}{% else %}{{ '/essays/' | relative_url }}{% endif %}"{% if page.layout == 'essays' %} aria-current="page"{% elsif page.collection == 'essays' %} aria-current="location"{% endif %}>Essays</a>
       <a href="{% if lang == 'en' %}{{ '/en/archive/' | relative_url }}{% else %}{{ '/archive/' | relative_url }}{% endif %}"{% if page.layout == 'archive' %} aria-current="page"{% elsif page.layout == 'books' or page.layout == 'films' or page.layout == 'running' %} aria-current="location"{% endif %}>Archive</a>
+      <a href="{% if lang == 'en' %}{{ '/en/journal/' | relative_url }}{% else %}{{ '/journal/' | relative_url }}{% endif %}"{% if page.layout == 'essays' %} aria-current="page"{% elsif page.collection == 'essays' %} aria-current="location"{% endif %}>Journal</a>
     </nav>
     {% assign translation = page.translation %}
     {% unless translation %}
       {% if page.collection == 'essays' %}
-        {% if lang == 'en' %}{% assign translation = '/essays/' %}{% else %}{% assign translation = '/en/essays/' %}{% endif %}
+        {% if lang == 'en' %}{% assign translation = '/journal/' %}{% else %}{% assign translation = '/en/journal/' %}{% endif %}
       {% elsif page.collection == 'projects' %}
         {% if lang == 'en' %}{% assign translation = '/projects/' %}{% else %}{% assign translation = '/en/projects/' %}{% endif %}
       {% endif %}
