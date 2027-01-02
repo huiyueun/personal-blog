@@ -4,15 +4,11 @@ lang: ko
 title: "한 해의 마지막 영화"
 date: 2027-01-02
 description: "한 해의 마지막 날엔 AI에게 영화 한 편을 추천받는다."
-image: /assets/journal/yi-yi-2000.jpg
+image: /assets/journal/yi-yi-poster.jpg
 engagement_id: journal-2027-01-02-last-film
 permalink: /journal/last-film-of-the-year/
+translation: /en/journal/last-film-of-the-year/
 ---
-
-<figure class="journal-photo">
-  <img src="{{ '/assets/journal/yi-yi-2000.jpg' | relative_url }}" alt="영화 하나 그리고 둘의 결혼식 장면. 붉은 무대 앞에 한 남자가 뒷모습을 보이고 서 있다." width="1440" height="767" loading="eager">
-  <figcaption>《하나 그리고 둘》(Yi Yi, 2000), 에드워드 양 감독. 공식 배포 스틸: <a href="https://www.janusfilms.com/films/1845">Janus Films</a>.</figcaption>
-</figure>
 
 ChatGPT 사용하고부터 한 해의 마지막 날엔 AI에게 요청을 하나 한다.  
 **'나와 올해 나눴던 대화를 기준으로 마지막 날 보면 좋은 영화를 추천해줘'**
@@ -41,3 +37,8 @@ ChatGPT 사용하고부터 한 해의 마지막 날엔 AI에게 요청을 하나
 
 올 한 해 바쁘게 살아온 날 누구보다 많이 이해해 주는 거 같아서 추천받은 이유가 마음에 남는다.  
 한 해를 마무리하는 마지막 날엔 오히려 하려던 일들과 평가는 다 내려두고, 추천해둔 영화나 한 편 보면서 한 해를 마무리해야겠다.
+
+<figure class="journal-photo" style="max-width: 420px; margin: 42px auto 0;">
+  <img src="{{ '/assets/journal/yi-yi-poster.jpg' | relative_url }}" alt="영화 하나 그리고 둘 국내 포스터. 양양이 카메라로 관객을 바라보고 있다." width="895" height="1280" loading="lazy">
+  <figcaption>《하나 그리고 둘》(Yi Yi, 2000), 에드워드 양 감독. 2018년 국내 개봉 포스터.</figcaption>
+</figure>
